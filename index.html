@@ -110,9 +110,9 @@ form input{width:100%}
     <div class="row"><button id="edit" hidden>Edit users</button></div>
     <p class="soft" id="note" role="status" style="margin-top:20px"></p>
     <p style="margin-top:20px"><button type="button" id="whoSync">Sync with another device</button></p>
-    <p style="margin-top:12px"><button id="openAbout">What does Mishkat mean?</button></p>
+    <p style="margin-top:12px"><button id="whoHow">How to use Mishkat</button> <button id="openAbout">What does Mishkat mean?</button></p>
     <div class="priv"></div>
-    <p class="soft ver">Mishkat v1.41</p>
+    <p class="soft ver">Mishkat v1.42</p>
   </div>
 </section>
 
@@ -137,7 +137,7 @@ form input{width:100%}
 .w b{display:block;color:var(--soft);letter-spacing:2px}
 </style>
 <section id="home" hidden>
-  <div class="backbar"><div class="in"><button id="homeBack"><span aria-hidden="true">← </span>Back</button><button id="openCustom">Customize</button></div></div>
+  <div class="backbar"><div class="in"><button id="homeBack"><span aria-hidden="true">← </span>Back</button><button id="openCustom">Customize</button><button id="openHow">Help</button></div></div>
   <div class="top"><div class="in"><h1 id="hello" tabindex="-1"></h1><button id="switch">Change user</button></div></div>
   <div class="in" id="homeTop"><p id="lockNote" role="status" hidden></p><div id="saveLine"><p id="saveText" role="status"></p><button type="button" id="saveGo" hidden></button><button type="button" id="backGo">Back up my progress</button><button type="button" id="backLater" hidden>Not now</button><p id="backSay" role="status" hidden></p></div></div>
   <div id="homeParts">
@@ -174,7 +174,7 @@ form input{width:100%}
     <p id="homeEmpty" hidden>Everything on this page is hidden. Use Customize at the top to bring parts back.</p>
     <p class="soft">Word meanings, grammar and roots from the <a href="http://corpus.quran.com" style="color:inherit">Quranic Arabic Corpus</a>. Roots include corrections by the <a href="https://github.com/mustafa0x/quran-morphology" style="color:inherit">quran-morphology</a> project. Arabic text from the Noble Qur'an Encyclopedia. English ayah meanings by Marmaduke Pickthall, 1930.</p>
     <div class="priv"></div>
-    <p class="soft ver">Mishkat v1.41</p>
+    <p class="soft ver">Mishkat v1.42</p>
   </div>
 </section>
 
@@ -359,7 +359,7 @@ select{font:inherit;color:inherit;min-height:48px;border-radius:12px;border:2px 
 #gNav{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 </style>
 <style>
-.priv{margin-top:20px;max-width:640px}.priv p{margin:0 0 8px}.priv .upd{margin-top:12px}.priv summary{cursor:pointer;min-height:44px;padding:10px 0;font-weight:600}.priv ul{margin:4px 0 0;padding-left:20px}.priv li{margin-bottom:8px}#addHome{border:2px solid var(--good);border-radius:16px;padding:14px 18px;margin:0 0 20px}#addHome p{margin:0}#addGo{margin-top:12px}#saveLine{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:10px 0 0}#saveText{margin:0;font-size:15px;color:var(--soft,inherit)}#saveText.warn{font-weight:600}#saveText{flex:1 1 100%}#backSay{margin:0;flex:1 1 100%;font-weight:600}#saveLine.due #backSay{order:-1}#saveLine.due #saveText{order:-2}#saveLine.due{border:2px solid var(--good);border-radius:16px;padding:12px 16px}#sync .in{max-width:760px}.syAuto{display:flex;gap:10px;align-items:flex-start;margin-top:12px;min-height:44px}.syAuto input{width:22px;height:22px;flex:none}.syBox{border:2px solid var(--line);border-radius:16px;padding:16px 18px;margin-top:16px}.syBox h2{font-size:21px;margin:0 0 6px}.syBox .row{margin-top:12px}.syBox details{border-top:1px solid var(--line);margin-top:14px}.syBox summary{cursor:pointer;min-height:46px;padding:11px 0;font-weight:600}.syBox textarea{display:block;width:100%;min-height:88px;font:14px/1.4 monospace;padding:10px 12px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);overflow-wrap:anywhere}.syBox [role=status]{margin-top:10px;font-weight:600}.syBox [role=status]:empty{display:none}
+.priv{margin-top:20px;max-width:640px}.priv p{margin:0 0 8px}.priv .upd{margin-top:12px}.priv summary{cursor:pointer;min-height:44px;padding:10px 0;font-weight:600}.priv ul{margin:4px 0 0;padding-left:20px}.priv li{margin-bottom:8px}.backbar button{white-space:nowrap}@media(max-width:380px){#home .backbar button{padding-inline:12px}}#howto .in{max-width:760px}#howList h2{margin:26px 0 4px}#howList details{border-bottom:1px solid var(--line)}#howList summary{cursor:pointer;min-height:50px;padding:13px 0;font-weight:600;font-size:18px}#howList ol{margin:0 0 10px;padding-left:24px}#howList li{margin-bottom:7px}#howList .go2{margin:0 0 16px}#howSay:not(:empty){font-weight:600;margin-top:10px}#tour{position:fixed;inset:0;z-index:90}#tourSpot{position:fixed;border-radius:16px;box-shadow:0 0 0 4px #ffd76b,0 0 0 200vmax rgba(4,14,34,.66);pointer-events:none}#tourCard{position:fixed;left:50%;transform:translateX(-50%);width:min(94vw,460px);max-height:52vh;overflow:auto;background:var(--bg);color:var(--ink);border-radius:18px;padding:16px 18px;box-shadow:0 10px 40px rgba(0,0,0,.4)}@media(max-height:480px) and (min-width:640px){#tourCard{left:auto;right:10px;transform:none;width:44vw;max-height:94vh}}#tourCard h2{margin:2px 0 6px;font-size:21px}#tourCard p{margin:0}#tourCard .row{margin-top:12px;gap:8px}#tourCard .soft{font-size:15px}#addHome{border:2px solid var(--good);border-radius:16px;padding:14px 18px;margin:0 0 20px}#addHome p{margin:0}#addGo{margin-top:12px}#saveLine{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:10px 0 0}#saveText{margin:0;font-size:15px;color:var(--soft,inherit)}#saveText.warn{font-weight:600}#saveText{flex:1 1 100%}#backSay{margin:0;flex:1 1 100%;font-weight:600}#saveLine.due #backSay{order:-1}#saveLine.due #saveText{order:-2}#saveLine.due{border:2px solid var(--good);border-radius:16px;padding:12px 16px}#sync .in{max-width:760px}.syAuto{display:flex;gap:10px;align-items:flex-start;margin-top:12px;min-height:44px}.syAuto input{width:22px;height:22px;flex:none}.syBox{border:2px solid var(--line);border-radius:16px;padding:16px 18px;margin-top:16px}.syBox h2{font-size:21px;margin:0 0 6px}.syBox .row{margin-top:12px}.syBox details{border-top:1px solid var(--line);margin-top:14px}.syBox summary{cursor:pointer;min-height:46px;padding:11px 0;font-weight:600}.syBox textarea{display:block;width:100%;min-height:88px;font:14px/1.4 monospace;padding:10px 12px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);overflow-wrap:anywhere}.syBox [role=status]{margin-top:10px;font-weight:600}.syBox [role=status]:empty{display:none}
 #syWho label{display:flex;gap:10px;align-items:center;min-height:44px}#syWho input{width:22px;height:22px;flex:none}.syOne{border-top:1px solid var(--line);padding:12px 0}.syOne label{display:block;font-weight:600}.syOne select{display:block;margin-top:6px;max-width:100%;font:inherit;min-height:46px}.syOne ul{margin:10px 0 0;padding-left:22px}.syOne li{margin:3px 0}#syLook{border-color:var(--good);scroll-margin-top:80px}#sySteps{margin:10px 0 0;padding-left:24px}#sySteps li{margin:5px 0}
 </style>
 <style>
@@ -701,6 +701,16 @@ button.name{display:inline;min-height:0;padding:0;border:0;border-radius:4px;bac
 #about li{margin-bottom:8px}
 #about a{color:var(--good);font-weight:600;text-underline-offset:3px}
 </style>
+<section id="howto" hidden>
+  <div class="backbar"><div class="in"><button id="howBack"><span aria-hidden="true">← </span>Back</button></div></div>
+  <div class="top"><div class="in"><h1 tabindex="-1">How to use Mishkat</h1></div></div>
+  <div class="in">
+    <p>You do not need all of this to begin. Do one or two small things each day, and open the rest when you want it.</p>
+    <p id="howTour" style="margin-top:12px"><button type="button" class="main" id="startTour">Take the one-minute tour</button></p>
+    <p id="howSay" role="status"></p>
+    <div id="howList"></div>
+  </div>
+</section>
 <section id="about" hidden>
   <div class="backbar"><div class="in"><button id="aboutBack"><span aria-hidden="true">← </span>Back</button></div></div>
   <div class="in">
@@ -905,8 +915,8 @@ async function load() {
 /* ---- screens ---- */
 let leaving = null;                      // what has to stop when another page opens
 function screen(id) { if (leaving) leaving();
-  shownScreen = id;
-  for (const s of ['who', 'about', 'home', 'findAll', 'pages', 'revise', 'freq', 'hifz', 'stages', 'roots', 'root', 'surahs', 'surah', 'guide', 'gsurah', 'sync', 'listen', 'remote', 'custom', 'quiz', 'history', 'lists', 'reflist', 'entry', 'topic', 'ten', 'further', 'word', 'play', 'end']) $(s).hidden = s !== id;
+  shownScreen = id; if (id !== 'home') tourEnd();
+  for (const s of ['who', 'about', 'howto', 'home', 'findAll', 'pages', 'revise', 'freq', 'hifz', 'stages', 'roots', 'root', 'surahs', 'surah', 'guide', 'gsurah', 'sync', 'listen', 'remote', 'custom', 'quiz', 'history', 'lists', 'reflist', 'entry', 'topic', 'ten', 'further', 'word', 'play', 'end']) $(s).hidden = s !== id;
   scrollTo(0, 0); drawMini(); rcGone();
   if (id !== 'play') $(id).querySelector('h1').focus({ preventScroll: true });
 }
@@ -1296,9 +1306,72 @@ $('form').onsubmit = async e => {
   if (who) { Object.assign(who, { name, color }); if (lock) who.lock = lock; else delete who.lock; save(who); return openWho(); }
   kid = { id: crypto.randomUUID(), name, color, words: {}, last: 0, ...(lock && { lock }) };
   if (old) for (const w of cards) if (old[w.id]) { const { ease, interval, due } = old[w.id]; kid.words[w.key] = { ease, interval, due, stars: interval > 0 ? 1 : 0 }; }
-  old = null; track(kid); kids.push(kid); save(kid); pickBig(); openHome();
+  old = null; track(kid); kids.push(kid); save(kid); pickBig(); openHome(); tourStart();
 };
 $('cancel').onclick = openWho;
+/* ---- how to use Mishkat: a short tour of the main page for each new user, and a page with steps for every part ---- */
+let tour = null;
+const canTalk = () => [...document.querySelectorAll('#homeFind .mic')].some(b => !b.hidden);
+const placeEl = name => [...document.querySelectorAll('#mapPlaces .place')].find(b => b.textContent.includes(name) && b.offsetParent);
+const TOUR = [   // what is pointed at, a title, and what is said. A part that the user has hidden is left out
+  [() => $('viewBar'), 'Your map', () => 'Each picture on this map is a short daily step. Tap one to open it. On every page, the Map button brings you back here.'],
+  [() => placeEl('Today’s pages') ?? $('pagesCard'), 'Read and revise', () => 'Today’s pages shows the next page of the Quran to read. When you have read it, mark it as read. In Revision, mark what you know by heart, and one surah or part comes up each day.'],
+  [() => placeEl('Roots to learn') ?? $('rootsCard'), 'Learn words', () => 'Many Arabic words grow from one root. Here you get one root a day. Mark it as learning or known, and the Word quiz asks you about its words and brings back the ones you miss.'],
+  [() => $('guideCard'), 'Understand a surah', () => 'The Surah guide has every surah in short sections, each with a simple summary. Under Learn more are links to tafsir, hadith and video.'],
+  [() => $('homeFind'), 'Find anything', () => `Type a name, a topic, a word in English or Arabic, or a place such as 2:255.${canTalk() ? ' With the microphone you can recite an ayah to find it.' : ''}`],
+  [() => $('backGo'), 'Keep your progress safe', () => 'Now and then, save a backup here and keep a copy somewhere other than this device.'],
+  [() => $('openHow'), 'That is all you need', () => 'Start with one page or one root today. Help explains every other part, step by step, whenever you want it.']];
+function tourEnd() { if (!tour) return; const t = tour; tour = null; t.off.forEach(f => f()); t.box.remove(); $('home').inert = false; }
+function tourStart() {
+  tourEnd(); if (shownScreen !== 'home') return; const steps = TOUR.filter(([at]) => { const e = at(); return e && e.offsetParent && !e.closest('.off'); }); let i = 0; if (!steps.length) return;
+  const box = el('div', '', { id: 'tour' }), spot = el('div', '', { id: 'tourSpot' }), card = el('div', '', { id: 'tourCard' }), count = el('p', '', { className: 'soft' }), h = el('h2', '', { tabIndex: -1, id: 'tourName' }), p = el('p', '', { id: 'tourText' }), row = el('div', '', { className: 'row' });
+  const skip = el('button', 'Skip', { type: 'button', id: 'tourSkip', onclick: () => stop() }), back = el('button', 'Back', { type: 'button', onclick: () => go(i - 1) }), next = el('button', 'Next', { type: 'button', className: 'main', id: 'tourNext', onclick: () => i + 1 < steps.length ? go(i + 1) : stop() });
+  card.setAttribute('role', 'dialog'); card.setAttribute('aria-modal', 'true'); card.setAttribute('aria-labelledby', 'tourName'); card.setAttribute('aria-describedby', 'tourText'); row.append(next, back, skip); card.append(count, h, p, row); box.append(spot, card); document.body.append(box);
+  const stop = () => { tourEnd(); scrollTo(0, 0); $('hello').focus({ preventScroll: true }); };
+  const place = () => { if (!tour) return; const e = steps[i][0](); if (!e) return; const q = e.getBoundingClientRect(), up = q.top + q.height / 2 > innerHeight / 2; Object.assign(spot.style, { left: `${q.left - 6}px`, top: `${q.top - 6}px`, width: `${q.width + 12}px`, height: `${q.height + 12}px` }); card.style.top = up ? 'max(10px, env(safe-area-inset-top))' : 'auto'; card.style.bottom = up ? 'auto' : 'max(10px, env(safe-area-inset-bottom))'; };
+  // the pointed part is kept clear of the card, which stands at the top or the bottom
+  const go = n => { i = n; const [at, name, text] = steps[i], e = at(); count.textContent = `${i + 1} of ${steps.length}`; h.textContent = name; p.textContent = text(); back.hidden = !i; skip.setAttribute('aria-label', 'Skip the tour'); skip.hidden = i + 1 === steps.length; next.textContent = i + 1 < steps.length ? 'Next' : 'Begin'; const y = e.getBoundingClientRect(), bar = $('home').querySelector('.backbar').offsetHeight, room = innerHeight - card.offsetHeight - 20; scrollTo(0, Math.max(0, scrollY + y.top - Math.max(bar + 12, (room + bar - y.height) / 2))); place(); h.focus({ preventScroll: true }); };
+  const seen = new ResizeObserver(place), key = e => { if (e.key === 'Escape') { e.preventDefault(); stop(); } }; seen.observe($('home')); addEventListener('scroll', place, { passive: true }); addEventListener('resize', place); addEventListener('keydown', key);
+  tour = { box, stop, off: [() => seen.disconnect(), () => removeEventListener('scroll', place), () => removeEventListener('resize', place), () => removeEventListener('keydown', key)] }; $('home').inert = true; go(0);
+}
+window.mishkatTour = () => { if (!tour) return false; tour.stop(); return true; };   // the phone's Back button ends the tour
+function howParts() {   // group, title, steps, and the part of the app that its button opens
+  const app = !!phoneFile, talk = canTalk();
+  return [['Begin here', [
+    ['Your first day', ['Open Today’s pages and read one page. Then press Mark as read.', 'Open Roots to learn, read about today’s root, and mark it as learning or known.', 'Take the Word quiz. That is enough for one day.'], 'Today’s reading']]],
+   ['Every day', [
+    ['Today’s pages', ['Open shows the page in the Quran app or website you chose.', 'Press Mark as read when you finish. The next page comes tomorrow, or press Read more today.', 'Under Change my plan you can read more pages a day, or begin from another page.', 'Surah guide on the same card explains the page.'], 'Today’s reading'],
+    ['Revision', ['Press Add what I have memorized, and mark each surah as memorized, partial or not.', 'Come back to Revision. One surah or part comes up each day.', 'When you have recited it, mark it as revised.'], 'Revise what I have memorized'],
+    ['Roots and the word quiz', ['Each day has one new root, from the most used to the least. Study this root shows its words and ayat.', 'Mark it as learning or known. Only marked roots are used in the quiz.', 'In the quiz, choose the right meaning, or press I don’t know. Words you miss come back sooner.', 'If you already know many roots, use Mark many roots at once.'], 'Roots of the Quran'],
+    ['People and events', ['Each day has one companion, scholar, scientist, event or question to study.', 'Open it, think about the questions, then open the answers.', 'Mark it as reviewed or reviewing. The five lists are further down the page.'], 'Reference lists']]],
+   ['Learn the words of the Quran', [
+    ['Al-Fatihah and the last surahs', ['Press Play on a level. You see each word in its ayah and answer short questions.', 'Each word can earn three stars. Words come back for review just as you may be starting to forget them.', 'You can skip ahead to any level. The last surahs work the same way, in any order.'], 'Al-Fatihah, word by word'],
+    ['Frequent words', ['Press I know it for the words you know. The app will not teach or review them.', 'Press Learn the next 5 words for new ones.', 'Tap See other ayat to meet a word in other places.', 'Tick Hide meanings to test yourself.'], 'Most frequent words']]],
+   ['Understand and memorize', [
+    ['Surah guide', ['Choose a surah. It is divided into sections, each with a topic and a short summary.', 'Mark a section as Reviewed, Learning or Not done, and write your own comments under it.', 'Learn more has links to tafsir, hadith and video on other websites.', 'The summaries are a study aid, not tafsir.'], 'Surah guide'],
+    ['Listen and repeat', [...(app ? ['Choose the surah, the ayat and a reciter.'] : ['Choose the surah, the ayat and a reciter.', 'The first time, download the recordings with the links on the page, then press Choose the files to add them to Mishkat.']), 'Choose how often to repeat, and how long to pause so that you can recite.', `Press Play.${app ? ' It goes on with the screen off.' : ''}`], 'Listen and repeat'],
+    ['History questions', ['Choose a topic and answer the questions. I don’t know is always a fair answer.', 'Questions you miss come back for review.'], 'History questions'],
+    ['World of Learning', ['Press Start for a narrated map of Islamic history, from 610 to today.', 'It goes on by itself. You can pause, skip, change the speed, and turn the voice or the music down.', ...(app ? [] : ['It needs the internet.'])], 'wol']]],
+   ['Find things and make it yours', [
+    ['Search', ['Type a name, a topic, a word in English or Arabic, or a place such as 2:255 or page 50.', ...(talk ? ['Tap the microphone to search by voice. Choose Recite an ayah, and recite for about five seconds or more.'] : []), 'Recent, under the search bar, keeps the last things you opened.'], null],
+    ['Customize the main page', ['Press Customize at the top of the main page.', 'Untick what you do not want to see, and use the arrows to change the order. Hiding something does not delete any progress.'], 'Customize the main screen'],
+    ...(window.mishkatRemote ? [['Use a clicker', ['Pair your Bluetooth clicker in the phone’s settings.', 'Open Control with a clicker and press Set up my clicker, then press each button when it asks.'], 'Control with a clicker']] : [])]],
+   ['Keep your progress safe', [
+    ...(WEB && apple ? [['On an iPhone or iPad', ['In Safari, tap Share, then Add to Home Screen, and always open Mishkat from that icon.', 'Progress made in Safari does not move to the icon by itself. Save a backup in Safari and open it from the icon.'], null]] : []),
+    ['Back up', ['Press Back up my progress at the top of the main page.', 'Keep the file somewhere other than this device, such as cloud storage or an email to yourself.'], null],
+    ['Bring back a backup', ['Open Sync with another device and press Choose the file.', 'Pick the newest backup. You see what will change first. Then press Bring it together.'], 'Sync with another device'],
+    ['Use two devices', [...(WEB ? ['Save a file on one device under Sync with another device, and send it to the other.', 'Open the file there on the same page. The two are put together, so nothing is lost.'] : [`Open Sync with another device. Through your own Google Drive, the Android app and the claude.ai version can stay the same.`, 'Without Google Drive, save a file on one device and open it on the other.'])], 'Sync with another device'],
+    ['More than one person', ['Press Change user, then Add user. Each person has their own progress.', 'A password is optional. It stops others from opening your page by accident, but it is not a strong lock.'], null]]]];
+}
+function openHow(back, inside) {         // inside: a user is open, so the parts of the app can be opened from here
+  screen('howto'); $('howBack').onclick = back; $('howTour').hidden = !inside; $('howSay').textContent = ''; const here = () => { const y = scrollY, open = [...$('howList').querySelectorAll('details')].map(d => d.open); return () => { openHow(back, inside); [...$('howList').querySelectorAll('details')].forEach((d, i) => { d.open = open[i]; }); scrollTo(0, y); }; };
+  $('howList').replaceChildren(...howParts().flatMap(([group, parts], n) => [el('h2', group), ...parts.map(([title, steps, to]) => {
+    const d = el('details', '', { open: !n }), ol = el('ol'); ol.append(...steps.map(t => el('li', t))); d.append(el('summary', title), ol);
+    if (inside && to) { const p = el('p', '', { className: 'go2' }), b = el('button', 'Open this', { type: 'button' }); b.setAttribute('aria-label', `Open: ${title}`); b.onclick = () => { if (to === 'wol') return $('allSay').textContent = '', inWol()(b).then(() => { if ($('allSay').textContent && shownScreen === 'howto') $('howSay').textContent = 'World of Learning could not be opened. Check your connection.'; }); homeBacks(); PARTS.find(x => x[0] === to)[2](b, here()); }; p.append(b); d.append(p); }
+    return d;
+  })]));
+}
+$('openHow').onclick = () => openHow(openHome, true); $('whoHow').onclick = () => openHow(() => { openWho(); $('whoHow').focus(); }, false); $('startTour').onclick = () => { openHome(); tourStart(); };
 $('openAbout').onclick = () => { screen('about'); $('aboutBack').onclick = () => { screen('who'); $('openAbout').focus(); }; };
 $('edit').onclick = () => { editMode = !editMode; openWho(); };
 function dropUser(id) {
@@ -3025,7 +3098,7 @@ const PARTS = [ ...(window.mishkatRemote ? [['Control with a clicker', 'clicker 
   ['Daily word quiz', 'daily quiz test words roots questions practice', (b, to) => withRoots(b, () => { openQuiz(); $('quizBack').onclick = to; })],
   ['Most frequent words', 'frequent words vocabulary common', (b, to) => { $('search').value = ''; $('filter').value = 'all'; openFreq(); $('freqBack').onclick = to; }], ['Al-Fatihah, word by word', 'fatihah fatiha levels words', (b, to) => { openLevels(); $('levelsBack').onclick = to; }],
   ['The last surahs', 'last surahs short juz amma', (b, to) => { openSurahs(); $('surahBack').onclick = openSurahs; $('surahsBack').onclick = to; }], ['History questions', 'history questions quiz sahaba', (b, to) => { openHistory(); $('historyBack').onclick = to; }],
-  ['Reference lists', 'lists reference companions scholars scientists events questions', (b, to) => withRefs(b, () => { openLists(); $('listsBack').onclick = to; })], ['What does Mishkat mean?', 'mishkat meaning name lamp', (b, to) => { screen('about'); $('aboutBack').onclick = to; }]];
+  ['Reference lists', 'lists reference companions scholars scientists events questions', (b, to) => withRefs(b, () => { openLists(); $('listsBack').onclick = to; })], ['How to use Mishkat', 'help how tutorial guide instructions tour start use manual', (b, to) => openHow(to, true)], ['What does Mishkat mean?', 'mishkat meaning name lamp', (b, to) => { screen('about'); $('aboutBack').onclick = to; }]];
 // a page opened from the search leads back to it; from the main page on, every page leads back to the main page again
 function homeBacks() { for (const i of ['pagesBack', 'reviseBack', 'hifzBack', 'rootsBack', 'freqBack', 'quizBack', 'guideBack', 'listenBack', 'remoteBack', 'customBack', 'levelsBack', 'surahsBack', 'historyBack', 'listsBack']) $(i).onclick = openHome; $('topicBack').onclick = openHistory; $('surahBack').onclick = openSurahs; }
 let found8 = null, findRun = 0, finding = {};     // found8: what can be searched, by kind; it grows as the files arrive
