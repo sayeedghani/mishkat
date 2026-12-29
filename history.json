@@ -1,0 +1,2936 @@
+{
+ "sections": [
+  {
+   "title": "History of the Sahaba",
+   "topics": [
+    {
+     "id": "ten",
+     "title": "The ten promised Paradise",
+     "ar": "العشرة المبشّرون بالجنّة",
+     "also": "Al-Ashara al-Mubashshara",
+     "intro": "Al-Ashara al-Mubashshara are ten companions whom the Prophet Muhammad, peace be upon him, named as people of Paradise while they were still alive.",
+     "note": "The list of the ten comes from the hadith in Jami at-Tirmidhi.",
+     "people": [
+      {
+       "id": "abubakr",
+       "name": "Abu Bakr as-Siddiq",
+       "ar": "أبو بكر الصدّيق",
+       "known": "The first caliph",
+       "facts": [
+        "The Prophet's closest friend, and the first free man to accept Islam.",
+        "He was with the Prophet in the cave during the Hijrah.",
+        "As caliph he had the Quran gathered, in the care of Zayd ibn Thabit.",
+        "He is buried beside the Prophet."
+       ],
+       "explore": [
+        "q9_40",
+        "h_cave",
+        "h_gather",
+        "t9_40",
+        "v_abubakr",
+        "a_abubakr",
+        "a_lp",
+        "y_A9LJ_o2xqZc",
+        "y_utKZzIWZ0I4",
+        "y_ptvkYQuWgmU",
+        "y_eOYW4vKaKpc",
+        "y_j7-g4qhe5bg",
+        "w_abubakr"
+       ],
+       "mentions": [
+        "hijrah",
+        "gathering",
+        "zaydthabit"
+       ]
+      },
+      {
+       "id": "umar",
+       "name": "Umar ibn al-Khattab",
+       "ar": "عمر بن الخطّاب",
+       "known": "The second caliph, called al-Faruq",
+       "facts": [
+        "Al-Faruq means the one who separates truth from falsehood.",
+        "He accepted Islam after hearing the Quran recited in his sister's home.",
+        "He urged that the Quran be gathered into one book after many who knew it by heart died in battle.",
+        "As caliph he was known for strict justice and a simple life."
+       ],
+       "explore": [
+        "q20_14",
+        "h_gather",
+        "h_said",
+        "t20_14",
+        "v_umar",
+        "a_umar",
+        "a_lp",
+        "y_bFN-YAs97bU",
+        "y_q2bsjom_y8o",
+        "y_dAZPkwAo0lE",
+        "y_j7-g4qhe5bg",
+        "y_BRGtwko1k3E",
+        "w_umar"
+       ],
+       "mentions": [
+        "fatimakh",
+        "gathering",
+        "said"
+       ]
+      },
+      {
+       "id": "uthman",
+       "name": "Uthman ibn Affan",
+       "ar": "عثمان بن عفّان",
+       "known": "The third caliph, called Dhun-Nurayn",
+       "facts": [
+        "Dhun-Nurayn means the one with two lights: he married two daughters of the Prophet, Ruqayya and, after her death, Umm Kulthum.",
+        "He bought the well of Rumah and made its water free for the Muslims.",
+        "As caliph he had standard copies of the Quran sent to the provinces."
+       ],
+       "explore": [
+        "q2_261",
+        "h_badr",
+        "h_copies",
+        "t2_261",
+        "v_uthman",
+        "a_uthman",
+        "a_lp",
+        "y_uGd7x9w4u1o",
+        "y_q7P58swk9MM",
+        "y_zNpV3UqwyDU",
+        "y_2ZQsVb97wX0",
+        "y_UL66Hz1zCHE",
+        "y_mDqtRYJx3aE",
+        "y_j7-g4qhe5bg",
+        "w_uthman"
+       ],
+       "mentions": [
+        "ruqayya",
+        "ummkulthum",
+        "rumah",
+        "badr",
+        "tabuk",
+        "gathering"
+       ]
+      },
+      {
+       "id": "ali",
+       "name": "Ali ibn Abi Talib",
+       "ar": "عليّ بن أبي طالب",
+       "known": "The fourth caliph",
+       "facts": [
+        "The Prophet's cousin, raised in his household, and the husband of his daughter Fatima.",
+        "He slept in the Prophet's bed on the night of the Hijrah.",
+        "He carried the banner at Khaybar."
+       ],
+       "explore": [
+        "q8_30",
+        "h_khaybar",
+        "t8_30",
+        "v_fatima",
+        "v_ali",
+        "a_ali",
+        "a_lp",
+        "y_uaUIcPvuKxE",
+        "y_utKZzIWZ0I4",
+        "y_ptvkYQuWgmU",
+        "y_eOYW4vKaKpc",
+        "y_JPOUU8DRpGc",
+        "y_oWx_sjaW17c",
+        "y_ebeAyx_E7pc",
+        "w_ali"
+       ],
+       "mentions": [
+        "hijrah",
+        "khaybar",
+        "fatima"
+       ]
+      },
+      {
+       "id": "talha",
+       "name": "Talha ibn Ubaydullah",
+       "ar": "طلحة بن عبيد الله",
+       "known": "Defender at Uhud",
+       "facts": [
+        "One of the first eight Muslims.",
+        "He shielded the Prophet with his own body at Uhud, and his hand was left paralysed."
+       ],
+       "explore": [
+        "q33_23",
+        "h_talha",
+        "t33_23",
+        "v_talha",
+        "a_talha",
+        "a_lp",
+        "v_yq",
+        "y_YtpKPVI3c4M",
+        "y_ahHVQuvhUtg",
+        "y_CPWL76pGaBI",
+        "y_2ZQsVb97wX0",
+        "w_talha"
+       ],
+       "mentions": [
+        "uhud"
+       ]
+      },
+      {
+       "id": "zubayr",
+       "name": "Az-Zubayr ibn al-Awwam",
+       "ar": "الزبير بن العوّام",
+       "known": "The disciple (hawari) of the Prophet",
+       "facts": [
+        "The son of the Prophet's aunt Safiyya.",
+        "At the Battle of the Trench he volunteered each time the Prophet asked for news of the enemy. The Prophet said every prophet has a disciple, and his was az-Zubayr."
+       ],
+       "explore": [
+        "q33_9",
+        "h_hawari",
+        "t33_9",
+        "v_zubayr",
+        "a_zubayr",
+        "a_lp",
+        "y_lSoiXLRKE5k",
+        "y_s6CGxZbH4CY",
+        "y_2ZQsVb97wX0",
+        "w_zubayr"
+       ],
+       "mentions": [
+        "safiyya",
+        "trench"
+       ]
+      },
+      {
+       "id": "abdurrahman",
+       "name": "Abd ar-Rahman ibn Awf",
+       "ar": "عبد الرحمن بن عوف",
+       "known": "The generous merchant",
+       "facts": [
+        "He left his wealth behind in Makkah. His Ansari brother, Sa'd ibn ar-Rabi, offered him half of all he owned, but he asked only the way to the market.",
+        "He became wealthy through trade and gave generously, especially for the Tabuk expedition."
+       ],
+       "explore": [
+        "q59_9",
+        "h_market",
+        "h_brother",
+        "t59_9",
+        "v_abdurrahman",
+        "a_abdurrahman",
+        "a_lp",
+        "y_EihufTKtrOY",
+        "y_HhNS_0PV1Vo",
+        "y_UL66Hz1zCHE",
+        "y_mDqtRYJx3aE",
+        "w_abdurrahman"
+       ],
+       "mentions": [
+        "sadrabi",
+        "brotherhood",
+        "tabuk"
+       ]
+      },
+      {
+       "id": "sad",
+       "name": "Sa'd ibn Abi Waqqas",
+       "ar": "سعد بن أبي وقّاص",
+       "known": "The archer",
+       "facts": [
+        "The first to shoot an arrow in the path of Allah.",
+        "He led the Muslim army to victory at al-Qadisiyyah."
+       ],
+       "explore": [
+        "q31_15",
+        "h_arrow",
+        "t31_15",
+        "v_sad",
+        "a_sad",
+        "a_lp",
+        "y_PCnITZ21XjE",
+        "y_HIw8YpKMM8w",
+        "y_r2cEIDZwG5M",
+        "w_sad"
+       ],
+       "mentions": [
+        "qadisiyyah"
+       ]
+      },
+      {
+       "id": "said",
+       "name": "Sa'id ibn Zayd",
+       "ar": "سعيد بن زيد",
+       "known": "An early believer",
+       "facts": [
+        "His father, Zayd ibn Amr, followed the faith of Ibrahim before Islam came.",
+        "He married Umar's sister Fatima, and it was in their home that Umar heard the Quran.",
+        "He narrated one of the hadiths that name the ten."
+       ],
+       "explore": [
+        "q3_67",
+        "h_said",
+        "h_zayd",
+        "h_ten",
+        "t3_67",
+        "v_zaydamr",
+        "v_said",
+        "a_said",
+        "a_lp",
+        "y_BRGtwko1k3E",
+        "y_bFN-YAs97bU",
+        "y_q2bsjom_y8o",
+        "y_dAZPkwAo0lE",
+        "w_said"
+       ],
+       "mentions": [
+        "zaydamr",
+        "fatimakh",
+        "umar"
+       ]
+      },
+      {
+       "id": "abuubayda",
+       "name": "Abu Ubayda ibn al-Jarrah",
+       "ar": "أبو عبيدة بن الجرّاح",
+       "known": "The trustworthy one of this ummah",
+       "facts": [
+        "The Prophet said every nation has a trustworthy one, and that of this nation is Abu Ubayda.",
+        "He commanded the Muslims in Syria.",
+        "He died in the plague of Amwas."
+       ],
+       "explore": [
+        "q9_100",
+        "h_trust",
+        "h_plague",
+        "t9_100",
+        "v_abuubayda",
+        "a_abuubayda",
+        "a_lp",
+        "y_iJ3rAaP01c8",
+        "w_abuubayda"
+       ],
+       "mentions": [
+        "amwas"
+       ]
+      }
+     ],
+     "others": [
+      "Bilal ibn Rabah",
+      "Khalid ibn al-Walid",
+      "Hamza ibn Abd al-Muttalib",
+      "Salman al-Farsi",
+      "Abu Hurayra",
+      "Mus'ab ibn Umayr"
+     ],
+     "questions": [
+      {
+       "id": "meaning",
+       "q": "What does al-Ashara al-Mubashshara mean?",
+       "a": "The ten given glad tidings",
+       "wrong": [
+        "The ten who memorised the Quran",
+        "The ten leaders of Madinah",
+        "The ten letters of the Prophet"
+       ],
+       "why": "The Prophet named ten companions and gave them the good news of Paradise during their lives.",
+       "src": "Jami at-Tirmidhi 3747 and 3748",
+       "explore": [
+        "q9_100",
+        "h_ten",
+        "h_ten2",
+        "h_virtues",
+        "t9_100",
+        "v_series",
+        "a_intro",
+        "a_lp",
+        "y_sahaba",
+        "y_A9LJ_o2xqZc",
+        "y_bFN-YAs97bU",
+        "y_q2bsjom_y8o",
+        "y_dAZPkwAo0lE",
+        "y_uGd7x9w4u1o",
+        "y_uaUIcPvuKxE",
+        "v_yq",
+        "y_lSoiXLRKE5k",
+        "y_EihufTKtrOY",
+        "y_PCnITZ21XjE",
+        "y_BRGtwko1k3E",
+        "y_iJ3rAaP01c8"
+       ],
+       "mentions": [
+        "ten",
+        "abubakr",
+        "umar",
+        "uthman",
+        "ali",
+        "talha",
+        "zubayr",
+        "abdurrahman",
+        "sad",
+        "said",
+        "abuubayda"
+       ]
+      },
+      {
+       "id": "narrator",
+       "q": "Who is one of the ten and also narrated the hadith that names them all, Tirmidhi 3747?",
+       "who": "abdurrahman",
+       "why": "Abd ar-Rahman ibn Awf narrated Tirmidhi 3747. Another of the ten, Sa'id ibn Zayd, narrated the version in Tirmidhi 3748.",
+       "src": "Jami at-Tirmidhi 3747 and 3748",
+       "no": [
+        "said"
+       ],
+       "explore": [
+        "q59_9",
+        "h_ten2",
+        "h_ten",
+        "t59_9",
+        "v_abdurrahman",
+        "a_abdurrahman",
+        "a_intro",
+        "y_EihufTKtrOY",
+        "y_BRGtwko1k3E",
+        "y_sahaba"
+       ],
+       "mentions": [
+        "abdurrahman",
+        "said",
+        "ten"
+       ]
+      },
+      {
+       "id": "caliphs",
+       "q": "Which list gives the first four caliphs in the right order?",
+       "a": "Abu Bakr, Umar, Uthman, Ali",
+       "wrong": [
+        "Umar, Abu Bakr, Ali, Uthman",
+        "Abu Bakr, Uthman, Umar, Ali",
+        "Ali, Abu Bakr, Umar, Uthman"
+       ],
+       "why": "All four are among the ten.",
+       "src": "Biographies of the ten",
+       "explore": [
+        "q9_100",
+        "h_virtues",
+        "t9_100",
+        "v_abubakr",
+        "v_umar",
+        "v_uthman",
+        "v_ali",
+        "a_abubakr",
+        "a_umar",
+        "a_uthman",
+        "a_ali",
+        "y_A9LJ_o2xqZc",
+        "y_bFN-YAs97bU",
+        "y_q2bsjom_y8o",
+        "y_dAZPkwAo0lE",
+        "y_uGd7x9w4u1o",
+        "y_uaUIcPvuKxE"
+       ],
+       "mentions": [
+        "abubakr",
+        "umar",
+        "uthman",
+        "ali"
+       ]
+      },
+      {
+       "id": "oneof",
+       "q": "Which of these companions is one of the ten?",
+       "a": "Sa'id ibn Zayd",
+       "wrong": [
+        "Bilal ibn Rabah",
+        "Khalid ibn al-Walid",
+        "Salman al-Farsi"
+       ],
+       "why": "The other three are honoured companions too, but they are not in the hadith of the ten.",
+       "src": "Jami at-Tirmidhi 3747 and 3748",
+       "explore": [
+        "q9_100",
+        "h_ten",
+        "h_ten2",
+        "t9_100",
+        "v_said",
+        "a_said",
+        "a_intro",
+        "a_lp",
+        "y_BRGtwko1k3E",
+        "y_7xedNPpAR2M",
+        "y_r2cEIDZwG5M",
+        "y_sahaba"
+       ],
+       "mentions": [
+        "said",
+        "bilal",
+        "khalid",
+        "salman",
+        "ten"
+       ]
+      },
+      {
+       "id": "notone",
+       "q": "Which of these companions is not named among the ten?",
+       "a": "Hamza ibn Abd al-Muttalib",
+       "wrong": [
+        "Talha ibn Ubaydullah",
+        "Abu Ubayda ibn al-Jarrah",
+        "Sa'd ibn Abi Waqqas"
+       ],
+       "why": "Hamza, the Prophet's uncle, is a greatly honoured companion, but he is not in the hadith of the ten.",
+       "src": "Jami at-Tirmidhi 3747 and 3748",
+       "explore": [
+        "q9_100",
+        "h_ten",
+        "h_ten2",
+        "h_virtues",
+        "t9_100",
+        "v_series",
+        "a_intro",
+        "a_lp",
+        "y_ahHVQuvhUtg",
+        "y_q2bsjom_y8o",
+        "y_dAZPkwAo0lE",
+        "v_yq",
+        "y_iJ3rAaP01c8",
+        "y_PCnITZ21XjE",
+        "y_sahaba"
+       ],
+       "mentions": [
+        "hamza",
+        "talha",
+        "abuubayda",
+        "sad",
+        "ten"
+       ]
+      },
+      {
+       "id": "cave",
+       "q": "Who was with the Prophet in the cave during the Hijrah?",
+       "who": "abubakr",
+       "why": "Abu Bakr travelled with the Prophet from Makkah to Madinah.",
+       "src": "Biographies of the ten",
+       "no": [],
+       "explore": [
+        "q9_40",
+        "h_cave",
+        "t9_40",
+        "v_abubakr",
+        "a_abubakr",
+        "a_lp",
+        "y_A9LJ_o2xqZc",
+        "y_utKZzIWZ0I4",
+        "y_ptvkYQuWgmU",
+        "y_eOYW4vKaKpc"
+       ],
+       "mentions": [
+        "abubakr",
+        "hijrah"
+       ]
+      },
+      {
+       "id": "first",
+       "q": "Who became the first caliph after the Prophet's death?",
+       "who": "abubakr",
+       "why": "Abu Bakr was chosen in 11 AH (632 CE).",
+       "src": "Biographies of the ten",
+       "no": [],
+       "explore": [
+        "q9_40",
+        "h_virtues",
+        "h_gather",
+        "t9_40",
+        "v_abubakr",
+        "a_abubakr",
+        "a_lp",
+        "y_A9LJ_o2xqZc",
+        "y_j7-g4qhe5bg"
+       ],
+       "mentions": [
+        "abubakr",
+        "gathering"
+       ]
+      },
+      {
+       "id": "faruq",
+       "q": "Who was called al-Faruq, the one who separates truth from falsehood?",
+       "who": "umar",
+       "why": "Al-Faruq is the title of Umar, the second caliph.",
+       "src": "Biographies of the ten",
+       "no": [],
+       "explore": [
+        "q20_14",
+        "h_virtues",
+        "t20_14",
+        "v_umar",
+        "a_umar",
+        "a_lp",
+        "y_bFN-YAs97bU",
+        "y_q2bsjom_y8o",
+        "y_dAZPkwAo0lE",
+        "y_j7-g4qhe5bg"
+       ],
+       "mentions": [
+        "umar",
+        "fatimakh",
+        "gathering"
+       ]
+      },
+      {
+       "id": "gather",
+       "q": "After many who knew the Quran by heart died in battle, who urged that it be gathered into one book?",
+       "who": "umar",
+       "why": "Umar urged it, and Abu Bakr, who was caliph, had it done under Zayd ibn Thabit.",
+       "src": "Biographies of the ten",
+       "no": [
+        "abubakr"
+       ],
+       "explore": [
+        "q15_9",
+        "h_gather",
+        "t15_9",
+        "v_zaydt",
+        "v_umar",
+        "a_umar",
+        "a_lp",
+        "y_bFN-YAs97bU",
+        "y_q2bsjom_y8o",
+        "y_dAZPkwAo0lE",
+        "y_A9LJ_o2xqZc",
+        "y_j7-g4qhe5bg"
+       ],
+       "mentions": [
+        "umar",
+        "abubakr",
+        "zaydthabit",
+        "gathering"
+       ]
+      },
+      {
+       "id": "sister",
+       "q": "Who accepted Islam after hearing the Quran recited in his sister's home?",
+       "who": "umar",
+       "why": "Umar's sister Fatima was married to Sa'id ibn Zayd, another of the ten.",
+       "src": "Biographies of the ten",
+       "no": [],
+       "explore": [
+        "q20_14",
+        "h_said",
+        "t20_14",
+        "v_said",
+        "a_said",
+        "v_umar",
+        "a_umar",
+        "a_lp",
+        "y_bFN-YAs97bU",
+        "y_q2bsjom_y8o",
+        "y_dAZPkwAo0lE",
+        "y_BRGtwko1k3E"
+       ],
+       "mentions": [
+        "umar",
+        "fatimakh",
+        "said"
+       ]
+      },
+      {
+       "id": "nurayn",
+       "q": "Who was called Dhun-Nurayn, the one with two lights?",
+       "who": "uthman",
+       "why": "Dhun-Nurayn is the title of Uthman.",
+       "src": "Biographies of the ten",
+       "no": [],
+       "explore": [
+        "q2_261",
+        "h_virtues",
+        "t2_261",
+        "v_uthman",
+        "a_uthman",
+        "a_lp",
+        "y_uGd7x9w4u1o"
+       ],
+       "mentions": [
+        "uthman",
+        "ruqayya",
+        "ummkulthum"
+       ]
+      },
+      {
+       "id": "whynurayn",
+       "q": "Why was Uthman called Dhun-Nurayn?",
+       "a": "He married two daughters of the Prophet",
+       "wrong": [
+        "He memorised the Quran twice",
+        "He made the Hijrah twice",
+        "He led two armies at once"
+       ],
+       "why": "He married Ruqayya and, after she died, Umm Kulthum.",
+       "src": "Biographies of the ten",
+       "explore": [
+        "q9_100",
+        "h_badr",
+        "h_virtues",
+        "t9_100",
+        "v_uthman",
+        "a_uthman",
+        "a_lp",
+        "y_uGd7x9w4u1o"
+       ],
+       "mentions": [
+        "uthman",
+        "ruqayya",
+        "ummkulthum"
+       ]
+      },
+      {
+       "id": "well",
+       "q": "Who bought the well of Rumah and made its water free for the Muslims?",
+       "who": "uthman",
+       "why": "Uthman was known for his generosity.",
+       "src": "Biographies of the ten",
+       "no": [],
+       "explore": [
+        "q2_261",
+        "h_virtues",
+        "t2_261",
+        "v_uthman",
+        "a_uthman",
+        "a_lp",
+        "y_uGd7x9w4u1o"
+       ],
+       "mentions": [
+        "uthman",
+        "rumah"
+       ]
+      },
+      {
+       "id": "copies",
+       "q": "Which caliph had standard copies of the Quran sent to the provinces?",
+       "who": "uthman",
+       "why": "This was during Uthman's time as the third caliph.",
+       "src": "Biographies of the ten",
+       "no": [],
+       "explore": [
+        "q15_9",
+        "h_copies",
+        "t15_9",
+        "v_zaydt",
+        "v_uthman",
+        "a_uthman",
+        "a_lp",
+        "y_uGd7x9w4u1o",
+        "y_j7-g4qhe5bg"
+       ],
+       "mentions": [
+        "uthman",
+        "gathering",
+        "zaydthabit"
+       ]
+      },
+      {
+       "id": "badr",
+       "q": "Why was Uthman not at the Battle of Badr?",
+       "a": "His wife Ruqayya was seriously ill",
+       "wrong": [
+        "He was in Abyssinia",
+        "He was trading in Syria",
+        "He was guarding Makkah"
+       ],
+       "why": "He stayed to care for her with the Prophet's permission.",
+       "src": "Biographies of the ten",
+       "explore": [
+        "q9_100",
+        "h_badr",
+        "t9_100",
+        "v_uthman",
+        "a_uthman",
+        "a_lp",
+        "y_uGd7x9w4u1o",
+        "y_q7P58swk9MM",
+        "y_zNpV3UqwyDU",
+        "y_2ZQsVb97wX0"
+       ],
+       "mentions": [
+        "uthman",
+        "ruqayya",
+        "badr"
+       ]
+      },
+      {
+       "id": "bed",
+       "q": "Who slept in the Prophet's bed on the night of the Hijrah?",
+       "who": "ali",
+       "why": "Ali stayed behind and later made the journey to Madinah himself.",
+       "src": "Biographies of the ten",
+       "no": [],
+       "explore": [
+        "q8_30",
+        "h_virtues",
+        "t8_30",
+        "v_ali",
+        "a_ali",
+        "a_lp",
+        "y_uaUIcPvuKxE",
+        "y_utKZzIWZ0I4",
+        "y_ptvkYQuWgmU",
+        "y_eOYW4vKaKpc"
+       ],
+       "mentions": [
+        "ali",
+        "hijrah"
+       ]
+      },
+      {
+       "id": "khaybar",
+       "q": "Who carried the banner at the Battle of Khaybar?",
+       "who": "ali",
+       "why": "The Prophet asked for Ali by name and gave him the banner.",
+       "src": "Sahih al-Bukhari 4210",
+       "no": [],
+       "explore": [
+        "q48_18",
+        "h_khaybar",
+        "t48_18",
+        "v_ali",
+        "a_ali",
+        "a_lp",
+        "y_uaUIcPvuKxE",
+        "y_JPOUU8DRpGc",
+        "y_oWx_sjaW17c",
+        "y_ebeAyx_E7pc"
+       ],
+       "mentions": [
+        "ali",
+        "khaybar"
+       ]
+      },
+      {
+       "id": "fatima",
+       "q": "Who married the Prophet's daughter Fatima?",
+       "who": "ali",
+       "why": "Ali and Fatima were the parents of Hasan and Husayn.",
+       "src": "Biographies of the ten",
+       "no": [],
+       "explore": [
+        "q9_100",
+        "h_virtues",
+        "t9_100",
+        "v_fatima",
+        "v_ali",
+        "a_ali",
+        "a_lp",
+        "y_uaUIcPvuKxE"
+       ],
+       "mentions": [
+        "ali",
+        "fatima"
+       ]
+      },
+      {
+       "id": "uhud",
+       "q": "Whose hand was left paralysed from protecting the Prophet at Uhud?",
+       "who": "talha",
+       "why": "Talha used his own hand to shield the Prophet.",
+       "src": "Sahih al-Bukhari 3724",
+       "no": [],
+       "explore": [
+        "q33_23",
+        "h_talha",
+        "t33_23",
+        "v_talha",
+        "a_talha",
+        "a_lp",
+        "v_yq",
+        "y_YtpKPVI3c4M",
+        "y_ahHVQuvhUtg",
+        "y_CPWL76pGaBI",
+        "y_2ZQsVb97wX0"
+       ],
+       "mentions": [
+        "talha",
+        "uhud"
+       ]
+      },
+      {
+       "id": "hawari",
+       "q": "Whom did the Prophet call his disciple (hawari)?",
+       "who": "zubayr",
+       "why": "He said this at the Battle of the Trench, when az-Zubayr kept volunteering to bring news of the enemy.",
+       "src": "Sahih al-Bukhari 2846",
+       "no": [],
+       "explore": [
+        "q33_9",
+        "h_hawari",
+        "t33_9",
+        "v_zubayr",
+        "a_zubayr",
+        "a_lp",
+        "y_lSoiXLRKE5k",
+        "y_s6CGxZbH4CY",
+        "y_2ZQsVb97wX0"
+       ],
+       "mentions": [
+        "zubayr",
+        "trench"
+       ]
+      },
+      {
+       "id": "safiyya",
+       "q": "Which of the ten was the son of the Prophet's aunt Safiyya?",
+       "who": "zubayr",
+       "why": "This made az-Zubayr the Prophet's cousin.",
+       "src": "Biographies of the ten",
+       "no": [],
+       "explore": [
+        "q33_9",
+        "h_hawari",
+        "h_virtues",
+        "t33_9",
+        "v_zubayr",
+        "a_zubayr",
+        "a_lp",
+        "y_lSoiXLRKE5k",
+        "y_ahHVQuvhUtg",
+        "y_q2bsjom_y8o",
+        "y_dAZPkwAo0lE",
+        "y_YtpKPVI3c4M",
+        "y_CPWL76pGaBI",
+        "y_2ZQsVb97wX0"
+       ],
+       "mentions": [
+        "zubayr",
+        "safiyya",
+        "hamza",
+        "uhud"
+       ]
+      },
+      {
+       "id": "market",
+       "q": "Who was offered half of his Ansari brother's wealth, but asked only the way to the market?",
+       "who": "abdurrahman",
+       "why": "He began trading there and became wealthy and very generous.",
+       "src": "Biographies of the ten",
+       "no": [],
+       "explore": [
+        "q59_9",
+        "h_market",
+        "t59_9",
+        "v_abdurrahman",
+        "a_abdurrahman",
+        "a_lp",
+        "y_EihufTKtrOY",
+        "y_HhNS_0PV1Vo"
+       ],
+       "mentions": [
+        "abdurrahman",
+        "sadrabi",
+        "brotherhood"
+       ]
+      },
+      {
+       "id": "brother",
+       "q": "Which man of Madinah was made the brother of Abd ar-Rahman ibn Awf?",
+       "a": "Sa'd ibn ar-Rabi",
+       "wrong": [
+        "Sa'd ibn Mu'adh",
+        "Abu Ayyub al-Ansari",
+        "Mu'adh ibn Jabal"
+       ],
+       "why": "Sa'd ibn ar-Rabi offered to share half of everything he had.",
+       "src": "Biographies of the ten",
+       "explore": [
+        "q59_9",
+        "h_brother",
+        "h_market",
+        "t59_9",
+        "v_abdurrahman",
+        "a_abdurrahman",
+        "a_lp",
+        "y_EihufTKtrOY",
+        "y_HhNS_0PV1Vo",
+        "y_YtpKPVI3c4M",
+        "y_ahHVQuvhUtg",
+        "y_CPWL76pGaBI",
+        "y_2ZQsVb97wX0"
+       ],
+       "mentions": [
+        "sadrabi",
+        "abdurrahman",
+        "brotherhood",
+        "uhud"
+       ]
+      },
+      {
+       "id": "arrow",
+       "q": "Who was the first to shoot an arrow in the path of Allah?",
+       "who": "sad",
+       "why": "Sa'd ibn Abi Waqqas was a skilled archer.",
+       "src": "Biographies of the ten",
+       "no": [],
+       "explore": [
+        "q31_15",
+        "h_arrow",
+        "t31_15",
+        "v_sad",
+        "a_sad",
+        "a_lp",
+        "y_PCnITZ21XjE",
+        "y_YtpKPVI3c4M",
+        "y_ahHVQuvhUtg",
+        "y_CPWL76pGaBI",
+        "y_2ZQsVb97wX0",
+        "y_HIw8YpKMM8w",
+        "y_r2cEIDZwG5M"
+       ],
+       "mentions": [
+        "sad",
+        "uhud",
+        "qadisiyyah"
+       ]
+      },
+      {
+       "id": "qadisiyyah",
+       "q": "Who led the Muslim army to victory at al-Qadisiyyah?",
+       "who": "sad",
+       "why": "Sa'd commanded the army there during Umar's time as caliph.",
+       "src": "Biographies of the ten",
+       "no": [],
+       "explore": [
+        "q31_15",
+        "h_virtues",
+        "t31_15",
+        "v_sad",
+        "a_sad",
+        "a_lp",
+        "y_PCnITZ21XjE",
+        "y_HIw8YpKMM8w",
+        "y_r2cEIDZwG5M",
+        "y_bFN-YAs97bU",
+        "y_q2bsjom_y8o",
+        "y_dAZPkwAo0lE"
+       ],
+       "mentions": [
+        "sad",
+        "qadisiyyah",
+        "umar"
+       ]
+      },
+      {
+       "id": "brotherinlaw",
+       "q": "Which of the ten was married to Umar's sister Fatima?",
+       "who": "said",
+       "why": "Sa'id and Fatima had accepted Islam before Umar did.",
+       "src": "Biographies of the ten",
+       "no": [],
+       "explore": [
+        "q20_14",
+        "h_said",
+        "t20_14",
+        "v_said",
+        "a_said",
+        "a_lp",
+        "y_BRGtwko1k3E",
+        "y_bFN-YAs97bU",
+        "y_q2bsjom_y8o",
+        "y_dAZPkwAo0lE"
+       ],
+       "mentions": [
+        "said",
+        "fatimakh",
+        "umar"
+       ]
+      },
+      {
+       "id": "zayd",
+       "q": "Whose father, Zayd ibn Amr, followed the faith of Ibrahim before Islam came?",
+       "who": "said",
+       "why": "Sa'id ibn Zayd grew up in a home that worshipped Allah alone.",
+       "src": "Biographies of the ten",
+       "no": [],
+       "explore": [
+        "q3_67",
+        "h_zayd",
+        "t3_67",
+        "v_zaydamr",
+        "v_said",
+        "a_said",
+        "a_lp",
+        "y_BRGtwko1k3E",
+        "y_bFN-YAs97bU",
+        "y_sahaba"
+       ],
+       "mentions": [
+        "said",
+        "zaydamr",
+        "fatimakh",
+        "ten"
+       ]
+      },
+      {
+       "id": "trust",
+       "q": "Whom did the Prophet call the trustworthy one of this ummah?",
+       "who": "abuubayda",
+       "why": "His title in Arabic is Amin al-Ummah.",
+       "src": "Sahih al-Bukhari 7255",
+       "no": [],
+       "explore": [
+        "q9_100",
+        "h_trust",
+        "t9_100",
+        "v_abuubayda",
+        "a_abuubayda",
+        "a_lp",
+        "y_iJ3rAaP01c8",
+        "y_sahaba"
+       ],
+       "mentions": [
+        "abuubayda",
+        "amwas",
+        "ten"
+       ]
+      },
+      {
+       "id": "amwas",
+       "q": "Which of the ten commanded in Syria and died in the plague of Amwas?",
+       "who": "abuubayda",
+       "why": "The plague struck in 18 AH (639 CE).",
+       "src": "Biographies of the ten",
+       "no": [],
+       "explore": [
+        "q9_100",
+        "h_plague",
+        "t9_100",
+        "v_abuubayda",
+        "a_abuubayda",
+        "a_lp",
+        "y_iJ3rAaP01c8",
+        "y_bFN-YAs97bU",
+        "y_q2bsjom_y8o",
+        "y_dAZPkwAo0lE"
+       ],
+       "mentions": [
+        "abuubayda",
+        "amwas",
+        "umar"
+       ]
+      }
+     ],
+     "sources": [
+      [
+       "Jami at-Tirmidhi 3748 (the ten named)",
+       "https://sunnah.com/tirmidhi:3748"
+      ],
+      [
+       "Sahih al-Bukhari 2846 (the disciple)",
+       "https://www.sunnah.com/bukhari:2846"
+      ],
+      [
+       "Sahih al-Bukhari 3724 (Talha at Uhud)",
+       "https://sunnah.com/bukhari:3724"
+      ],
+      [
+       "Sahih al-Bukhari 4210 (the banner at Khaybar)",
+       "https://www.islamicfinder.org/hadith/bukhari/al-maghazi/4210"
+      ],
+      [
+       "Sahih al-Bukhari 7255 (the trustworthy one)",
+       "https://sunnah.com/bukhari/95"
+      ],
+      [
+       "Companions Promised Paradise, The Last Prophet",
+       "https://lastprophet.info/companions-promised-paradise-ashara-mubashara"
+      ],
+      [
+       "10 Sahaba Who Were Promised Paradise, IslamicFinder",
+       "https://www.islamicfinder.org/news/10-sahaba-who-were-promised-paradise/"
+      ]
+     ],
+     "resources": {
+      "q9_100": {
+       "k": "quran",
+       "title": "At-Tawbah 9:100",
+       "note": "Allah is pleased with the first believers among the Emigrants and the Helpers.",
+       "url": "https://quran.com/9/100",
+       "ar": "وَٱلسَّـٰبِقُونَ ٱلۡأَوَّلُونَ مِنَ ٱلۡمُهَٰجِرِينَ وَٱلۡأَنصَارِ وَٱلَّذِينَ ٱتَّبَعُوهُم بِإِحۡسَٰنࣲ رَّضِيَ ٱللَّهُ عَنۡهُمۡ وَرَضُواْ عَنۡهُ وَأَعَدَّ لَهُمۡ جَنَّـٰتࣲ تَجۡرِي تَحۡتَهَا ٱلۡأَنۡهَٰرُ خَٰلِدِينَ فِيهَآ أَبَدࣰاۚ ذَٰلِكَ ٱلۡفَوۡزُ ٱلۡعَظِيمُ",
+       "en": "And the first to lead the way, of the Muhajirin and the Ansar, and those who followed them in goodness - Allah is well pleased with them and they are well pleased with Him, and He hath made ready for them Gardens underneath which rivers flow, wherein they will abide for ever. That is the supreme triumph"
+      },
+      "t9_100": {
+       "k": "tafsir",
+       "title": "Tafsir Ibn Kathir on At-Tawbah 9:100",
+       "note": "On the virtues of the companions.",
+       "url": "https://www.alim.org/quran/tafsir/ibn-kathir/surah/9/100/"
+      },
+      "q9_40": {
+       "k": "quran",
+       "title": "At-Tawbah 9:40",
+       "note": "On the Prophet and his companion in the cave.",
+       "url": "https://quran.com/9/40",
+       "ar": "إِلَّا تَنصُرُوهُ فَقَدۡ نَصَرَهُ ٱللَّهُ إِذۡ أَخۡرَجَهُ ٱلَّذِينَ كَفَرُواْ ثَانِيَ ٱثۡنَيۡنِ إِذۡ هُمَا فِي ٱلۡغَارِ إِذۡ يَقُولُ لِصَٰحِبِهِۦ لَا تَحۡزَنۡ إِنَّ ٱللَّهَ مَعَنَاۖ فَأَنزَلَ ٱللَّهُ سَكِينَتَهُۥ عَلَيۡهِ وَأَيَّدَهُۥ بِجُنُودࣲ لَّمۡ تَرَوۡهَا وَجَعَلَ كَلِمَةَ ٱلَّذِينَ كَفَرُواْ ٱلسُّفۡلَىٰۗ وَكَلِمَةُ ٱللَّهِ هِيَ ٱلۡعُلۡيَاۗ وَٱللَّهُ عَزِيزٌ حَكِيمٌ",
+       "en": "If ye help him not, still Allah helped him when those who disbelieve drove him forth, the second of two; when they two were in the cave, when he said unto his comrade: Grieve not. Lo! Allah is with us. Then Allah caused His peace of reassurance to descend upon him and supported him with hosts ye cannot see, and made the word of those who disbelieved the nethermost, while Allah's Word it was that became the uppermost. Allah is Mighty, Wise"
+      },
+      "t9_40": {
+       "k": "tafsir",
+       "title": "Tafsir Ibn Kathir on At-Tawbah 9:40",
+       "note": "Tells how Abu Bakr hid with the Prophet in the cave of Thawr.",
+       "url": "https://quran.com/en/9:40/tafsirs/en-tafisr-ibn-kathir"
+      },
+      "q20_14": {
+       "k": "quran",
+       "title": "Taha 20:14",
+       "note": "From Surah Ta-Ha, the surah said to have been recited in the home of Umar's sister.",
+       "url": "https://quran.com/20/14",
+       "ar": "إِنَّنِيٓ أَنَا ٱللَّهُ لَآ إِلَٰهَ إِلَّآ أَنَا۠ فَٱعۡبُدۡنِي وَأَقِمِ ٱلصَّلَوٰةَ لِذِكۡرِيٓ",
+       "en": "Lo! I, even I, am Allah, There is no Allah save Me. So serve Me and establish worship for My remembrance"
+      },
+      "t20_14": {
+       "k": "tafsir",
+       "title": "Tafsir Ibn Kathir on Taha 20:14",
+       "note": "Commentary on these ayat of Surah Ta-Ha.",
+       "url": "https://quran.com/en/20:14/tafsirs/en-tafisr-ibn-kathir"
+      },
+      "q15_9": {
+       "k": "quran",
+       "title": "Al-Hijr 15:9",
+       "note": "Allah promises to guard the Quran.",
+       "url": "https://quran.com/15/9",
+       "ar": "إِنَّا نَحۡنُ نَزَّلۡنَا ٱلذِّكۡرَ وَإِنَّا لَهُۥ لَحَٰفِظُونَ",
+       "en": "Lo! We, even We, reveal the Reminder, and lo! We verily are its Guardian"
+      },
+      "t15_9": {
+       "k": "tafsir",
+       "title": "Tafsir Ibn Kathir on Al-Hijr 15:9",
+       "note": "On how the Quran is protected.",
+       "url": "https://quran.com/en/15:9/tafsirs/en-tafisr-ibn-kathir"
+      },
+      "q2_261": {
+       "k": "quran",
+       "title": "Al-Baqarah 2:261",
+       "note": "On the reward of those who spend in the way of Allah.",
+       "url": "https://quran.com/2/261",
+       "ar": "مَّثَلُ ٱلَّذِينَ يُنفِقُونَ أَمۡوَٰلَهُمۡ فِي سَبِيلِ ٱللَّهِ كَمَثَلِ حَبَّةٍ أَنۢبَتَتۡ سَبۡعَ سَنَابِلَ فِي كُلِّ سُنۢبُلَةࣲ مِّاْئَةُ حَبَّةࣲۗ وَٱللَّهُ يُضَٰعِفُ لِمَن يَشَآءُۚ وَٱللَّهُ وَٰسِعٌ عَلِيمٌ",
+       "en": "The likeness of those who spend their wealth in Allah's way is as the likeness of a grain which groweth seven ears, in every ear a hundred grains. Allah giveth increase manifold to whom He will. Allah is All-Embracing, All-Knowing"
+      },
+      "t2_261": {
+       "k": "tafsir",
+       "title": "Tafsir Ibn Kathir on Al-Baqarah 2:261",
+       "note": "On the reward of charity.",
+       "url": "https://quran.com/en/2:261/tafsirs/en-tafisr-ibn-kathir"
+      },
+      "q8_30": {
+       "k": "quran",
+       "title": "Al-Anfal 8:30",
+       "note": "On the plot against the Prophet in Makkah, before the Hijrah.",
+       "url": "https://quran.com/8/30",
+       "ar": "وَإِذۡ يَمۡكُرُ بِكَ ٱلَّذِينَ كَفَرُواْ لِيُثۡبِتُوكَ أَوۡ يَقۡتُلُوكَ أَوۡ يُخۡرِجُوكَۚ وَيَمۡكُرُونَ وَيَمۡكُرُ ٱللَّهُۖ وَٱللَّهُ خَيۡرُ ٱلۡمَٰكِرِينَ",
+       "en": "And when those who disbelieve plot against thee (O Muhammad) to wound thee fatally, or to kill thee or to drive thee forth; they plot, but Allah (also) plotteth; and Allah is the best of plotters"
+      },
+      "t8_30": {
+       "k": "tafsir",
+       "title": "Ma'arif al-Qur'an on Al-Anfal 8:30",
+       "note": "Tells how Ali slept in the Prophet's bed that night.",
+       "url": "https://quran.com/8:30/tafsirs/en-tafsir-maarif-ul-quran"
+      },
+      "q48_18": {
+       "k": "quran",
+       "title": "Al-Fath 48:18",
+       "note": "Allah promises the believers a victory near at hand, which commentators link with Khaybar.",
+       "url": "https://quran.com/48/18",
+       "ar": "۞لَّقَدۡ رَضِيَ ٱللَّهُ عَنِ ٱلۡمُؤۡمِنِينَ إِذۡ يُبَايِعُونَكَ تَحۡتَ ٱلشَّجَرَةِ فَعَلِمَ مَا فِي قُلُوبِهِمۡ فَأَنزَلَ ٱلسَّكِينَةَ عَلَيۡهِمۡ وَأَثَٰبَهُمۡ فَتۡحࣰا قَرِيبࣰا",
+       "en": "Allah was well pleased with the believers when they swore allegiance unto thee beneath the tree, and He knew what was in their hearts, and He sent down peace of reassurance on them, and hath rewarded them with a near victory"
+      },
+      "t48_18": {
+       "k": "tafsir",
+       "title": "Tafsir Ibn Kathir on Al-Fath 48:18",
+       "note": "On the pledge at Hudaybiyah and the victory that followed.",
+       "url": "https://quran.com/en/48:18/tafsirs/en-tafisr-ibn-kathir"
+      },
+      "q33_23": {
+       "k": "quran",
+       "title": "Al-Ahzab 33:23",
+       "note": "On believers who were true to their covenant with Allah.",
+       "url": "https://quran.com/33/23",
+       "ar": "مِّنَ ٱلۡمُؤۡمِنِينَ رِجَالࣱ صَدَقُواْ مَا عَٰهَدُواْ ٱللَّهَ عَلَيۡهِۖ فَمِنۡهُم مَّن قَضَىٰ نَحۡبَهُۥ وَمِنۡهُم مَّن يَنتَظِرُۖ وَمَا بَدَّلُواْ تَبۡدِيلࣰا",
+       "en": "Of the believers are men who are true to that which they covenanted with Allah. Some of them have paid their vow by death (in battle), and some of them still are waiting; and they have not altered in the least"
+      },
+      "t33_23": {
+       "k": "tafsir",
+       "title": "Tafsir Ibn Kathir on Al-Ahzab 33:23",
+       "note": "Includes a narration that Talha is one of those meant.",
+       "url": "https://quran.com/en/al-ahzab/23/tafsirs/en-tafisr-ibn-kathir"
+      },
+      "q33_9": {
+       "k": "quran",
+       "title": "Al-Ahzab 33:9",
+       "note": "On the Battle of the Trench.",
+       "url": "https://quran.com/33/9",
+       "ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱذۡكُرُواْ نِعۡمَةَ ٱللَّهِ عَلَيۡكُمۡ إِذۡ جَآءَتۡكُمۡ جُنُودࣱ فَأَرۡسَلۡنَا عَلَيۡهِمۡ رِيحࣰا وَجُنُودࣰا لَّمۡ تَرَوۡهَاۚ وَكَانَ ٱللَّهُ بِمَا تَعۡمَلُونَ بَصِيرًا",
+       "en": "O ye who believe! Remember Allah's favour unto you when there came against you hosts, and We sent against them a great wind and hosts ye could not see. And Allah is ever Seer of what ye do"
+      },
+      "t33_9": {
+       "k": "tafsir",
+       "title": "Tafsir Ibn Kathir on Al-Ahzab 33:9",
+       "note": "Tells the story of the Battle of the Trench.",
+       "url": "https://quran.com/en/33:9/tafsirs/en-tafisr-ibn-kathir"
+      },
+      "q59_9": {
+       "k": "quran",
+       "title": "Al-Hashr 59:9",
+       "note": "On the Helpers of Madinah, who put others before themselves.",
+       "url": "https://quran.com/59/9",
+       "ar": "وَٱلَّذِينَ تَبَوَّءُو ٱلدَّارَ وَٱلۡإِيمَٰنَ مِن قَبۡلِهِمۡ يُحِبُّونَ مَنۡ هَاجَرَ إِلَيۡهِمۡ وَلَا يَجِدُونَ فِي صُدُورِهِمۡ حَاجَةࣰ مِّمَّآ أُوتُواْ وَيُؤۡثِرُونَ عَلَىٰٓ أَنفُسِهِمۡ وَلَوۡ كَانَ بِهِمۡ خَصَاصَةࣱۚ وَمَن يُوقَ شُحَّ نَفۡسِهِۦ فَأُوْلَـٰٓئِكَ هُمُ ٱلۡمُفۡلِحُونَ",
+       "en": "Those who entered the city and the faith before them love those who flee unto them for refuge, and find in their breasts no need for that which hath been given them, but prefer (the fugitives) above themselves though poverty become their lot. And whoso is saved from his own avarice - such are they who are successful"
+      },
+      "t59_9": {
+       "k": "tafsir",
+       "title": "Tafsir Ibn Kathir on Al-Hashr 59:9",
+       "note": "On the generosity of the Helpers.",
+       "url": "https://www.alim.org/quran/tafsir/ibn-kathir/surah/59/9/"
+      },
+      "q31_15": {
+       "k": "quran",
+       "title": "Luqman 31:15",
+       "note": "On staying kind to parents who oppose your faith. It is linked with Sa'd and his mother.",
+       "url": "https://quran.com/31/15",
+       "ar": "وَإِن جَٰهَدَاكَ عَلَىٰٓ أَن تُشۡرِكَ بِي مَا لَيۡسَ لَكَ بِهِۦ عِلۡمࣱ فَلَا تُطِعۡهُمَاۖ وَصَاحِبۡهُمَا فِي ٱلدُّنۡيَا مَعۡرُوفࣰاۖ وَٱتَّبِعۡ سَبِيلَ مَنۡ أَنَابَ إِلَيَّۚ ثُمَّ إِلَيَّ مَرۡجِعُكُمۡ فَأُنَبِّئُكُم بِمَا كُنتُمۡ تَعۡمَلُونَ",
+       "en": "But if they strive with thee to make thee ascribe unto Me as partner that of which thou hast no knowledge, then obey them not. Consort with them in the world kindly, and follow the path of him who repenteth unto Me. Then unto Me will be your return, and I shall tell you what ye used to do"
+      },
+      "t31_15": {
+       "k": "tafsir",
+       "title": "Tafsir Ibn Kathir on Luqman 31:15",
+       "note": "On duty to parents and its limits.",
+       "url": "https://quran.com/en/31:15/tafsirs/en-tafisr-ibn-kathir"
+      },
+      "q3_67": {
+       "k": "quran",
+       "title": "Ali 'Imran 3:67",
+       "note": "On the pure faith of Ibrahim.",
+       "url": "https://quran.com/3/67",
+       "ar": "مَا كَانَ إِبۡرَٰهِيمُ يَهُودِيࣰّا وَلَا نَصۡرَانِيࣰّا وَلَٰكِن كَانَ حَنِيفࣰا مُّسۡلِمࣰا وَمَا كَانَ مِنَ ٱلۡمُشۡرِكِينَ",
+       "en": "Abraham was not a Jew, nor yet a Christian; but he was an upright man who had surrendered (to Allah), and he was not of the idolaters"
+      },
+      "t3_67": {
+       "k": "tafsir",
+       "title": "Tafsir Ibn Kathir on Ali 'Imran 3:67",
+       "note": "On the faith of Ibrahim.",
+       "url": "https://quran.com/en/3:67/tafsirs/en-tafisr-ibn-kathir"
+      },
+      "h_ten": {
+       "k": "hadith",
+       "title": "Jami at-Tirmidhi 3748",
+       "note": "The ten named, narrated by Sa'id ibn Zayd.",
+       "url": "https://sunnah.com/tirmidhi:3748"
+      },
+      "h_ten2": {
+       "k": "hadith",
+       "title": "Jami at-Tirmidhi 3747",
+       "note": "The ten named, narrated by Abd ar-Rahman ibn Awf.",
+       "url": "https://www.abuaminaelias.com/dailyhadithonline/2013/01/06/ten-sahabah-promised-jannah/"
+      },
+      "h_virtues": {
+       "k": "hadith",
+       "title": "Sahih al-Bukhari, Book 62",
+       "note": "A whole book on the virtues of the companions.",
+       "url": "https://sunnah.com/bukhari/62"
+      },
+      "h_cave": {
+       "k": "hadith",
+       "title": "Sahih al-Bukhari 3653",
+       "note": "Abu Bakr's own account of the cave.",
+       "url": "https://sunnah.com/bukhari:3653"
+      },
+      "h_gather": {
+       "k": "hadith",
+       "title": "Sahih al-Bukhari 4986",
+       "note": "Zayd ibn Thabit tells how the Quran was gathered.",
+       "url": "https://sunnah.com/bukhari:4986"
+      },
+      "h_copies": {
+       "k": "hadith",
+       "title": "Sahih al-Bukhari 4987",
+       "note": "Uthman has copies made and sent out.",
+       "url": "https://sunnah.com/bukhari:4987"
+      },
+      "h_badr": {
+       "k": "hadith",
+       "title": "Sahih al-Bukhari 3130",
+       "note": "Why Uthman was not at Badr.",
+       "url": "https://sunnah.com/bukhari:3130"
+      },
+      "h_khaybar": {
+       "k": "hadith",
+       "title": "Sahih al-Bukhari 4210",
+       "note": "The banner is given to Ali.",
+       "url": "https://www.islamicfinder.org/hadith/bukhari/al-maghazi/4210"
+      },
+      "h_talha": {
+       "k": "hadith",
+       "title": "Sahih al-Bukhari 3724",
+       "note": "Talha's hand, paralysed while protecting the Prophet.",
+       "url": "https://sunnah.com/bukhari:3724"
+      },
+      "h_hawari": {
+       "k": "hadith",
+       "title": "Sahih al-Bukhari 2846",
+       "note": "\"My disciple is az-Zubayr.\"",
+       "url": "https://sunnah.com/bukhari:2846"
+      },
+      "h_market": {
+       "k": "hadith",
+       "title": "Sahih al-Bukhari 2049",
+       "note": "Abd ar-Rahman asks the way to the market.",
+       "url": "https://sunnah.com/bukhari:2049"
+      },
+      "h_brother": {
+       "k": "hadith",
+       "title": "Sahih al-Bukhari 3780",
+       "note": "Sa'd ibn ar-Rabi offers to share his wealth.",
+       "url": "https://sunnah.com/bukhari:3780"
+      },
+      "h_arrow": {
+       "k": "hadith",
+       "title": "Sahih al-Bukhari 3728",
+       "note": "Sa'd speaks of shooting the first arrow.",
+       "url": "https://sunnah.com/bukhari:3728"
+      },
+      "h_said": {
+       "k": "hadith",
+       "title": "Sahih al-Bukhari 3862",
+       "note": "Sa'id ibn Zayd on becoming Muslim before Umar.",
+       "url": "https://sunnah.com/bukhari:3862"
+      },
+      "h_zayd": {
+       "k": "hadith",
+       "title": "Sahih al-Bukhari 3827",
+       "note": "Zayd ibn Amr searches for the faith of Ibrahim.",
+       "url": "https://sunnah.com/bukhari:3827"
+      },
+      "h_trust": {
+       "k": "hadith",
+       "title": "Sahih al-Bukhari 7255",
+       "note": "The trustworthy one of this nation.",
+       "url": "https://sunnah.com/bukhari/95"
+      },
+      "h_plague": {
+       "k": "hadith",
+       "title": "Sahih al-Bukhari 5729",
+       "note": "Umar meets Abu Ubayda when plague breaks out in Syria.",
+       "url": "https://sunnah.com/bukhari:5729"
+      },
+      "v_series": {
+       "k": "video",
+       "title": "The Firsts, full series",
+       "note": "Dr. Omar Suleiman, Yaqeen Institute",
+       "url": "https://yaqeeninstitute.org/series/the-firsts"
+      },
+      "v_yq": {
+       "k": "history",
+       "title": "Talha ibn Ubaydillah",
+       "note": "Dr. Yasir Qadhi, Lives of the Sahaba",
+       "url": "https://www.youtube.com/watch?v=6d-R9P4L2yo"
+      },
+      "v_fatima": {
+       "k": "video",
+       "title": "The First Family: Ali and Fatima",
+       "note": "Dr. Omar Suleiman, Yaqeen Institute",
+       "url": "https://yaqeeninstitute.org/watch/series/the-firsts/the-beautiful-marriage-of-ali-and-fatima"
+      },
+      "v_zaydt": {
+       "k": "video",
+       "title": "Zayd ibn Thabit: The Scribe of the Prophet",
+       "note": "Dr. Omar Suleiman, Yaqeen Institute",
+       "url": "https://yaqeeninstitute.org/watch/series/zayd-ibn-thabit-ra-the-scribe-of-the-prophet-the-firsts"
+      },
+      "a_intro": {
+       "k": "article",
+       "title": "The Ten Promised Paradise: an introduction",
+       "note": "Shaykh Faraz Rabbani, SeekersGuidance",
+       "url": "https://seekersguidance.org/articles/the-prophets-companions/the-ten-promised-paradise-an-introduction-shaykh-faraz-rabbani/"
+      },
+      "a_lp": {
+       "k": "article",
+       "title": "Companions Promised Paradise",
+       "note": "The Last Prophet",
+       "url": "https://lastprophet.info/companions-promised-paradise-ashara-mubashara"
+      },
+      "v_zaydamr": {
+       "k": "video",
+       "title": "Zaid ibn Amr: A One Man Ummah",
+       "note": "Dr. Omar Suleiman, Yaqeen Institute",
+       "url": "https://yaqeeninstitute.org/watch/series/the-firsts/zaid-ibn-amr-a-one-man-ummah"
+      },
+      "v_abubakr": {
+       "k": "video",
+       "title": "Abu Bakr, part 1: Second to None in the Pursuit of God",
+       "note": "Dr. Omar Suleiman, Yaqeen Institute",
+       "url": "https://yaqeeninstitute.org/watch/series/the-firsts/abu-bakr-al-siddiq-second-to-none-in-the-pursuit-of-god"
+      },
+      "a_abubakr": {
+       "k": "article",
+       "title": "The Ten Promised Paradise: Abu Bakr as-Siddiq",
+       "note": "Shaykh Faraz Rabbani, SeekersGuidance",
+       "url": "https://seekersguidance.org/articles/the-prophets-companions/the-ten-promised-paradise-sayyiduna-abu-bakr-al-siddiq-allah-be-pleased-with-him-shaykh-faraz-rabbani/"
+      },
+      "v_umar": {
+       "k": "video",
+       "title": "Umar ibn al-Khattab: The Convert Who Changed the World",
+       "note": "Dr. Omar Suleiman, Yaqeen Institute",
+       "url": "https://yaqeeninstitute.org/watch/series/the-firsts/omar-ibn-al-khattab-the-convert-who-changed-the-world-the-firsts"
+      },
+      "a_umar": {
+       "k": "article",
+       "title": "The Ten Promised Paradise: Umar ibn al-Khattab",
+       "note": "Shaykh Faraz Rabbani, SeekersGuidance",
+       "url": "https://seekersguidance.org/articles/the-prophets-companions/the-ten-promised-paradise-sayyiduna-umar-ibn-al-khattab-allah-be-pleased-with-him-shaykh-faraz-rabbani/"
+      },
+      "v_uthman": {
+       "k": "video",
+       "title": "Uthman ibn Affan, part 1: The Possessor of Two Lights",
+       "note": "Dr. Omar Suleiman, Yaqeen Institute",
+       "url": "https://yaqeeninstitute.org/watch/series/the-firsts/uthman-ibn-affan-the-possessor-of-two-lights"
+      },
+      "a_uthman": {
+       "k": "article",
+       "title": "The Ten Promised Paradise: Uthman ibn Affan",
+       "note": "Shaykh Faraz Rabbani, SeekersGuidance",
+       "url": "https://seekersguidance.org/articles/the-prophets-companions/the-ten-promised-paradise-sayyiduna-uthman-ibn-affan-allah-be-pleased-with-him-shaykh-faraz-rabbani/"
+      },
+      "v_ali": {
+       "k": "video",
+       "title": "Ali ibn Abi Talib: Courageous and Steadfast",
+       "note": "Dr. Omar Suleiman, Yaqeen Institute",
+       "url": "https://yaqeeninstitute.org/watch/series/the-firsts/ali-ibn-abi-talib-courageous-and-steadfast"
+      },
+      "a_ali": {
+       "k": "article",
+       "title": "The Ten Promised Paradise: Ali ibn Abi Talib",
+       "note": "Shaykh Faraz Rabbani, SeekersGuidance",
+       "url": "https://seekersguidance.org/articles/the-prophets-companions/the-ten-promised-paradise-sayyiduna-ali-ibn-abi-talib-allah-be-pleased-with-him-shaykh-faraz-rabbani/"
+      },
+      "v_talha": {
+       "k": "video",
+       "title": "Talha ibn Ubaydillah: The Living Martyr",
+       "note": "Dr. Omar Suleiman, Yaqeen Institute",
+       "url": "https://yaqeeninstitute.org/watch/series/the-firsts/talha-ibn-ubaydillah-the-living-martyr"
+      },
+      "a_talha": {
+       "k": "article",
+       "title": "The Ten Promised Paradise: Talha ibn Ubaydullah",
+       "note": "Shaykh Faraz Rabbani, SeekersGuidance",
+       "url": "https://seekersguidance.org/articles/the-prophets-companions/the-ten-promised-paradise-sayyidina-talha-ibn-ubaydillah-allah-be-pleased-with-him-shaykh-faraz-rabbani/"
+      },
+      "v_zubayr": {
+       "k": "video",
+       "title": "Zubayr ibn Awwam: The Disciple",
+       "note": "Dr. Omar Suleiman, Yaqeen Institute",
+       "url": "https://yaqeeninstitute.org/watch/series/the-firsts/zubayr-ibn-awwam-the-disciple"
+      },
+      "a_zubayr": {
+       "k": "article",
+       "title": "The Ten Promised Paradise: Az-Zubayr ibn al-Awwam",
+       "note": "Shaykh Faraz Rabbani, SeekersGuidance",
+       "url": "https://seekersguidance.org/articles/the-prophets-companions/the-ten-promised-paradise-sayyidina-zubayr-ibn-al-awwam-allah-be-pleased-with-him-shaykh-faraz-rabbani/"
+      },
+      "v_abdurrahman": {
+       "k": "video",
+       "title": "Abdurrahman ibn Awf: A Generous Soul",
+       "note": "Dr. Omar Suleiman, Yaqeen Institute",
+       "url": "https://yaqeeninstitute.org/watch/series/the-firsts/abdurrahman-ibn-awf-a-generous-soul"
+      },
+      "a_abdurrahman": {
+       "k": "article",
+       "title": "The Ten Promised Paradise: Abd ar-Rahman ibn Awf",
+       "note": "Shaykh Faraz Rabbani, SeekersGuidance",
+       "url": "https://seekersguidance.org/articles/the-prophets-companions/the-ten-promised-paradise-sayyidina-abdur-rahman-ibn-awf-allah-be-pleased-with-him-shaykh-faraz-rabbani/"
+      },
+      "v_sad": {
+       "k": "video",
+       "title": "Saad ibn Abi Waqqas: His Prayers Always Answered",
+       "note": "Dr. Omar Suleiman, Yaqeen Institute",
+       "url": "https://yaqeeninstitute.org/watch/series/the-firsts/saad-ibn-abi-waqqas-his-prayers-always-answered"
+      },
+      "a_sad": {
+       "k": "article",
+       "title": "The Ten Promised Paradise: Sa'd ibn Abi Waqqas",
+       "note": "Shaykh Faraz Rabbani, SeekersGuidance",
+       "url": "https://seekersguidance.org/articles/the-prophets-companions/the-ten-promised-paradise-sayyidina-sad-ibn-abi-waqqas-allah-be-pleased-with-him-shaykh-faraz-rabbani/"
+      },
+      "v_said": {
+       "k": "video",
+       "title": "Saeed ibn Zaid: An Answer to His Father's Prayer",
+       "note": "Dr. Omar Suleiman, Yaqeen Institute",
+       "url": "https://www.youtube.com/watch?v=xa3KALSlNmk"
+      },
+      "a_said": {
+       "k": "article",
+       "title": "The Ten Promised Paradise: Sa'id ibn Zayd",
+       "note": "Shaykh Faraz Rabbani, SeekersGuidance",
+       "url": "https://seekersguidance.org/articles/the-prophets-companions/the-ten-promised-paradise-sayyidina-said-ibn-zayd-allah-be-pleased-with-him-shaykh-faraz-rabbani/"
+      },
+      "v_abuubayda": {
+       "k": "video",
+       "title": "Abu Ubaydah ibn al-Jarrah: The Trustworthy One",
+       "note": "Dr. Omar Suleiman, Yaqeen Institute",
+       "url": "https://yaqeeninstitute.org/watch/series/the-firsts/abu-ubaydah-ibn-al-jarrah-ra-the-trustworthy-one"
+      },
+      "a_abuubayda": {
+       "k": "article",
+       "title": "The Ten Promised Paradise: Abu Ubayda ibn al-Jarrah",
+       "note": "Shaykh Faraz Rabbani, SeekersGuidance",
+       "url": "https://seekersguidance.org/articles/the-prophets-companions/the-ten-promised-paradise-sayyidina-abu-ubayda-ibn-al-jarrah-allah-be-pleased-with-him-shaykh-faraz-rabbani/"
+      },
+      "q3_123": {
+       "k": "quran",
+       "title": "Ali 'Imran 3:123",
+       "note": "On Allah's help at Badr.",
+       "url": "https://quran.com/3/123",
+       "ar": "وَلَقَدۡ نَصَرَكُمُ ٱللَّهُ بِبَدۡرࣲ وَأَنتُمۡ أَذِلَّةࣱۖ فَٱتَّقُواْ ٱللَّهَ لَعَلَّكُمۡ تَشۡكُرُونَ",
+       "en": "Allah had already given you the victory at Badr, when ye were contemptible. So observe your duty to Allah in order that ye may be thankful"
+      },
+      "q3_172": {
+       "k": "quran",
+       "title": "Ali 'Imran 3:172",
+       "note": "On those who answered the call after being wounded at Uhud.",
+       "url": "https://quran.com/3/172",
+       "ar": "ٱلَّذِينَ ٱسۡتَجَابُواْ لِلَّهِ وَٱلرَّسُولِ مِنۢ بَعۡدِ مَآ أَصَابَهُمُ ٱلۡقَرۡحُۚ لِلَّذِينَ أَحۡسَنُواْ مِنۡهُمۡ وَٱتَّقَوۡاْ أَجۡرٌ عَظِيمٌ",
+       "en": "As for those who heard the call of Allah and His messenger after the harm befell them (in the fight); for such of them as do right and ward off (evil), there is great reward"
+      },
+      "q9_117": {
+       "k": "quran",
+       "title": "At-Tawbah 9:117",
+       "note": "On those who followed the Prophet in the hour of hardship, the Tabuk expedition.",
+       "url": "https://quran.com/9/117",
+       "ar": "لَّقَد تَّابَ ٱللَّهُ عَلَى ٱلنَّبِيِّ وَٱلۡمُهَٰجِرِينَ وَٱلۡأَنصَارِ ٱلَّذِينَ ٱتَّبَعُوهُ فِي سَاعَةِ ٱلۡعُسۡرَةِ مِنۢ بَعۡدِ مَا كَادَ يَزِيغُ قُلُوبُ فَرِيقࣲ مِّنۡهُمۡ ثُمَّ تَابَ عَلَيۡهِمۡۚ إِنَّهُۥ بِهِمۡ رَءُوفࣱ رَّحِيمࣱ",
+       "en": "Allah hath turned in mercy to the Prophet, and to the Muhajirin and the Ansar who followed him in the hour of hardship. After the hearts of a party of them had almost swerved aside, then turned He unto them in mercy. Lo! He is Full of Pity, Merciful for them"
+      },
+      "v_uthman2": {
+       "k": "video",
+       "title": "Uthman ibn Affan, part 2",
+       "note": "Dr. Omar Suleiman, Yaqeen Institute",
+       "url": "https://yaqeeninstitute.org/watch/series/the-firsts/uthman-ibn-affan-the-possessor-of-two-lights-2"
+      },
+      "v_umar10": {
+       "k": "video",
+       "title": "Omar ibn al-Khattab: 10 Unique Virtues",
+       "note": "Dr. Omar Suleiman, Yaqeen Institute",
+       "url": "https://yaqeeninstitute.org/watch/series/omar-ibn-al-khattab-10-unique-virtues-the-firsts"
+      },
+      "v_jerusalem": {
+       "k": "video",
+       "title": "Omar ibn al-Khattab: The Opening of Jerusalem",
+       "note": "Dr. Omar Suleiman, Yaqeen Institute",
+       "url": "https://yaqeeninstitute.org/watch/series/the-firsts/omar-ibn-al-khattab-ra-the-opening-of-jerusalem-the-firsts-with-dr-omar-suleiman"
+      },
+      "v_fatima2": {
+       "k": "video",
+       "title": "The First Family, part 2: From Love to the Pain of Death",
+       "note": "Dr. Omar Suleiman, Yaqeen Institute",
+       "url": "https://yaqeeninstitute.org/watch/series/the-firsts/the-first-family-part-2-from-love-to-the-pain-of-death"
+      },
+      "v_safiyya": {
+       "k": "video",
+       "title": "Saffiyah bint Abdul Mutallib: A Warrior Aunt",
+       "note": "Dr. Omar Suleiman, Yaqeen Institute",
+       "url": "https://yaqeeninstitute.org/watch/series/the-firsts/saffiyah-bint-abdul-mutallib-a-warrior-aunt"
+      },
+      "v_lahab": {
+       "k": "video",
+       "title": "When Allah Guided the Children of Abu Lahab",
+       "note": "Includes the engagements of Ruqayya and Umm Kulthum before Uthman. Dr. Omar Suleiman, Yaqeen Institute",
+       "url": "https://yaqeeninstitute.org/watch/series/the-firsts/when-allah-guided-the-children-of-abu-lahab-the-firsts-omar-suleiman"
+      },
+      "v_bilal": {
+       "k": "video",
+       "title": "Bilal ibn Rabah: The Voice of Certainty",
+       "note": "Dr. Omar Suleiman, Yaqeen Institute",
+       "url": "https://yaqeeninstitute.org/watch/series/the-firsts/bilal-ibn-rabah-the-voice-of-certainty-the-firsts"
+      },
+      "v_khalid": {
+       "k": "video",
+       "title": "Khalid ibn al-Walid: Becoming the Sword of Allah",
+       "note": "Dr. Omar Suleiman, Yaqeen Institute",
+       "url": "https://yaqeeninstitute.org/watch/series/the-firsts/khalid-ibn-al-walid-ra-becoming-the-sword-of-allah-the-firsts"
+      },
+      "v_khalid2": {
+       "k": "video",
+       "title": "Khalid ibn al-Walid: The Legendary Military General",
+       "note": "Dr. Omar Suleiman, Yaqeen Institute",
+       "url": "https://yaqeeninstitute.org/watch/series/the-firsts/khalid-ibn-al-walid-ra-the-legendary-military-general-the-firsts"
+      },
+      "v_hamza": {
+       "k": "video",
+       "title": "Hamza ibn Abdulmuttalib: The Lion of Allah",
+       "note": "Dr. Omar Suleiman, Yaqeen Institute",
+       "url": "https://yaqeeninstitute.org/watch/series/the-firsts/hamza-ibn-abdulmuttalib-the-lion-of-allah"
+      },
+      "v_salman": {
+       "k": "video",
+       "title": "Salman al-Farsi: The Truth Seeker",
+       "note": "Dr. Omar Suleiman, Yaqeen Institute",
+       "url": "https://yaqeeninstitute.org/watch/series/the-firsts/salman-al-farsi-ra-the-truth-seeker-the-firsts"
+      },
+      "a_salman2": {
+       "k": "article",
+       "title": "Salman al-Farsi: Back to Persia",
+       "note": "From Madinah to the heart of the Persian empire. Dr. Omar Suleiman, Yaqeen Institute",
+       "url": "https://yaqeeninstitute.org/read/blog/salman-al-farsi-ra-back-to-persia-the-firsts"
+      },
+      "v_amwas": {
+       "k": "video",
+       "title": "The Amwas Plague, a documentary",
+       "note": "Dr. Omar Suleiman, Yaqeen Institute",
+       "url": "https://yaqeeninstitute.org/watch/series/documentaries/the-amwas-plague-the-firsts-documentary-special"
+      },
+      "v_amwas2": {
+       "k": "video",
+       "title": "The Plague that Killed Sahaba and the Coronavirus",
+       "note": "Dr. Omar Suleiman, Yaqeen Institute",
+       "url": "https://yaqeeninstitute.org/watch/series/the-firsts/the-plague-that-killed-sahaba-and-the-coronavirus"
+      },
+      "v_water": {
+       "k": "video",
+       "title": "The Right to Water, Food, and Shelter",
+       "note": "Tells the story of the well. 40 Hadiths on Social Justice, Yaqeen Institute",
+       "url": "https://yaqeeninstitute.org/watch/series/40-hadiths-on-social-justice/hadith-8-the-right-to-water-food-and-shelter-40-hadiths-on-social-justice"
+      },
+      "v_juz22": {
+       "k": "video",
+       "title": "Quran 30 for 30, Juz 22",
+       "note": "On Surah Al-Ahzab and the Trench. Shaykh Suleiman Hani, Yaqeen Institute",
+       "url": "https://yaqeeninstitute.org/watch/series/quran-30-for-30-season-2/juz-22-with-sh-suleiman-hani-quran-30-for-30-season-2"
+      },
+      "a_plague": {
+       "k": "article",
+       "title": "We've Been Here Before: Plague and Pestilence in Pre-Modern Islamic History",
+       "note": "Research paper, Yaqeen Institute",
+       "url": "https://yaqeeninstitute.org/read/paper/weve-been-here-before-plague-and-pestilence-in-pre-modern-islamic-history"
+      },
+      "a_codex1": {
+       "k": "article",
+       "title": "The First Codex: Abu Bakr's Compilation of the Quran",
+       "note": "Research paper, Yaqeen Institute",
+       "url": "https://yaqeeninstitute.org/read/paper/the-first-codex-abu-bakrs-compilation-of-the-quran"
+      },
+      "a_codex2": {
+       "k": "article",
+       "title": "The Uthmanic Codex: How the Quran was Preserved",
+       "note": "Research paper, Yaqeen Institute",
+       "url": "https://yaqeeninstitute.org/read/paper/the-uthmanic-codex-understanding-how-the-quran-was-preserved"
+      },
+      "a_oral": {
+       "k": "article",
+       "title": "How the Quran Was Preserved During the Prophet's Time",
+       "note": "Research paper, Yaqeen Institute",
+       "url": "https://yaqeeninstitute.org/read/paper/how-the-quran-was-preserved-during-the-prophets-time-mechanisms-of-oral-and-written-transmission"
+      },
+      "a_hij1": {
+       "k": "article",
+       "title": "History of Hijrah: Migration for Peace and Justice",
+       "note": "IslamiCity",
+       "url": "https://www.islamicity.org/6327/history-of-hijrah-migration-for-peace-and-justice/"
+      },
+      "a_hij2": {
+       "k": "article",
+       "title": "From Makkah to Madinah: The Migration That Rebuilt the World",
+       "note": "IslamiCity",
+       "url": "https://www.islamicity.org/105143/from-makkah-to-madinah-the-migration-that-rebuilt-the-world/"
+      },
+      "a_hij3": {
+       "k": "article",
+       "title": "Migrations: Three Lessons from the Hijra",
+       "note": "Shaykh Faraz Rabbani, SeekersGuidance",
+       "url": "https://seekersguidance.org/podcast-feeds/family-society/migrations-three-lessons-migration-hijra-prophet-muhammad-shaykh-faraz-rabbani/"
+      },
+      "a_badr1": {
+       "k": "article",
+       "title": "On the Path of the Beloved: The Battle of Badr",
+       "note": "IslamiCity",
+       "url": "https://www.islamicity.org/5716/on-the-path-of-the-beloved-the-battle-of-badr/"
+      },
+      "a_badr2": {
+       "k": "article",
+       "title": "Badr Was a Miraculous Gift, Uhud a Reality Check",
+       "note": "IslamiCity",
+       "url": "https://www.islamicity.org/82486/badr-was-a-miraculous-gift-uhud-a-reality-check/"
+      },
+      "a_uhud": {
+       "k": "article",
+       "title": "The Battle of Uhud",
+       "note": "The Last Prophet",
+       "url": "https://lastprophet.info/21-the-battle-of-uhud"
+      },
+      "a_khaybar": {
+       "k": "article",
+       "title": "The Conquest of Khaybar",
+       "note": "The Last Prophet",
+       "url": "https://www.lastprophet.info/31-the-conquest-of-khaybar"
+      },
+      "a_tabuk": {
+       "k": "article",
+       "title": "The Tabuk Campaign",
+       "note": "The Last Prophet",
+       "url": "https://www.lastprophet.info/36-the-tabuk-campaign"
+      },
+      "a_waqf": {
+       "k": "article",
+       "title": "The Islamic Concept of Waqf",
+       "note": "On lasting charity, with the well as an example. IslamiCity",
+       "url": "https://www.islamicity.org/104530/the-islamic-concept-of-waqf/"
+      },
+      "a_sadrabi": {
+       "k": "article",
+       "title": "Sa'd bin Rabi",
+       "note": "Questions on Islam",
+       "url": "https://questionsonislam.com/node/314561"
+      },
+      "a_martyrs": {
+       "k": "article",
+       "title": "Among the Martyrs of Uhud",
+       "note": "Includes Sa'd ibn ar-Rabi. IslamWeb",
+       "url": "https://islamweb.net/en/print.php?id=157820"
+      },
+      "a_time": {
+       "k": "article",
+       "title": "The Life of Muhammad: a timeline",
+       "note": "The Last Prophet",
+       "url": "https://lastprophet.info/the-life-of-muhammad-a-timeline"
+      },
+      "h_maghazi": {
+       "k": "hadith",
+       "title": "Sahih al-Bukhari, Book 64",
+       "note": "A whole book on the expeditions of the Prophet's time.",
+       "url": "https://sunnah.com/bukhari/64"
+      },
+      "h_ansar": {
+       "k": "hadith",
+       "title": "Sahih al-Bukhari, Book 63",
+       "note": "On the merits of the Helpers, with a chapter on the brotherhood.",
+       "url": "https://sunnah.com/bukhari/63"
+      },
+      "h_badr2": {
+       "k": "hadith",
+       "title": "Sahih al-Bukhari 3951",
+       "note": "Ka'b ibn Malik speaks of Badr.",
+       "url": "https://sunnah.com/bukhari/64/3"
+      },
+      "h_uhud1": {
+       "k": "hadith",
+       "title": "Sahih al-Bukhari 4043",
+       "note": "The archers at Uhud.",
+       "url": "https://sunnah.com/bukhari:4043"
+      },
+      "h_uhud2": {
+       "k": "hadith",
+       "title": "Sahih al-Bukhari 4048",
+       "note": "Anas ibn an-Nadr at Uhud.",
+       "url": "https://sunnah.com/bukhari:4048"
+      },
+      "h_uhud3": {
+       "k": "hadith",
+       "title": "Sahih al-Bukhari 4077",
+       "note": "Those who went out again after Uhud, among them Abu Bakr and az-Zubayr.",
+       "url": "https://sunnah.com/bukhari:4077"
+      },
+      "h_trench": {
+       "k": "hadith",
+       "title": "Sahih al-Bukhari 4103",
+       "note": "Aisha explains an ayah about the day of the Trench.",
+       "url": "https://www.islamicity.org/hadith/search/index.php?q=3922&sss=1"
+      },
+      "h_tabuk": {
+       "k": "hadith",
+       "title": "Sahih al-Bukhari 4415",
+       "note": "Abu Musa asks for mounts for the Tabuk expedition.",
+       "url": "https://sunnah.com/bukhari:4415"
+      },
+      "h_well1": {
+       "k": "hadith",
+       "title": "Sunan an-Nasai 3608",
+       "note": "Uthman tells how he bought the well.",
+       "url": "https://sunnah.com/nasai:3608"
+      },
+      "h_well2": {
+       "k": "hadith",
+       "title": "Jami at-Tirmidhi 3699",
+       "note": "Uthman recalls the well and the army of Tabuk.",
+       "url": "https://sunnah.com/urn/735780"
+      },
+      "y_utKZzIWZ0I4": {
+       "k": "history",
+       "title": "The Hijrah: Emigration to Madinah",
+       "note": "Dr. Yasir Qadhi, Seerah series, part 27",
+       "url": "https://www.youtube.com/watch?v=utKZzIWZ0I4"
+      },
+      "y_ptvkYQuWgmU": {
+       "k": "history",
+       "title": "Lessons from the Hijrah",
+       "note": "Dr. Yasir Qadhi, Seerah series, part 28",
+       "url": "https://www.youtube.com/watch?v=ptvkYQuWgmU"
+      },
+      "y_eOYW4vKaKpc": {
+       "k": "history",
+       "title": "The Hijrah and the cave of Thawr",
+       "note": "Towards Eternity, O Messenger, episode 5. Pictures made with AI.",
+       "url": "https://www.youtube.com/watch?v=eOYW4vKaKpc"
+      },
+      "y_q7P58swk9MM": {
+       "k": "history",
+       "title": "The Battle of Badr, part 1",
+       "note": "Dr. Yasir Qadhi, Seerah series, part 36",
+       "url": "https://www.youtube.com/watch?v=q7P58swk9MM"
+      },
+      "y_zNpV3UqwyDU": {
+       "k": "history",
+       "title": "The Battle of Badr",
+       "note": "Towards Eternity, O Messenger, episode 6. Pictures made with AI.",
+       "url": "https://www.youtube.com/watch?v=zNpV3UqwyDU"
+      },
+      "y_YtpKPVI3c4M": {
+       "k": "history",
+       "title": "The Battle of Uhud, part 1",
+       "note": "Dr. Yasir Qadhi, Seerah series, part 46",
+       "url": "https://www.youtube.com/watch?v=YtpKPVI3c4M"
+      },
+      "y_ahHVQuvhUtg": {
+       "k": "history",
+       "title": "The Battle of Uhud, part 3: Martyrdom of Hamza",
+       "note": "Dr. Yasir Qadhi, Seerah series, part 48",
+       "url": "https://www.youtube.com/watch?v=ahHVQuvhUtg"
+      },
+      "y_CPWL76pGaBI": {
+       "k": "history",
+       "title": "The Battle of Uhud",
+       "note": "Towards Eternity, O Messenger, episode 7. Pictures made with AI.",
+       "url": "https://www.youtube.com/watch?v=CPWL76pGaBI"
+      },
+      "y_s6CGxZbH4CY": {
+       "k": "history",
+       "title": "The Battle of Khandaq (the Trench)",
+       "note": "Dr. Yasir Qadhi, Seerah series, part 57",
+       "url": "https://www.youtube.com/watch?v=s6CGxZbH4CY"
+      },
+      "y_2ZQsVb97wX0": {
+       "k": "history",
+       "title": "The Battles of Badr, Uhud and the Trench",
+       "note": "One video on all three battles",
+       "url": "https://www.youtube.com/watch?v=2ZQsVb97wX0"
+      },
+      "y_JPOUU8DRpGc": {
+       "k": "history",
+       "title": "The Battle of Khaybar, part 1",
+       "note": "Dr. Yasir Qadhi, Seerah series, part 68",
+       "url": "https://www.youtube.com/watch?v=JPOUU8DRpGc"
+      },
+      "y_oWx_sjaW17c": {
+       "k": "history",
+       "title": "The Battle of Khaybar, part 2",
+       "note": "Dr. Yasir Qadhi, Seerah series, part 70",
+       "url": "https://www.youtube.com/watch?v=oWx_sjaW17c"
+      },
+      "y_ebeAyx_E7pc": {
+       "k": "history",
+       "title": "The Conquest of Khaybar",
+       "note": "Towards Eternity, O Messenger, episode 9. Pictures made with AI.",
+       "url": "https://www.youtube.com/watch?v=ebeAyx_E7pc"
+      },
+      "y_UL66Hz1zCHE": {
+       "k": "history",
+       "title": "The Battle of Tabuk, part 1",
+       "note": "Dr. Yasir Qadhi, Seerah series, part 87",
+       "url": "https://www.youtube.com/watch?v=UL66Hz1zCHE"
+      },
+      "y_mDqtRYJx3aE": {
+       "k": "history",
+       "title": "The Battle of Tabuk, part 2",
+       "note": "Dr. Yasir Qadhi, Seerah series, part 88",
+       "url": "https://www.youtube.com/watch?v=mDqtRYJx3aE"
+      },
+      "y_HIw8YpKMM8w": {
+       "k": "history",
+       "title": "Umar ibn al-Khattab, part 5: Conquest of the Persian Empire",
+       "note": "Dr. Yasir Qadhi, Lives of the Sahaba 16. Covers al-Qadisiyyah.",
+       "url": "https://www.youtube.com/watch?v=HIw8YpKMM8w"
+      },
+      "y_r2cEIDZwG5M": {
+       "k": "history",
+       "title": "Early Muslim Expansion: Khalid, Yarmouk, al-Qadisiyyah",
+       "note": "Kings and Generals, an animated documentary",
+       "url": "https://www.youtube.com/watch?v=r2cEIDZwG5M"
+      },
+      "y_j7-g4qhe5bg": {
+       "k": "history",
+       "title": "Abu Bakr, part 7: Compilation and Preservation of the Quran",
+       "note": "Dr. Yasir Qadhi, Lives of the Sahaba 7",
+       "url": "https://www.youtube.com/watch?v=j7-g4qhe5bg"
+      },
+      "y_HhNS_0PV1Vo": {
+       "k": "history",
+       "title": "Brotherhood between the Muhajirun and Ansar",
+       "note": "Imam Mohammad Abubakar, Seerah LIVE, episode 32",
+       "url": "https://www.youtube.com/watch?v=HhNS_0PV1Vo"
+      },
+      "y_A9LJ_o2xqZc": {
+       "k": "history",
+       "title": "Abu Bakr as-Siddiq, part 1",
+       "note": "Dr. Yasir Qadhi, Lives of the Sahaba 1",
+       "url": "https://www.youtube.com/watch?v=A9LJ_o2xqZc"
+      },
+      "y_bFN-YAs97bU": {
+       "k": "history",
+       "title": "Umar ibn al-Khattab, part 1: Early Life and Conversion",
+       "note": "Dr. Yasir Qadhi, Lives of the Sahaba 12",
+       "url": "https://www.youtube.com/watch?v=bFN-YAs97bU"
+      },
+      "y_q2bsjom_y8o": {
+       "k": "history",
+       "title": "The Conversion of Umar and Hamza, and the Boycott",
+       "note": "Dr. Yasir Qadhi, Seerah series, part 18",
+       "url": "https://www.youtube.com/watch?v=q2bsjom_y8o"
+      },
+      "y_dAZPkwAo0lE": {
+       "k": "history",
+       "title": "Hamza and Umar Become Muslims",
+       "note": "Towards Eternity, O Messenger, episode 3. Pictures made with AI.",
+       "url": "https://www.youtube.com/watch?v=dAZPkwAo0lE"
+      },
+      "y_uGd7x9w4u1o": {
+       "k": "history",
+       "title": "Uthman ibn Affan, part 4: His Accomplishments",
+       "note": "Dr. Yasir Qadhi, Lives of the Sahaba 24",
+       "url": "https://www.youtube.com/watch?v=uGd7x9w4u1o"
+      },
+      "y_uaUIcPvuKxE": {
+       "k": "history",
+       "title": "Ali ibn Abi Talib, part 1: Lineage and Early Islam",
+       "note": "Dr. Yasir Qadhi, Lives of the Sahaba 30",
+       "url": "https://www.youtube.com/watch?v=uaUIcPvuKxE"
+      },
+      "y_lSoiXLRKE5k": {
+       "k": "history",
+       "title": "Zubayr ibn al-Awwam",
+       "note": "Dr. Yasir Qadhi, Lives of the Sahaba",
+       "url": "https://www.youtube.com/watch?v=lSoiXLRKE5k"
+      },
+      "y_EihufTKtrOY": {
+       "k": "history",
+       "title": "Abd ar-Rahman ibn Awf",
+       "note": "Dr. Yasir Qadhi, Lives of the Sahaba",
+       "url": "https://www.youtube.com/watch?v=EihufTKtrOY"
+      },
+      "y_PCnITZ21XjE": {
+       "k": "history",
+       "title": "Sa'd ibn Abi Waqqas",
+       "note": "Dr. Yasir Qadhi, Lives of the Sahaba",
+       "url": "https://www.youtube.com/watch?v=PCnITZ21XjE"
+      },
+      "y_BRGtwko1k3E": {
+       "k": "history",
+       "title": "Sa'id ibn Zayd",
+       "note": "Dr. Yasir Qadhi, Lives of the Sahaba",
+       "url": "https://www.youtube.com/watch?v=BRGtwko1k3E"
+      },
+      "y_iJ3rAaP01c8": {
+       "k": "history",
+       "title": "Abu Ubayda ibn al-Jarrah",
+       "note": "Dr. Yasir Qadhi, Lives of the Sahaba",
+       "url": "https://www.youtube.com/watch?v=iJ3rAaP01c8"
+      },
+      "y_7xedNPpAR2M": {
+       "k": "history",
+       "title": "Torture and Persecution of the Weak",
+       "note": "Dr. Yasir Qadhi, Seerah series, part 14",
+       "url": "https://www.youtube.com/watch?v=7xedNPpAR2M"
+      },
+      "y_sahaba": {
+       "k": "history",
+       "title": "Lives of the Sahaba, full series",
+       "note": "Dr. Yasir Qadhi",
+       "url": "https://www.youtube.com/playlist?list=PLYOnU0Yk8VGYcnIPK6fo1Bke7k_geYCfA"
+      },
+      "w_abubakr": {
+       "k": "wiki",
+       "title": "Wikipedia: Abu Bakr",
+       "note": "A free encyclopedia that anyone can edit.",
+       "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Abu+Bakr"
+      },
+      "w_umar": {
+       "k": "wiki",
+       "title": "Wikipedia: Umar",
+       "note": "A free encyclopedia that anyone can edit.",
+       "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Umar"
+      },
+      "w_uthman": {
+       "k": "wiki",
+       "title": "Wikipedia: Uthman",
+       "note": "A free encyclopedia that anyone can edit.",
+       "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Uthman"
+      },
+      "w_ali": {
+       "k": "wiki",
+       "title": "Wikipedia: Ali",
+       "note": "A free encyclopedia that anyone can edit.",
+       "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Ali"
+      },
+      "w_talha": {
+       "k": "wiki",
+       "title": "Wikipedia: Talha ibn Ubayd Allah",
+       "note": "A free encyclopedia that anyone can edit.",
+       "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Talha+ibn+Ubayd+Allah"
+      },
+      "w_zubayr": {
+       "k": "wiki",
+       "title": "Wikipedia: Zubayr ibn al-Awwam",
+       "note": "A free encyclopedia that anyone can edit.",
+       "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Zubayr+ibn+al-Awwam"
+      },
+      "w_abdurrahman": {
+       "k": "wiki",
+       "title": "Wikipedia: Abd al-Rahman ibn Awf",
+       "note": "A free encyclopedia that anyone can edit.",
+       "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Abd+al-Rahman+ibn+Awf"
+      },
+      "w_sad": {
+       "k": "wiki",
+       "title": "Wikipedia: Sa'd ibn Abi Waqqas",
+       "note": "A free encyclopedia that anyone can edit.",
+       "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Sa%27d+ibn+Abi+Waqqas"
+      },
+      "w_said": {
+       "k": "wiki",
+       "title": "Wikipedia: Sa'id ibn Zayd",
+       "note": "A free encyclopedia that anyone can edit.",
+       "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Sa%27id+ibn+Zayd"
+      },
+      "w_abuubayda": {
+       "k": "wiki",
+       "title": "Wikipedia: Abu Ubayda ibn al-Jarrah",
+       "note": "A free encyclopedia that anyone can edit.",
+       "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Abu+Ubayda+ibn+al-Jarrah"
+      },
+      "w_ten": {
+       "k": "wiki",
+       "title": "Wikipedia: The ten to whom Paradise was promised",
+       "note": "A free encyclopedia that anyone can edit.",
+       "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=The+ten+to+whom+Paradise+was+promised"
+      },
+      "w_hijrah": {
+       "k": "wiki",
+       "title": "Wikipedia: Hijrah",
+       "note": "A free encyclopedia that anyone can edit.",
+       "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Hijrah"
+      },
+      "w_badr": {
+       "k": "wiki",
+       "title": "Wikipedia: Battle of Badr",
+       "note": "A free encyclopedia that anyone can edit.",
+       "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Battle+of+Badr"
+      },
+      "w_uhud": {
+       "k": "wiki",
+       "title": "Wikipedia: Battle of Uhud",
+       "note": "A free encyclopedia that anyone can edit.",
+       "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Battle+of+Uhud"
+      },
+      "w_trench": {
+       "k": "wiki",
+       "title": "Wikipedia: Battle of the Trench",
+       "note": "A free encyclopedia that anyone can edit.",
+       "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Battle+of+the+Trench"
+      },
+      "w_khaybar": {
+       "k": "wiki",
+       "title": "Wikipedia: Battle of Khaybar",
+       "note": "A free encyclopedia that anyone can edit.",
+       "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Battle+of+Khaybar"
+      },
+      "w_tabuk": {
+       "k": "wiki",
+       "title": "Wikipedia: Expedition to Tabuk",
+       "note": "A free encyclopedia that anyone can edit.",
+       "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Expedition+to+Tabuk"
+      },
+      "w_gathering": {
+       "k": "wiki",
+       "title": "Wikipedia: History of the Quran",
+       "note": "A free encyclopedia that anyone can edit.",
+       "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=History+of+the+Quran"
+      },
+      "w_qadisiyyah": {
+       "k": "wiki",
+       "title": "Wikipedia: Battle of al-Qadisiyyah",
+       "note": "A free encyclopedia that anyone can edit.",
+       "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Battle+of+al-Qadisiyyah"
+      },
+      "w_amwas": {
+       "k": "wiki",
+       "title": "Wikipedia: Plague of Amwas",
+       "note": "A free encyclopedia that anyone can edit.",
+       "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Plague+of+Amwas"
+      },
+      "w_rumah": {
+       "k": "wiki",
+       "title": "Wikipedia: Well of Uthman",
+       "note": "A free encyclopedia that anyone can edit.",
+       "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Well+of+Uthman"
+      },
+      "w_brotherhood": {
+       "k": "wiki",
+       "title": "Wikipedia: Brotherhood among the Sahabah",
+       "note": "A free encyclopedia that anyone can edit.",
+       "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Brotherhood+among+the+Sahabah"
+      },
+      "w_zaydthabit": {
+       "k": "wiki",
+       "title": "Wikipedia: Zayd ibn Thabit",
+       "note": "A free encyclopedia that anyone can edit.",
+       "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Zayd+ibn+Thabit"
+      },
+      "w_ruqayya": {
+       "k": "wiki",
+       "title": "Wikipedia: Ruqayya bint Muhammad",
+       "note": "A free encyclopedia that anyone can edit.",
+       "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Ruqayya+bint+Muhammad"
+      },
+      "w_ummkulthum": {
+       "k": "wiki",
+       "title": "Wikipedia: Umm Kulthum bint Muhammad",
+       "note": "A free encyclopedia that anyone can edit.",
+       "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Umm+Kulthum+bint+Muhammad"
+      },
+      "w_fatima": {
+       "k": "wiki",
+       "title": "Wikipedia: Fatima",
+       "note": "A free encyclopedia that anyone can edit.",
+       "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Fatima"
+      },
+      "w_safiyya": {
+       "k": "wiki",
+       "title": "Wikipedia: Safiyya bint Abd al-Muttalib",
+       "note": "A free encyclopedia that anyone can edit.",
+       "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Safiyya+bint+Abd+al-Muttalib"
+      },
+      "w_fatimakh": {
+       "k": "wiki",
+       "title": "Wikipedia: Fatima bint al-Khattab",
+       "note": "A free encyclopedia that anyone can edit.",
+       "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Fatima+bint+al-Khattab"
+      },
+      "w_sadrabi": {
+       "k": "wiki",
+       "title": "Wikipedia: Sa'd ibn al-Rabi'",
+       "note": "A free encyclopedia that anyone can edit.",
+       "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Sa%27d+ibn+al-Rabi%27"
+      },
+      "w_zaydamr": {
+       "k": "wiki",
+       "title": "Wikipedia: Zayd ibn Amr",
+       "note": "A free encyclopedia that anyone can edit.",
+       "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Zayd+ibn+Amr"
+      },
+      "w_hamza": {
+       "k": "wiki",
+       "title": "Wikipedia: Hamza ibn Abd al-Muttalib",
+       "note": "A free encyclopedia that anyone can edit.",
+       "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Hamza+ibn+Abd+al-Muttalib"
+      },
+      "w_bilal": {
+       "k": "wiki",
+       "title": "Wikipedia: Bilal ibn Rabah",
+       "note": "A free encyclopedia that anyone can edit.",
+       "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Bilal+ibn+Rabah"
+      },
+      "w_khalid": {
+       "k": "wiki",
+       "title": "Wikipedia: Khalid ibn al-Walid",
+       "note": "A free encyclopedia that anyone can edit.",
+       "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Khalid+ibn+al-Walid"
+      },
+      "w_salman": {
+       "k": "wiki",
+       "title": "Wikipedia: Salman the Persian",
+       "note": "A free encyclopedia that anyone can edit.",
+       "url": "https://en.wikipedia.org/wiki/Special:Search?go=Go&search=Salman+the+Persian"
+      }
+     },
+     "mentions": {
+      "abubakr": {
+       "name": "Abu Bakr as-Siddiq",
+       "ar": "أبو بكر الصدّيق",
+       "about": "The first caliph. The Prophet's closest friend, and the first free man to accept Islam.",
+       "links": [
+        "h_cave",
+        "h_gather",
+        "v_abubakr",
+        "a_abubakr",
+        "w_abubakr"
+       ]
+      },
+      "umar": {
+       "name": "Umar ibn al-Khattab",
+       "ar": "عمر بن الخطّاب",
+       "about": "The second caliph, called al-Faruq. Al-Faruq means the one who separates truth from falsehood.",
+       "links": [
+        "h_gather",
+        "h_said",
+        "v_umar",
+        "a_umar",
+        "v_umar10",
+        "v_jerusalem",
+        "w_umar"
+       ]
+      },
+      "uthman": {
+       "name": "Uthman ibn Affan",
+       "ar": "عثمان بن عفّان",
+       "about": "The third caliph, called Dhun-Nurayn. Dhun-Nurayn means the one with two lights: he married two daughters of the Prophet, Ruqayya and, after her death, Umm Kulthum.",
+       "links": [
+        "h_badr",
+        "h_copies",
+        "v_uthman",
+        "a_uthman",
+        "v_uthman2",
+        "h_well2",
+        "w_uthman"
+       ]
+      },
+      "ali": {
+       "name": "Ali ibn Abi Talib",
+       "ar": "عليّ بن أبي طالب",
+       "about": "The fourth caliph. The Prophet's cousin, raised in his household, and the husband of his daughter Fatima.",
+       "links": [
+        "h_khaybar",
+        "v_fatima",
+        "v_ali",
+        "a_ali",
+        "w_ali"
+       ]
+      },
+      "talha": {
+       "name": "Talha ibn Ubaydullah",
+       "ar": "طلحة بن عبيد الله",
+       "about": "Defender at Uhud. One of the first eight Muslims.",
+       "links": [
+        "h_talha",
+        "v_talha",
+        "a_talha",
+        "w_talha"
+       ]
+      },
+      "zubayr": {
+       "name": "Az-Zubayr ibn al-Awwam",
+       "ar": "الزبير بن العوّام",
+       "about": "The disciple (hawari) of the Prophet. The son of the Prophet's aunt Safiyya.",
+       "links": [
+        "h_hawari",
+        "v_zubayr",
+        "a_zubayr",
+        "w_zubayr"
+       ]
+      },
+      "abdurrahman": {
+       "name": "Abd ar-Rahman ibn Awf",
+       "ar": "عبد الرحمن بن عوف",
+       "about": "The generous merchant. He left his wealth behind in Makkah. His Ansari brother, Sa'd ibn ar-Rabi, offered him half of all he owned, but he asked only the way to the market.",
+       "links": [
+        "h_market",
+        "h_brother",
+        "v_abdurrahman",
+        "a_abdurrahman",
+        "w_abdurrahman"
+       ]
+      },
+      "sad": {
+       "name": "Sa'd ibn Abi Waqqas",
+       "ar": "سعد بن أبي وقّاص",
+       "about": "The archer. The first to shoot an arrow in the path of Allah.",
+       "links": [
+        "h_arrow",
+        "v_sad",
+        "a_sad",
+        "w_sad"
+       ]
+      },
+      "said": {
+       "name": "Sa'id ibn Zayd",
+       "ar": "سعيد بن زيد",
+       "about": "An early believer. His father, Zayd ibn Amr, followed the faith of Ibrahim before Islam came.",
+       "links": [
+        "h_said",
+        "h_zayd",
+        "h_ten",
+        "v_zaydamr",
+        "v_said",
+        "a_said",
+        "w_said"
+       ]
+      },
+      "abuubayda": {
+       "name": "Abu Ubayda ibn al-Jarrah",
+       "ar": "أبو عبيدة بن الجرّاح",
+       "about": "The trustworthy one of this ummah. The Prophet said every nation has a trustworthy one, and that of this nation is Abu Ubayda.",
+       "links": [
+        "h_trust",
+        "h_plague",
+        "v_abuubayda",
+        "a_abuubayda",
+        "w_abuubayda"
+       ]
+      },
+      "ten": {
+       "name": "The ten promised Paradise",
+       "ar": "العشرة المبشّرون بالجنّة",
+       "about": "Ten companions named together in one hadith as people of Paradise.",
+       "links": [
+        "h_ten",
+        "h_ten2",
+        "v_series",
+        "a_intro",
+        "a_lp",
+        "w_ten"
+       ]
+      },
+      "hijrah": {
+       "name": "The Hijrah",
+       "ar": "الهجرة",
+       "about": "The Prophet's journey from Makkah to Madinah in 622 CE. The Islamic calendar counts its years from it. He and Abu Bakr hid in the cave of Thawr on the way.",
+       "links": [
+        "q9_40",
+        "h_cave",
+        "a_hij1",
+        "a_hij2",
+        "a_hij3",
+        "a_time",
+        "w_hijrah"
+       ]
+      },
+      "badr": {
+       "name": "The Battle of Badr",
+       "ar": "غزوة بدر",
+       "about": "The first major battle, in 2 AH (624 CE). A small Muslim force defeated a much larger army from Makkah.",
+       "links": [
+        "q3_123",
+        "h_badr2",
+        "h_maghazi",
+        "a_badr1",
+        "a_badr2",
+        "w_badr"
+       ]
+      },
+      "uhud": {
+       "name": "The Battle of Uhud",
+       "ar": "غزوة أحد",
+       "about": "Fought beside Mount Uhud, near Madinah, in 3 AH (625 CE). The Muslims suffered heavy losses after many of the archers left their post, and the Prophet was wounded.",
+       "links": [
+        "q3_172",
+        "h_uhud1",
+        "h_uhud2",
+        "h_uhud3",
+        "a_uhud",
+        "a_badr2",
+        "w_uhud"
+       ]
+      },
+      "trench": {
+       "name": "The Battle of the Trench",
+       "ar": "غزوة الخندق",
+       "about": "In 5 AH (627 CE) the Muslims dug a trench to protect Madinah from an alliance of tribes. Salman al-Farsi suggested it.",
+       "links": [
+        "q33_9",
+        "h_trench",
+        "h_maghazi",
+        "v_salman",
+        "v_juz22",
+        "a_time",
+        "w_trench"
+       ]
+      },
+      "khaybar": {
+       "name": "The Battle of Khaybar",
+       "ar": "غزوة خيبر",
+       "about": "An expedition in 7 AH (628 CE) to the oasis and forts of Khaybar, north of Madinah.",
+       "links": [
+        "q48_18",
+        "h_khaybar",
+        "h_maghazi",
+        "a_khaybar",
+        "w_khaybar"
+       ]
+      },
+      "tabuk": {
+       "name": "The Tabuk expedition",
+       "ar": "غزوة تبوك",
+       "about": "A long march north in 9 AH (630 CE), in a time of heat and hardship. It is also called the army of hardship, and Uthman helped to equip it.",
+       "links": [
+        "q9_117",
+        "h_tabuk",
+        "h_well2",
+        "a_tabuk",
+        "w_tabuk"
+       ]
+      },
+      "gathering": {
+       "name": "The gathering of the Quran",
+       "ar": "جمع القرآن",
+       "about": "After many who knew the Quran by heart died at the Battle of Yamama, Abu Bakr had it gathered into one collection. Uthman later had standard copies made from it.",
+       "links": [
+        "q15_9",
+        "h_gather",
+        "h_copies",
+        "v_zaydt",
+        "a_codex1",
+        "a_codex2",
+        "a_oral",
+        "w_gathering"
+       ]
+      },
+      "qadisiyyah": {
+       "name": "The Battle of al-Qadisiyyah",
+       "ar": "معركة القادسيّة",
+       "about": "A decisive battle against the Persian empire in Iraq, around 636 CE, while Umar was caliph.",
+       "links": [
+        "v_sad",
+        "a_salman2",
+        "a_sad",
+        "w_qadisiyyah"
+       ]
+      },
+      "amwas": {
+       "name": "The plague of Amwas",
+       "ar": "طاعون عمواس",
+       "about": "A plague that struck Syria and Palestine in 18 AH (639 CE). Many companions died in it.",
+       "links": [
+        "h_plague",
+        "v_amwas",
+        "v_amwas2",
+        "a_plague",
+        "w_amwas"
+       ]
+      },
+      "rumah": {
+       "name": "The well of Rumah",
+       "ar": "بئر رومة",
+       "about": "A well of sweet water in Madinah. Uthman bought it and gave it to everyone as a lasting charity.",
+       "links": [
+        "h_well1",
+        "h_well2",
+        "v_water",
+        "a_waqf",
+        "w_rumah"
+       ]
+      },
+      "brotherhood": {
+       "name": "The brotherhood of Madinah",
+       "ar": "المؤاخاة",
+       "about": "After the Hijrah the Prophet paired Emigrants from Makkah with Helpers of Madinah as brothers.",
+       "links": [
+        "q59_9",
+        "h_brother",
+        "h_ansar",
+        "w_brotherhood"
+       ]
+      },
+      "zaydthabit": {
+       "name": "Zayd ibn Thabit",
+       "ar": "زيد بن ثابت",
+       "about": "A young scribe of the Prophet who led the gathering of the Quran.",
+       "links": [
+        "v_zaydt",
+        "h_gather",
+        "a_codex1",
+        "w_zaydthabit"
+       ]
+      },
+      "ruqayya": {
+       "name": "Ruqayya bint Muhammad",
+       "ar": "رقيّة بنت محمّد",
+       "about": "A daughter of the Prophet and the wife of Uthman. She died at the time of Badr.",
+       "links": [
+        "h_badr",
+        "v_lahab",
+        "w_ruqayya"
+       ]
+      },
+      "ummkulthum": {
+       "name": "Umm Kulthum bint Muhammad",
+       "ar": "أمّ كلثوم بنت محمّد",
+       "about": "A daughter of the Prophet. She married Uthman after her sister Ruqayya died.",
+       "links": [
+        "v_lahab",
+        "v_uthman",
+        "w_ummkulthum"
+       ]
+      },
+      "fatima": {
+       "name": "Fatima bint Muhammad",
+       "ar": "فاطمة بنت محمّد",
+       "about": "The Prophet's daughter, the wife of Ali and the mother of Hasan and Husayn.",
+       "links": [
+        "v_fatima",
+        "v_fatima2",
+        "w_fatima"
+       ]
+      },
+      "safiyya": {
+       "name": "Safiyya bint Abd al-Muttalib",
+       "ar": "صفيّة بنت عبد المطّلب",
+       "about": "The Prophet's aunt, the sister of Hamza and the mother of az-Zubayr.",
+       "links": [
+        "v_safiyya",
+        "w_safiyya"
+       ]
+      },
+      "fatimakh": {
+       "name": "Fatima bint al-Khattab",
+       "ar": "فاطمة بنت الخطّاب",
+       "about": "Umar's sister and the wife of Sa'id ibn Zayd. Umar heard the Quran in their home.",
+       "links": [
+        "h_said",
+        "v_umar",
+        "w_fatimakh"
+       ]
+      },
+      "sadrabi": {
+       "name": "Sa'd ibn ar-Rabi",
+       "ar": "سعد بن الربيع",
+       "about": "A leader among the Helpers and the brother of Abd ar-Rahman ibn Awf. He was martyred at Uhud.",
+       "links": [
+        "h_brother",
+        "a_sadrabi",
+        "a_martyrs",
+        "w_sadrabi"
+       ]
+      },
+      "zaydamr": {
+       "name": "Zayd ibn Amr",
+       "ar": "زيد بن عمرو",
+       "about": "Sa'id's father. Before Islam came he refused idols and followed the faith of Ibrahim.",
+       "links": [
+        "q3_67",
+        "h_zayd",
+        "v_zaydamr",
+        "w_zaydamr"
+       ]
+      },
+      "hamza": {
+       "name": "Hamza ibn Abd al-Muttalib",
+       "ar": "حمزة بن عبد المطّلب",
+       "about": "The Prophet's uncle, called the Lion of Allah. He was martyred at Uhud.",
+       "links": [
+        "v_hamza",
+        "w_hamza"
+       ]
+      },
+      "bilal": {
+       "name": "Bilal ibn Rabah",
+       "ar": "بلال بن رباح",
+       "about": "The caller to prayer, who stayed firm under torture in Makkah.",
+       "links": [
+        "v_bilal",
+        "w_bilal"
+       ]
+      },
+      "khalid": {
+       "name": "Khalid ibn al-Walid",
+       "ar": "خالد بن الوليد",
+       "about": "A great commander, called the Sword of Allah.",
+       "links": [
+        "v_khalid",
+        "v_khalid2",
+        "w_khalid"
+       ]
+      },
+      "salman": {
+       "name": "Salman al-Farsi",
+       "ar": "سلمان الفارسيّ",
+       "about": "A seeker of truth from Persia who suggested the trench around Madinah.",
+       "links": [
+        "v_salman",
+        "a_salman2",
+        "w_salman"
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "links": {
+  "Abu Bakr as-Siddiq": "sahaba-abubakr",
+  "Umar ibn al-Khattab": "sahaba-umar",
+  "Uthman ibn Affan": "sahaba-uthman",
+  "Ali ibn Abi Talib": "sahaba-ali",
+  "Talha ibn Ubaydullah": "sahaba-talha",
+  "Az-Zubayr ibn al-Awwam": "sahaba-zubayr",
+  "Abd ar-Rahman ibn Awf": "sahaba-abdurrahman",
+  "Sa'd ibn Abi Waqqas": "sahaba-sad",
+  "Sa'id ibn Zayd": "sahaba-said",
+  "Abu Ubayda ibn al-Jarrah": "sahaba-abuubayda",
+  "Khadijah bint Khuwaylid": "sahaba-khadija",
+  "Aisha bint Abi Bakr": "sahaba-aisha",
+  "Fatima bint Muhammad": "sahaba-fatima",
+  "Hamza ibn Abd al-Muttalib": "sahaba-hamza",
+  "Hasan ibn Ali": "sahaba-hasan",
+  "Husayn ibn Ali": "sahaba-husayn",
+  "Bilal ibn Rabah": "sahaba-bilal",
+  "Abdullah ibn Mas'ud": "sahaba-ibnmasud",
+  "Abdullah ibn Abbas": "sahaba-ibnabbas",
+  "Abdullah ibn Umar": "sahaba-ibnumar",
+  "Abu Hurayrah": "sahaba-abuhurayra",
+  "Zayd ibn Harithah": "sahaba-zaydh",
+  "Mu'adh ibn Jabal": "sahaba-muadh",
+  "Ubayy ibn Ka'b": "sahaba-ubayy",
+  "Zayd ibn Thabit": "sahaba-zaydthabit",
+  "Ja'far ibn Abi Talib": "sahaba-jafar",
+  "Mus'ab ibn Umayr": "sahaba-musab",
+  "Sa'd ibn Mu'adh": "sahaba-sadmuadh",
+  "Khalid ibn al-Walid": "sahaba-khalid",
+  "Salman al-Farsi": "sahaba-salman",
+  "Abu Dharr al-Ghifari": "sahaba-abudharr",
+  "Ammar ibn Yasir": "sahaba-ammar",
+  "Sumayyah bint Khayyat": "sahaba-sumayya",
+  "Anas ibn Malik": "sahaba-anas",
+  "Umm Salama": "sahaba-ummsalama",
+  "Hafsa bint Umar": "sahaba-hafsa",
+  "Khabbab ibn al-Aratt": "sahaba-khabbab",
+  "Abu Ayyub al-Ansari": "sahaba-abuayyub",
+  "Asma bint Abi Bakr": "sahaba-asma",
+  "Mu'awiya ibn Abi Sufyan": "sahaba-muawiya",
+  "Sa'id ibn al-Musayyib": "sahaba-musayyib",
+  "Al-Hasan al-Basri": "sahaba-hasanbasri",
+  "Umar ibn Abd al-Aziz": "sahaba-umar2",
+  "Urwa ibn az-Zubayr": "sahaba-urwa",
+  "Muhammad ibn Sirin": "sahaba-ibnsirin",
+  "Sa'id ibn Jubayr": "sahaba-ibnjubayr",
+  "Ata ibn Abi Rabah": "sahaba-ata",
+  "Uways al-Qarani": "sahaba-uways",
+  "Sufyan ath-Thawri": "sahaba-thawri",
+  "Abdullah ibn al-Mubarak": "sahaba-mubarak",
+  "Abu Hanifa": "scholars-abuhanifa",
+  "Malik ibn Anas": "scholars-malik",
+  "Ash-Shafi'i": "scholars-shafii",
+  "Ahmad ibn Hanbal": "scholars-ahmad",
+  "Al-Bukhari": "scholars-bukhari",
+  "Muslim ibn al-Hajjaj": "scholars-muslim",
+  "Al-Ghazali": "scholars-ghazali",
+  "Ibn Taymiyya": "scholars-ibntaymiyya",
+  "An-Nawawi": "scholars-nawawi",
+  "Ibn Hajar al-Asqalani": "scholars-ibnhajar",
+  "At-Tabari": "scholars-tabari",
+  "Ibn Kathir": "scholars-ibnkathir",
+  "Abu Dawud": "scholars-abudawud",
+  "At-Tirmidhi": "scholars-tirmidhi",
+  "An-Nasa'i": "scholars-nasai",
+  "Ibn Majah": "scholars-ibnmajah",
+  "Ibn al-Qayyim": "scholars-ibnqayyim",
+  "Al-Qurtubi": "scholars-qurtubi",
+  "Al-Ash'ari": "scholars-ashari",
+  "Al-Maturidi": "scholars-maturidi",
+  "At-Tahawi": "scholars-tahawi",
+  "Fakhr ad-Din ar-Razi": "scholars-fakhrrazi",
+  "As-Suyuti": "scholars-suyuti",
+  "Adh-Dhahabi": "scholars-dhahabi",
+  "Abu Yusuf": "scholars-abuyusuf",
+  "Muhammad ash-Shaybani": "scholars-shaybani",
+  "Ibn Qudama": "scholars-ibnqudama",
+  "Ibn Hazm": "scholars-ibnhazm",
+  "Ibn Abd al-Barr": "scholars-ibnabdalbarr",
+  "Al-Bayhaqi": "scholars-bayhaqi",
+  "Al-Juwayni": "scholars-juwayni",
+  "Ash-Shatibi": "scholars-shatibi",
+  "Ibn Rajab": "scholars-ibnrajab",
+  "Ibn al-Jawzi": "scholars-ibnjawzi",
+  "Qadi Iyad": "scholars-iyad",
+  "Ibn Ishaq": "scholars-ibnishaq",
+  "Al-Awza'i": "scholars-awzai",
+  "Al-Layth ibn Sa'd": "scholars-layth",
+  "Ad-Daraqutni": "scholars-daraqutni",
+  "Al-Khatib al-Baghdadi": "scholars-khatib",
+  "Ibn as-Salah": "scholars-ibnsalah",
+  "Al-Izz ibn Abd as-Salam": "scholars-izz",
+  "Abd al-Qadir al-Jilani": "scholars-jilani",
+  "Al-Junayd": "scholars-junayd",
+  "As-Sarakhsi": "scholars-sarakhsi",
+  "Shah Waliullah": "scholars-waliullah",
+  "Ash-Shawkani": "scholars-shawkani",
+  "Ibn Abidin": "scholars-ibnabidin",
+  "Ibn al-Jazari": "scholars-ibnjazari",
+  "Karima al-Marwaziyya": "scholars-karima",
+  "Al-Khwarizmi": "scientists-khwarizmi",
+  "Ibn al-Haytham": "scientists-haytham",
+  "Ibn Sina": "scientists-ibnsina",
+  "Al-Biruni": "scientists-biruni",
+  "Ar-Razi": "scientists-razi",
+  "Az-Zahrawi": "scientists-zahrawi",
+  "Jabir ibn Hayyan": "scientists-jabir",
+  "Al-Kindi": "scientists-kindi",
+  "Al-Jazari": "scientists-jazari",
+  "Ibn an-Nafis": "scientists-nafis",
+  "Nasir ad-Din at-Tusi": "scientists-tusi",
+  "Omar Khayyam": "scientists-khayyam",
+  "Al-Battani": "scientists-battani",
+  "Al-Idrisi": "scientists-idrisi",
+  "Ibn Rushd": "scientists-ibnrushd",
+  "Al-Farabi": "scientists-farabi",
+  "Ibn Khaldun": "scientists-ibnkhaldun",
+  "Ulugh Beg": "scientists-ulughbeg",
+  "Al-Kashi": "scientists-kashi",
+  "Abd ar-Rahman as-Sufi": "scientists-sufi",
+  "Ibn ash-Shatir": "scientists-ibnshatir",
+  "Banu Musa brothers": "scientists-banumusa",
+  "Al-Farghani": "scientists-farghani",
+  "Al-Karaji": "scientists-karaji",
+  "Abu Kamil": "scientists-abukamil",
+  "Abu al-Wafa al-Buzjani": "scientists-buzjani",
+  "Ibn Zuhr": "scientists-ibnzuhr",
+  "Ibn al-Baytar": "scientists-baytar",
+  "Kamal ad-Din al-Farisi": "scientists-farisi",
+  "As-Samaw'al al-Maghribi": "scientists-samawal",
+  "Sharaf ad-Din at-Tusi": "scientists-tusisharaf",
+  "Abbas ibn Firnas": "scientists-firnas",
+  "Taqi ad-Din": "scientists-taqi",
+  "Piri Reis": "scientists-piri",
+  "Az-Zarqali": "scientists-zarqali",
+  "Ad-Dinawari": "scientists-dinawari",
+  "Al-Mas'udi": "scientists-masudi",
+  "Ibn Battuta": "scientists-ibnbattuta",
+  "Al-Jahiz": "scientists-jahiz",
+  "Ali ibn Isa al-Kahhal": "scientists-kahhal",
+  "Ali ibn al-Abbas al-Majusi": "scientists-majusi",
+  "Al-Khazini": "scientists-khazini",
+  "Al-Khujandi": "scientists-khujandi",
+  "Al-Uqlidisi": "scientists-uqlidisi",
+  "Ibn Yunus": "scientists-ibnyunus",
+  "Ibn Mu'adh al-Jayyani": "scientists-jayyani",
+  "Qutb ad-Din ash-Shirazi": "scientists-shirazi",
+  "Al-Qalasadi": "scientists-qalasadi",
+  "Ibn al-Banna": "scientists-ibnbanna",
+  "Ahmed Zewail": "scientists-zewail",
+  "first revelation": "events-revelation",
+  "Hijrah": "events-hijrah",
+  "Battle of Badr": "events-badr",
+  "conquest of Makkah": "events-makkah",
+  "Battle of Uhud": "events-uhud",
+  "Battle of the Trench": "events-trench",
+  "Treaty of Hudaybiyah": "events-hudaybiyah",
+  "Prophet's Mosque and the Charter of Madinah": "events-charter",
+  "Farewell Pilgrimage": "events-farewell",
+  "Prophet's passing": "events-passing",
+  "gathering of the Quran": "events-gathering",
+  "Night Journey and Ascension": "events-isra",
+  "migration to Abyssinia": "events-abyssinia",
+  "pledges of Aqaba": "events-aqaba",
+  "boycott and the Year of Sorrow": "events-boycott",
+  "Battle of Khaybar": "events-khaybar",
+  "Battle of Mu'tah": "events-mutah",
+  "Battle of Hunayn": "events-hunayn",
+  "Tabuk expedition": "events-tabuk",
+  "Ridda wars and Yamama": "events-ridda",
+  "Battle of Yarmouk": "events-yarmouk",
+  "Battle of al-Qadisiyyah": "events-qadisiyyah",
+  "opening of Jerusalem": "events-jerusalem",
+  "opening of Egypt": "events-egypt",
+  "Uthman's copies of the Quran": "events-codex",
+  "killing of Uthman": "events-uthmandeath",
+  "Battle of the Camel": "events-camel",
+  "Battle of Siffin": "events-siffin",
+  "Year of Unity": "events-unity",
+  "martyrdom of Husayn at Karbala": "events-karbala",
+  "Dome of the Rock": "events-dome",
+  "opening of al-Andalus": "events-andalus",
+  "Abbasid revolution": "events-abbasid",
+  "Battle of Talas": "events-talas",
+  "founding of Baghdad": "events-baghdad",
+  "House of Wisdom": "events-wisdom",
+  "founding of al-Qarawiyyin": "events-qarawiyyin",
+  "Battle of Manzikert": "events-manzikert",
+  "fall of Jerusalem to the First Crusade": "events-crusade",
+  "Battle of Hattin": "events-hattin",
+  "return of Jerusalem": "events-aqsa",
+  "Battle of Las Navas de Tolosa": "events-navas",
+  "fall of Baghdad": "events-baghdadfall",
+  "Battle of Ain Jalut": "events-aynjalut",
+  "Mansa Musa's Hajj": "events-mansa",
+  "conquest of Constantinople": "events-constantinople",
+  "fall of Granada": "events-granada",
+  "Ottomans take Egypt": "events-ottoman",
+  "First Battle of Panipat": "events-panipat",
+  "end of the caliphate": "events-abolition",
+  "Abu Bakr": "sahaba-abubakr",
+  "Umar": "sahaba-umar",
+  "Uthman": "sahaba-uthman",
+  "Ali": "sahaba-ali",
+  "Talha": "sahaba-talha",
+  "Talha ibn Ubaydillah": "sahaba-talha",
+  "az-Zubayr": "sahaba-zubayr",
+  "Zubayr ibn al-Awwam": "sahaba-zubayr",
+  "Zubair ibn al-Awwam": "sahaba-zubayr",
+  "Khadijah": "sahaba-khadija",
+  "Khadija": "sahaba-khadija",
+  "Aisha": "sahaba-aisha",
+  "Fatima": "sahaba-fatima",
+  "Hamza": "sahaba-hamza",
+  "Hasan": "sahaba-hasan",
+  "Husayn": "sahaba-husayn",
+  "Bilal": "sahaba-bilal",
+  "Ibn Abbas": "sahaba-ibnabbas",
+  "Ibn Mas'ud": "sahaba-ibnmasud",
+  "Ibn Umar": "sahaba-ibnumar",
+  "Ja'far": "sahaba-jafar",
+  "Mu'awiya": "sahaba-muawiya",
+  "Abu Hurayra": "sahaba-abuhurayra",
+  "Abu Ubayda": "sahaba-abuubayda",
+  "Asma": "sahaba-asma",
+  "Hafsa": "sahaba-hafsa",
+  "Salman": "sahaba-salman",
+  "Sumayyah": "sahaba-sumayya",
+  "Khabbab": "sahaba-khabbab",
+  "Urwa": "sahaba-urwa",
+  "Malik": "scholars-malik",
+  "Hasan al-Basri": "sahaba-hasanbasri",
+  "Badr": "events-badr",
+  "Uhud": "events-uhud",
+  "Khaybar": "events-khaybar",
+  "Mu'tah": "events-mutah",
+  "Hunayn": "events-hunayn",
+  "Tabuk": "events-tabuk",
+  "army of hardship": "events-tabuk",
+  "Yamama": "events-ridda",
+  "Yarmouk": "events-yarmouk",
+  "al-Qadisiyyah": "events-qadisiyyah",
+  "Hudaybiyah": "events-hudaybiyah",
+  "Siffin": "events-siffin",
+  "Karbala": "events-karbala",
+  "Hattin": "events-hattin",
+  "Ain Jalut": "events-aynjalut",
+  "Year of Sorrow": "events-boycott",
+  "gather the Quran": "events-gathering",
+  "Aqaba": "events-aqaba",
+  "migrate to Abyssinia": "events-abyssinia",
+  "Charter of Madinah": "events-charter",
+  "night journey": "events-isra",
+  "Banu Musa": "scientists-banumusa",
+  "al-Kindi": "scientists-kindi",
+  "Imam al-Haramayn": "scholars-juwayni"
+ },
+ "pages": {
+  "abubakr": "sahaba-abubakr",
+  "umar": "sahaba-umar",
+  "uthman": "sahaba-uthman",
+  "ali": "sahaba-ali",
+  "talha": "sahaba-talha",
+  "zubayr": "sahaba-zubayr",
+  "abdurrahman": "sahaba-abdurrahman",
+  "sad": "sahaba-sad",
+  "said": "sahaba-said",
+  "abuubayda": "sahaba-abuubayda",
+  "hijrah": "events-hijrah",
+  "badr": "events-badr",
+  "uhud": "events-uhud",
+  "trench": "events-trench",
+  "khaybar": "events-khaybar",
+  "tabuk": "events-tabuk",
+  "gathering": "events-gathering",
+  "qadisiyyah": "events-qadisiyyah",
+  "zaydthabit": "sahaba-zaydthabit",
+  "fatima": "sahaba-fatima",
+  "hamza": "sahaba-hamza",
+  "bilal": "sahaba-bilal",
+  "khalid": "sahaba-khalid",
+  "salman": "sahaba-salman",
+  "brotherhood": "events-charter"
+ }
+}
