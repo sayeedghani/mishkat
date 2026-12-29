@@ -1,6 +1,6 @@
 # Mishkat
 
-Learn the words of the Quran, revise what you have memorized, and explore Islamic history. Version 1.39.
+Learn the words of the Quran, revise what you have memorized, and explore Islamic history. Version 1.40.
 
 This is a plain website with no server and no accounts. Each person's progress stays in their own browser, on their own device.
 
