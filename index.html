@@ -112,7 +112,7 @@ form input{width:100%}
     <p style="margin-top:20px"><button type="button" id="whoSync">Sync with another device</button></p>
     <p style="margin-top:12px"><button id="openAbout">What does Mishkat mean?</button></p>
     <div class="priv"></div>
-    <p class="soft ver">Mishkat v1.40</p>
+    <p class="soft ver">Mishkat v1.41</p>
   </div>
 </section>
 
@@ -174,7 +174,7 @@ form input{width:100%}
     <p id="homeEmpty" hidden>Everything on this page is hidden. Use Customize at the top to bring parts back.</p>
     <p class="soft">Word meanings, grammar and roots from the <a href="http://corpus.quran.com" style="color:inherit">Quranic Arabic Corpus</a>. Roots include corrections by the <a href="https://github.com/mustafa0x/quran-morphology" style="color:inherit">quran-morphology</a> project. Arabic text from the Noble Qur'an Encyclopedia. English ayah meanings by Marmaduke Pickthall, 1930.</p>
     <div class="priv"></div>
-    <p class="soft ver">Mishkat v1.40</p>
+    <p class="soft ver">Mishkat v1.41</p>
   </div>
 </section>
 
@@ -359,7 +359,7 @@ select{font:inherit;color:inherit;min-height:48px;border-radius:12px;border:2px 
 #gNav{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 </style>
 <style>
-.priv{margin-top:20px;max-width:640px}.priv p{margin:0 0 8px}.priv summary{cursor:pointer;min-height:44px;padding:10px 0;font-weight:600}.priv ul{margin:4px 0 0;padding-left:20px}.priv li{margin-bottom:8px}#addHome{border:2px solid var(--good);border-radius:16px;padding:14px 18px;margin:0 0 20px}#addHome p{margin:0}#addGo{margin-top:12px}#saveLine{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:10px 0 0}#saveText{margin:0;font-size:15px;color:var(--soft,inherit)}#saveText.warn{font-weight:600}#saveText{flex:1 1 100%}#backSay{margin:0;flex:1 1 100%;font-weight:600}#saveLine.due #backSay{order:-1}#saveLine.due #saveText{order:-2}#saveLine.due{border:2px solid var(--good);border-radius:16px;padding:12px 16px}#sync .in{max-width:760px}.syAuto{display:flex;gap:10px;align-items:flex-start;margin-top:12px;min-height:44px}.syAuto input{width:22px;height:22px;flex:none}.syBox{border:2px solid var(--line);border-radius:16px;padding:16px 18px;margin-top:16px}.syBox h2{font-size:21px;margin:0 0 6px}.syBox .row{margin-top:12px}.syBox details{border-top:1px solid var(--line);margin-top:14px}.syBox summary{cursor:pointer;min-height:46px;padding:11px 0;font-weight:600}.syBox textarea{display:block;width:100%;min-height:88px;font:14px/1.4 monospace;padding:10px 12px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);overflow-wrap:anywhere}.syBox [role=status]{margin-top:10px;font-weight:600}.syBox [role=status]:empty{display:none}
+.priv{margin-top:20px;max-width:640px}.priv p{margin:0 0 8px}.priv .upd{margin-top:12px}.priv summary{cursor:pointer;min-height:44px;padding:10px 0;font-weight:600}.priv ul{margin:4px 0 0;padding-left:20px}.priv li{margin-bottom:8px}#addHome{border:2px solid var(--good);border-radius:16px;padding:14px 18px;margin:0 0 20px}#addHome p{margin:0}#addGo{margin-top:12px}#saveLine{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:10px 0 0}#saveText{margin:0;font-size:15px;color:var(--soft,inherit)}#saveText.warn{font-weight:600}#saveText{flex:1 1 100%}#backSay{margin:0;flex:1 1 100%;font-weight:600}#saveLine.due #backSay{order:-1}#saveLine.due #saveText{order:-2}#saveLine.due{border:2px solid var(--good);border-radius:16px;padding:12px 16px}#sync .in{max-width:760px}.syAuto{display:flex;gap:10px;align-items:flex-start;margin-top:12px;min-height:44px}.syAuto input{width:22px;height:22px;flex:none}.syBox{border:2px solid var(--line);border-radius:16px;padding:16px 18px;margin-top:16px}.syBox h2{font-size:21px;margin:0 0 6px}.syBox .row{margin-top:12px}.syBox details{border-top:1px solid var(--line);margin-top:14px}.syBox summary{cursor:pointer;min-height:46px;padding:11px 0;font-weight:600}.syBox textarea{display:block;width:100%;min-height:88px;font:14px/1.4 monospace;padding:10px 12px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);overflow-wrap:anywhere}.syBox [role=status]{margin-top:10px;font-weight:600}.syBox [role=status]:empty{display:none}
 #syWho label{display:flex;gap:10px;align-items:center;min-height:44px}#syWho input{width:22px;height:22px;flex:none}.syOne{border-top:1px solid var(--line);padding:12px 0}.syOne label{display:block;font-weight:600}.syOne select{display:block;margin-top:6px;max-width:100%;font:inherit;min-height:46px}.syOne ul{margin:10px 0 0;padding-left:22px}.syOne li{margin:3px 0}#syLook{border-color:var(--good);scroll-margin-top:80px}#sySteps{margin:10px 0 0;padding-left:24px}#sySteps li{margin:5px 0}
 </style>
 <style>
@@ -933,7 +933,7 @@ function drawPrivacy() {
     : WEB ? ['Your name, progress and notes are kept only on this device. Nobody else can see them over the internet, not even the maker of Mishkat.', ['Anyone who uses this device can open them. ' + pass, 'If they are lost from this device, nobody can bring them back. Use “Back up my progress” on the main page now and then.', 'When you use the voice search, your voice stays on this device.', 'The website is hosted by GitHub, which can see that a device visited it, but not your name, progress or notes.', web]]
     : here ? ['Your name, progress and notes are kept only in this browser. Other users of Mishkat cannot see them.', ['Anyone who uses this browser can open them. ' + pass, web]]
     : ['Your name, progress and notes are kept in a private space in your own Claude account. Other people who open Mishkat cannot see them.', ['Anyone who can use your Claude account can open them. ' + pass, 'If you turn on sync through Google Drive, a copy is kept in your own Drive.', 'When you recite an ayah to find it, your voice stays in this browser. For spoken English words, claude.ai turns your speech into text.', web]];
-  for (const box of document.querySelectorAll('.priv')) { const open = box.querySelector('details')?.open, d = el('details'), ul = el('ul'); d.open = !!open; ul.append(...more.map(t => el('li', t))); d.append(el('summary', 'More about your privacy'), ul); box.replaceChildren(el('p', short), d); }
+  for (const box of document.querySelectorAll('.priv')) { const open = box.querySelector('details')?.open, d = el('details'), ul = el('ul'); d.open = !!open; ul.append(...more.map(t => el('li', t))); d.append(el('summary', 'More about your privacy'), ul); const up = el('p', '', { className: 'upd' }); up.append(el('strong', 'Updates. '), phoneFile ? 'Mishkat is improved often. When you have a new version, install it over this one: your name, progress and notes stay, and you go on from where you were. Do not uninstall the old one first.' : 'Mishkat is improved often. New versions arrive by themselves, with nothing for you to do. Your name, progress and notes stay, and you go on from where you were.'); box.replaceChildren(el('p', short), d, up); }
 }
 
 /* ---- users ---- */
