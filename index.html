@@ -111,7 +111,7 @@ form input{width:100%}
     <p class="soft" id="note" role="status" style="margin-top:20px"></p>
     <p style="margin-top:20px"><button type="button" id="whoSync">Sync with another device</button></p>
     <p style="margin-top:12px"><button id="openAbout">What does Mishkat mean?</button></p>
-    <p class="soft ver">Mishkat v1.38</p>
+    <p class="soft ver">Mishkat v1.39</p>
   </div>
 </section>
 
@@ -153,7 +153,7 @@ form input{width:100%}
     <div class="row" id="rootsCard"><div><h3>Roots to learn</h3><p class="soft" id="rootsText">Every root in the Quran, from the most used to the least.</p></div><button id="openRoots">See the roots</button></div>
     <div class="row" id="quizCard"><div><h3>Daily word quiz</h3><p class="soft" id="quizText"></p></div><button id="openQuiz">Open the quiz</button></div>
     <div class="row" id="hifzCard"><div><h3>All surahs: what I have memorized</h3><p class="soft" id="hifzText"></p></div><button id="openHifz">See all surahs</button></div>
-    <div class="row" id="refs"><div><h3>Reference lists</h3><p class="soft" id="refsText">Companions, scholars, scientists, major events and big questions, 50 in each.</p></div><button id="openLists">See the lists</button></div>
+    <div class="row" id="refs"><div><h3>Reference lists</h3><p class="soft" id="refsText">50 companions, 50 scholars, 50 scientists, 50 major events and 90 big questions.</p></div><button id="openLists">See the lists</button></div>
   </div></div>
   <div class="part" data-part="cards"><div class="in" id="homeEnd">
     <h2 id="moreTitle">Reference and practice</h2>
@@ -172,7 +172,7 @@ form input{width:100%}
   <div class="in" id="homeFoot">
     <p id="homeEmpty" hidden>Everything on this page is hidden. Use Customize at the top to bring parts back.</p>
     <p class="soft">Word meanings, grammar and roots from the <a href="http://corpus.quran.com" style="color:inherit">Quranic Arabic Corpus</a>. Roots include corrections by the <a href="https://github.com/mustafa0x/quran-morphology" style="color:inherit">quran-morphology</a> project. Arabic text from the Noble Qur'an Encyclopedia. English ayah meanings by Marmaduke Pickthall, 1930.</p>
-    <p class="soft ver">Mishkat v1.38</p>
+    <p class="soft ver">Mishkat v1.39</p>
   </div>
 </section>
 
@@ -1967,7 +1967,7 @@ function pickBig() {
   bigKey = null; bigOpen = false; const who = kid;
   (refs ? Promise.resolve() : refsReady)?.then(() => {
     if (!refs || kid !== who) return;
-    const all = refs.lists.find(l => l.id === 'questions').entries.map(e => e.id); let left = all.filter(q => !(kid.asked ?? []).includes(q));
+    const all = refs.lists.find(l => l.id === 'questions').entries.filter(e => e.home !== false).map(e => e.id); let left = all.filter(q => !(kid.asked ?? []).includes(q));
     if (!left.length) { left = all.filter(q => q !== kid.asked.at(-1)); kid.asked = []; }
     const q = left[Math.floor(Math.random() * left.length)]; kid.asked = [...(kid.asked ?? []), q]; save(kid);
     bigKey = `questions-${q}`; if (shownScreen === 'home') drawBig();
