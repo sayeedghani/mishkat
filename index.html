@@ -112,7 +112,7 @@ form input{width:100%}
     <p style="margin-top:20px"><button type="button" id="whoSync">Sync with another device</button></p>
     <p style="margin-top:12px"><button id="whoHow">How to use Mishkat</button> <button id="openAbout">What does Mishkat mean?</button></p>
     <div class="priv"></div>
-    <p class="soft ver">Mishkat v1.42</p>
+    <p class="soft ver">Mishkat v1.43</p>
   </div>
 </section>
 
@@ -171,10 +171,11 @@ form input{width:100%}
   </div></div>
   </div>
   <div class="in" id="homeFoot">
+    <p class="sugAsk" hidden><button type="button">Suggestions and comments</button></p>
     <p id="homeEmpty" hidden>Everything on this page is hidden. Use Customize at the top to bring parts back.</p>
     <p class="soft">Word meanings, grammar and roots from the <a href="http://corpus.quran.com" style="color:inherit">Quranic Arabic Corpus</a>. Roots include corrections by the <a href="https://github.com/mustafa0x/quran-morphology" style="color:inherit">quran-morphology</a> project. Arabic text from the Noble Qur'an Encyclopedia. English ayah meanings by Marmaduke Pickthall, 1930.</p>
     <div class="priv"></div>
-    <p class="soft ver">Mishkat v1.42</p>
+    <p class="soft ver">Mishkat v1.43</p>
   </div>
 </section>
 
@@ -359,7 +360,7 @@ select{font:inherit;color:inherit;min-height:48px;border-radius:12px;border:2px 
 #gNav{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 </style>
 <style>
-.priv{margin-top:20px;max-width:640px}.priv p{margin:0 0 8px}.priv .upd{margin-top:12px}.priv summary{cursor:pointer;min-height:44px;padding:10px 0;font-weight:600}.priv ul{margin:4px 0 0;padding-left:20px}.priv li{margin-bottom:8px}.backbar button{white-space:nowrap}@media(max-width:380px){#home .backbar button{padding-inline:12px}}#howto .in{max-width:760px}#howList h2{margin:26px 0 4px}#howList details{border-bottom:1px solid var(--line)}#howList summary{cursor:pointer;min-height:50px;padding:13px 0;font-weight:600;font-size:18px}#howList ol{margin:0 0 10px;padding-left:24px}#howList li{margin-bottom:7px}#howList .go2{margin:0 0 16px}#howSay:not(:empty){font-weight:600;margin-top:10px}#tour{position:fixed;inset:0;z-index:90}#tourSpot{position:fixed;border-radius:16px;box-shadow:0 0 0 4px #ffd76b,0 0 0 200vmax rgba(4,14,34,.66);pointer-events:none}#tourCard{position:fixed;left:50%;transform:translateX(-50%);width:min(94vw,460px);max-height:52vh;overflow:auto;background:var(--bg);color:var(--ink);border-radius:18px;padding:16px 18px;box-shadow:0 10px 40px rgba(0,0,0,.4)}@media(max-height:480px) and (min-width:640px){#tourCard{left:auto;right:10px;transform:none;width:44vw;max-height:94vh}}#tourCard h2{margin:2px 0 6px;font-size:21px}#tourCard p{margin:0}#tourCard .row{margin-top:12px;gap:8px}#tourCard .soft{font-size:15px}#addHome{border:2px solid var(--good);border-radius:16px;padding:14px 18px;margin:0 0 20px}#addHome p{margin:0}#addGo{margin-top:12px}#saveLine{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:10px 0 0}#saveText{margin:0;font-size:15px;color:var(--soft,inherit)}#saveText.warn{font-weight:600}#saveText{flex:1 1 100%}#backSay{margin:0;flex:1 1 100%;font-weight:600}#saveLine.due #backSay{order:-1}#saveLine.due #saveText{order:-2}#saveLine.due{border:2px solid var(--good);border-radius:16px;padding:12px 16px}#sync .in{max-width:760px}.syAuto{display:flex;gap:10px;align-items:flex-start;margin-top:12px;min-height:44px}.syAuto input{width:22px;height:22px;flex:none}.syBox{border:2px solid var(--line);border-radius:16px;padding:16px 18px;margin-top:16px}.syBox h2{font-size:21px;margin:0 0 6px}.syBox .row{margin-top:12px}.syBox details{border-top:1px solid var(--line);margin-top:14px}.syBox summary{cursor:pointer;min-height:46px;padding:11px 0;font-weight:600}.syBox textarea{display:block;width:100%;min-height:88px;font:14px/1.4 monospace;padding:10px 12px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);overflow-wrap:anywhere}.syBox [role=status]{margin-top:10px;font-weight:600}.syBox [role=status]:empty{display:none}
+.priv{margin-top:20px;max-width:640px}.priv p{margin:0 0 8px}.priv .upd{margin-top:12px}.priv summary{cursor:pointer;min-height:44px;padding:10px 0;font-weight:600}.priv ul{margin:4px 0 0;padding-left:20px}.priv li{margin-bottom:8px}.sugAsk{margin:20px 0 0}:is(#suggest,#admin) .in{max-width:760px}:is(#sugForm,#admForm) label{display:block;margin-top:14px;font-weight:600}#sugForm textarea,.sugList textarea,#sugName,#admPass{display:block;width:100%;font:inherit;padding:10px 12px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}#sugForm .soft{margin-top:12px}#sugForm .row,#sugSay,#admSay{margin-top:12px}:is(#sugSay,#admSay):not(:empty){font-weight:600}.sugList{list-style:none;margin:10px 0 0;padding:0}.sugList li{border:2px solid var(--line);border-radius:16px;padding:14px 16px;margin-top:12px}.sugList li p{margin:0 0 8px;white-space:pre-wrap;overflow-wrap:anywhere}.sugState{display:inline-block;border-radius:99px;padding:2px 12px;font-weight:600;font-size:15px;border:2px solid currentColor}.sugState.s1{color:light-dark(#8a4b00,#ffc46b)}.sugState.s2{color:var(--good)}.sugList .marks{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:6px}.sugList .marks button{padding:6px 14px}.sugList .marks button[aria-pressed=true]{background:var(--pale);border-color:var(--good);color:var(--good)}.sugList textarea,#sugForm textarea,#sugForm input{font-weight:400}#sugTitle{margin-top:28px}.sugList label{display:block;margin-top:10px;font-weight:600}.backbar button{white-space:nowrap}@media(max-width:380px){#home .backbar button{padding-inline:12px}}#howto .in{max-width:760px}#howList h2{margin:26px 0 4px}#howList details{border-bottom:1px solid var(--line)}#howList summary{cursor:pointer;min-height:50px;padding:13px 0;font-weight:600;font-size:18px}#howList ol{margin:0 0 10px;padding-left:24px}#howList li{margin-bottom:7px}#howList .go2{margin:0 0 16px}#howSay:not(:empty){font-weight:600;margin-top:10px}#tour{position:fixed;inset:0;z-index:90}#tourSpot{position:fixed;border-radius:16px;box-shadow:0 0 0 4px #ffd76b,0 0 0 200vmax rgba(4,14,34,.66);pointer-events:none}#tourCard{position:fixed;left:50%;transform:translateX(-50%);width:min(94vw,460px);max-height:52vh;overflow:auto;background:var(--bg);color:var(--ink);border-radius:18px;padding:16px 18px;box-shadow:0 10px 40px rgba(0,0,0,.4)}@media(max-height:480px) and (min-width:640px){#tourCard{left:auto;right:10px;transform:none;width:44vw;max-height:94vh}}#tourCard h2{margin:2px 0 6px;font-size:21px}#tourCard p{margin:0}#tourCard .row{margin-top:12px;gap:8px}#tourCard .soft{font-size:15px}#addHome{border:2px solid var(--good);border-radius:16px;padding:14px 18px;margin:0 0 20px}#addHome p{margin:0}#addGo{margin-top:12px}#saveLine{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:10px 0 0}#saveText{margin:0;font-size:15px;color:var(--soft,inherit)}#saveText.warn{font-weight:600}#saveText{flex:1 1 100%}#backSay{margin:0;flex:1 1 100%;font-weight:600}#saveLine.due #backSay{order:-1}#saveLine.due #saveText{order:-2}#saveLine.due{border:2px solid var(--good);border-radius:16px;padding:12px 16px}#sync .in{max-width:760px}.syAuto{display:flex;gap:10px;align-items:flex-start;margin-top:12px;min-height:44px}.syAuto input{width:22px;height:22px;flex:none}.syBox{border:2px solid var(--line);border-radius:16px;padding:16px 18px;margin-top:16px}.syBox h2{font-size:21px;margin:0 0 6px}.syBox .row{margin-top:12px}.syBox details{border-top:1px solid var(--line);margin-top:14px}.syBox summary{cursor:pointer;min-height:46px;padding:11px 0;font-weight:600}.syBox textarea{display:block;width:100%;min-height:88px;font:14px/1.4 monospace;padding:10px 12px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);overflow-wrap:anywhere}.syBox [role=status]{margin-top:10px;font-weight:600}.syBox [role=status]:empty{display:none}
 #syWho label{display:flex;gap:10px;align-items:center;min-height:44px}#syWho input{width:22px;height:22px;flex:none}.syOne{border-top:1px solid var(--line);padding:12px 0}.syOne label{display:block;font-weight:600}.syOne select{display:block;margin-top:6px;max-width:100%;font:inherit;min-height:46px}.syOne ul{margin:10px 0 0;padding-left:22px}.syOne li{margin:3px 0}#syLook{border-color:var(--good);scroll-margin-top:80px}#sySteps{margin:10px 0 0;padding-left:24px}#sySteps li{margin:5px 0}
 </style>
 <style>
@@ -701,6 +702,32 @@ button.name{display:inline;min-height:0;padding:0;border:0;border-radius:4px;bac
 #about li{margin-bottom:8px}
 #about a{color:var(--good);font-weight:600;text-underline-offset:3px}
 </style>
+<section id="suggest" hidden>
+  <div class="backbar"><div class="in"><button id="sugBack"><span aria-hidden="true">← </span>Back</button></div></div>
+  <div class="top"><div class="in"><h1 tabindex="-1">Suggestions and comments</h1></div></div>
+  <div class="in">
+    <p>What would make Mishkat better? Ideas, problems and comments are all welcome.</p>
+    <form id="sugForm">
+      <label>Type <select id="sugType"><option>Idea</option><option>Problem</option><option>Comment</option></select></label>
+      <label for="sugText">Your message</label><textarea id="sugText" maxlength="2000" rows="5" required></textarea>
+      <label for="sugName">Your name, if you like</label><input id="sugName" maxlength="60" autocomplete="off">
+      <p class="soft">Your message goes to the maker of Mishkat, with the name you write here and the version you use. Your progress and notes are not sent. Please do not write anything private.</p>
+      <div class="row"><button class="main" id="sugSend">Send</button></div>
+    </form>
+    <p id="sugSay" role="status"></p>
+    <h2 id="sugTitle" hidden>My suggestions</h2><ul id="sugMine" class="sugList"></ul>
+    <p style="margin-top:34px"><button type="button" id="openAdmin" class="name">For the maker of Mishkat</button></p>
+  </div>
+</section>
+<section id="admin" hidden>
+  <div class="backbar"><div class="in"><button id="admBack"><span aria-hidden="true">← </span>Back</button></div></div>
+  <div class="top"><div class="in"><h1 tabindex="-1">Admin: suggestions</h1></div></div>
+  <div class="in">
+    <form id="admForm"><p>This page is for the maker of Mishkat only.</p><input type="text" name="username" value="mishkat-admin" autocomplete="username" hidden><label for="admPass">Admin password</label><input id="admPass" type="password" autocomplete="current-password" required><div class="row" style="margin-top:12px"><button class="main">Open</button></div></form>
+    <p id="admSay" role="status"></p>
+    <div id="admIn" hidden><div class="row"><label>Show <select id="admShow"></select></label><button type="button" id="admAgain">Look for new ones</button><button type="button" id="admOut">Lock</button></div><ul id="admRows" class="sugList"></ul></div>
+  </div>
+</section>
 <section id="howto" hidden>
   <div class="backbar"><div class="in"><button id="howBack"><span aria-hidden="true">← </span>Back</button></div></div>
   <div class="top"><div class="in"><h1 tabindex="-1">How to use Mishkat</h1></div></div>
@@ -709,6 +736,7 @@ button.name{display:inline;min-height:0;padding:0;border:0;border-radius:4px;bac
     <p id="howTour" style="margin-top:12px"><button type="button" class="main" id="startTour">Take the one-minute tour</button></p>
     <p id="howSay" role="status"></p>
     <div id="howList"></div>
+    <p class="sugAsk" hidden><button type="button">Suggestions and comments</button></p>
   </div>
 </section>
 <section id="about" hidden>
@@ -915,8 +943,8 @@ async function load() {
 /* ---- screens ---- */
 let leaving = null;                      // what has to stop when another page opens
 function screen(id) { if (leaving) leaving();
-  shownScreen = id; if (id !== 'home') tourEnd();
-  for (const s of ['who', 'about', 'howto', 'home', 'findAll', 'pages', 'revise', 'freq', 'hifz', 'stages', 'roots', 'root', 'surahs', 'surah', 'guide', 'gsurah', 'sync', 'listen', 'remote', 'custom', 'quiz', 'history', 'lists', 'reflist', 'entry', 'topic', 'ten', 'further', 'word', 'play', 'end']) $(s).hidden = s !== id;
+  shownScreen = id; if (id !== 'home') tourEnd(); if (id !== 'admin') admLock();
+  for (const s of ['who', 'about', 'howto', 'suggest', 'admin', 'home', 'findAll', 'pages', 'revise', 'freq', 'hifz', 'stages', 'roots', 'root', 'surahs', 'surah', 'guide', 'gsurah', 'sync', 'listen', 'remote', 'custom', 'quiz', 'history', 'lists', 'reflist', 'entry', 'topic', 'ten', 'further', 'word', 'play', 'end']) $(s).hidden = s !== id;
   scrollTo(0, 0); drawMini(); rcGone();
   if (id !== 'play') $(id).querySelector('h1').focus({ preventScroll: true });
 }
@@ -943,6 +971,7 @@ function drawPrivacy() {
     : WEB ? ['Your name, progress and notes are kept only on this device. Nobody else can see them over the internet, not even the maker of Mishkat.', ['Anyone who uses this device can open them. ' + pass, 'If they are lost from this device, nobody can bring them back. Use “Back up my progress” on the main page now and then.', 'When you use the voice search, your voice stays on this device.', 'The website is hosted by GitHub, which can see that a device visited it, but not your name, progress or notes.', web]]
     : here ? ['Your name, progress and notes are kept only in this browser. Other users of Mishkat cannot see them.', ['Anyone who uses this browser can open them. ' + pass, web]]
     : ['Your name, progress and notes are kept in a private space in your own Claude account. Other people who open Mishkat cannot see them.', ['Anyone who can use your Claude account can open them. ' + pass, 'If you turn on sync through Google Drive, a copy is kept in your own Drive.', 'When you recite an ayah to find it, your voice stays in this browser. For spoken English words, claude.ai turns your speech into text.', web]];
+  if (sugUrl) more.splice(1, 0, sugOut() ? 'Suggestions are sent on the Mishkat website, not from here.' : 'If you send a suggestion, only your message, the name you write with it, and which version of Mishkat you use are sent. The maker of Mishkat keeps them in a Google Sheet.');
   for (const box of document.querySelectorAll('.priv')) { const open = box.querySelector('details')?.open, d = el('details'), ul = el('ul'); d.open = !!open; ul.append(...more.map(t => el('li', t))); d.append(el('summary', 'More about your privacy'), ul); const up = el('p', '', { className: 'upd' }); up.append(el('strong', 'Updates. '), phoneFile ? 'Mishkat is improved often. When you have a new version, install it over this one: your name, progress and notes stay, and you go on from where you were. Do not uninstall the old one first.' : 'Mishkat is improved often. New versions arrive by themselves, with nothing for you to do. Your name, progress and notes stay, and you go on from where you were.'); box.replaceChildren(el('p', short), d, up); }
 }
 
@@ -1248,6 +1277,69 @@ function drawSaved() {                   // on the main page: where progress is 
 document.addEventListener('visibilitychange', () => { if (!dr.on) return; if (document.hidden) { if (phoneDrive && dr.dirty) { clearTimeout(driveTimer); driveTimer = 0; driveSend(); } } else if (!phoneDrive && Date.now() - driveAsked > 120_000) driveCheck(); });
 $('whoSync').onclick = () => openSync(openWho); $('openSync').onclick = () => openSync(openHome);
 
+/* ---- suggestions and comments: they go to a script in the maker's own Google account (suggest.json has its address), and wait on this device while there is no internet.
+        dr-like state in mishkatSent: { from: this device, list: [{ id, key, type, text, name, t, sent, status, reply }] }. The key lets this device, and no other, ask for the status ---- */
+const SITE_AT = 'https://sayeedghani.github.io/mishkat/', STATES = ['To do', 'In progress', 'Done'];
+let sugUrl = '', sugBox = { list: [] }; try { sugBox = JSON.parse(localStorage.mishkatSent ?? 'null') ?? sugBox; } catch {} if (!Array.isArray(sugBox?.list)) sugBox = { list: [] };
+const sugKeep = () => { try { localStorage.mishkatSent = JSON.stringify(sugBox); } catch {} };
+const sugOut = () => !phoneFile && !WEB;   // a page on claude.ai may not contact other services: there, the buttons open the website
+async function sugFind() {
+  const ok = u => /^https:\/\/script\.google\.com\/macros\/s\/[\w-]{20,200}\/exec$/.test(u ?? '') ? u : '';
+  try { const f = await fetch((phoneFile ? SITE_AT : '') + 'suggest.json', phoneFile ? { cache: 'no-cache' } : {}); if (!f.ok) throw 0; sugUrl = ok((await f.json()).url); try { if (phoneFile) localStorage.mishkatSugAt = sugUrl; } catch {} } catch { try { sugUrl = ok(localStorage.mishkatSugAt); } catch {} }
+  for (const p of document.querySelectorAll('.sugAsk')) p.hidden = !sugUrl; if (sugUrl) { drawPrivacy(); if (!sugOut()) sugPost(); if (WEB && location.hash === '#suggest') openSuggest(openWho); }
+}
+async function sugCall(q) {              // plain text, so that the browser needs no permission from Google first
+  const stop = new AbortController(), t = setTimeout(() => stop.abort(), 30_000);
+  try { const f = await fetch(sugUrl, { method: 'POST', body: JSON.stringify(q), headers: { 'Content-Type': 'text/plain;charset=utf-8' }, credentials: 'omit', signal: stop.signal }); if (!f.ok) throw 0; const x = await f.json(); if (!isObj(x)) throw 0; return x; } finally { clearTimeout(t); }
+}
+let sugBusy = null;
+const sugPost = () => sugBusy ??= (async () => {   // sends what is waiting; the answer says what happened to the last one
+  let last = '';
+  for (const x of sugBox.list.filter(x => !x.sent && !x.no)) {
+    try { const a = await sugCall({ a: 'send', id: x.id, key: x.key, from: sugBox.from, type: x.type, text: x.text, name: x.name, copy: phoneFile ? 'Android' : 'Website', version: $('home').querySelector('.ver').textContent.replace(/[^\d.]/g, '') }); if (a.ok) { x.sent = Date.now(); last = 'sent'; } else if (a.why === 'many') { last = 'many'; break; } else { last = 'no'; break; } } catch { last = 'wait'; break; }
+  }
+  sugKeep(); return last;
+})().finally(() => { sugBusy = null; });
+function openSuggest(back) { screen('suggest'); $('sugBack').onclick = back; $('sugSay').textContent = ''; if (!$('sugName').value && kid && back !== openWho) $('sugName').value = ''; drawMine(); sugPost().then(sugAsk).then(drawMine, () => {}); }
+async function sugAsk() { const l = sugBox.list.filter(x => x.sent); if (!l.length) return; const a = await sugCall({ a: 'mine', items: l.slice(-50).map(x => ({ id: x.id, key: x.key })) }); if (!a.ok || !Array.isArray(a.items)) return; for (const y of a.items) { const x = l.find(x => x.id === y.id); if (x) { x.status = STATES.includes(y.status) ? y.status : STATES[0]; x.reply = String(y.reply ?? ''); } } sugKeep(); }
+const statePill = s => el('span', s, { className: `sugState s${STATES.indexOf(s)}` });
+function drawMine() {
+  $('sugTitle').hidden = !sugBox.list.length; $('sugMine').replaceChildren(...[...sugBox.list].reverse().map(x => { const li = el('li'), p = el('p'); p.append(x.sent ? statePill(x.status ?? STATES[0]) : el('span', 'Not sent yet', { className: 'sugState' }), el('span', `  ${x.type} · ${niceDay(dayOf(x.t))}`, { className: 'soft' })); li.append(p, el('p', x.text)); if (x.reply) { const y = el('p'); y.append(el('strong', 'Reply: '), x.reply); li.append(y); } return li; }));
+}
+$('sugForm').onsubmit = async e => {
+  e.preventDefault(); const text = $('sugText').value.trim(); if (!text) return; const say = $('sugSay'), today = sugBox.list.filter(x => dayOf(x.t) === dayName()).length;
+  if (today >= 5) { say.textContent = 'You have sent five today, thank you. Please send more tomorrow.'; return; }
+  sugBox.from ??= crypto.randomUUID(); sugBox.list.push({ id: crypto.randomUUID(), key: crypto.randomUUID(), type: $('sugType').value, text, name: $('sugName').value.trim(), t: Date.now() }); sugKeep(); $('sugText').value = ''; drawMine(); $('sugSend').disabled = true; say.textContent = 'Sending…';
+  await sugBusy; const was = await sugPost(); $('sugSend').disabled = false; drawMine();
+  say.textContent = was === 'sent' ? 'Sent. Thank you! You can follow it below.' : was === 'many' ? 'Many suggestions arrived today. Yours is kept here and will be sent later.' : 'It could not be sent now. It is kept here, and will be sent when Mishkat is opened with internet.';
+};
+addEventListener('online', () => { if (sugUrl && !sugOut()) sugPost().then(() => { if (shownScreen === 'suggest') drawMine(); }); });
+for (const b of document.querySelectorAll('.sugAsk button')) b.onclick = () => { if (sugOut()) return; const y = scrollY, from = shownScreen; openSuggest(from === 'howto' ? () => { openHow($('howBack').onclick, !$('howTour').hidden); scrollTo(0, y); } : openHome); };
+if (sugOut()) for (const p of document.querySelectorAll('.sugAsk')) p.replaceChildren(el('a', 'Suggestions and comments (opens the Mishkat website)', { href: SITE_AT + '#suggest', target: '_blank', rel: 'noopener' }));
+
+/* ---- the maker's page. The password is checked by the script, is never kept, and is forgotten when this page is left ---- */
+let admPw = '', admList = [];
+const ADM_WHY = { password: 'That password is not right.', wait: 'Too many wrong passwords. Try again in 15 minutes.', unset: 'The script has no password yet. Set one at its top, then deploy it again.' };
+function admLock() { admPw = ''; admList = []; $('admRows').replaceChildren(); $('admIn').hidden = true; $('admForm').hidden = false; $('admPass').value = ''; }
+$('openAdmin').onclick = () => { const back = $('sugBack').onclick; screen('admin'); admLock(); $('admSay').textContent = ''; $('admBack').onclick = () => openSuggest(back); $('admPass').focus({ preventScroll: true }); };
+async function admLoad(pw) {
+  $('admSay').textContent = 'One moment…'; let a; try { a = await sugCall({ a: 'list', pw }); } catch { $('admSay').textContent = 'The suggestions could not be reached. Check your connection.'; return; }
+  if (shownScreen !== 'admin') return; if (!a.ok) { admLock(); $('admSay').textContent = ADM_WHY[a.why] ?? 'The script answered with an error.'; $('admPass').focus(); return; }
+  admPw = pw; admList = a.items.filter(isObj); $('admForm').hidden = true; $('admPass').value = ''; $('admIn').hidden = false; $('admSay').textContent = ''; drawAdmin();
+}
+$('admForm').onsubmit = e => { e.preventDefault(); admLoad($('admPass').value); }; $('admAgain').onclick = () => admLoad(admPw); $('admOut').onclick = () => { admLock(); $('admSay').textContent = 'Locked.'; }; $('admShow').onchange = () => drawAdmin();
+function drawAdmin() {
+  const was = $('admShow').value || 'open', n = s => admList.filter(x => x.status === s).length; $('admShow').replaceChildren(...[['open', `Not done (${n(STATES[0]) + n(STATES[1])})`], ...STATES.map(s => [s, `${s} (${n(s)})`]), ['all', `All (${admList.length})`]].map(([v, t]) => el('option', t, { value: v }))); $('admShow').value = was;
+  const rows = admList.filter(x => was === 'all' || (was === 'open' ? x.status !== STATES[2] : x.status === was));
+  $('admRows').replaceChildren(...(rows.length ? rows.map(x => {
+    const li = el('li'), top = el('p'), marks = el('div', '', { className: 'marks' }), say = el('p', '', { className: 'soft' }), reply = el('textarea', '', { value: x.reply, rows: 2, maxLength: 2000 }), note = el('textarea', '', { value: x.note, rows: 2, maxLength: 2000 }), l1 = el('label', 'Reply, which the sender sees'), l2 = el('label', 'Private note, only for you'), keep = el('button', 'Save', { type: 'button' }), box = el('details'), pill = statePill(x.status); say.setAttribute('role', 'status');
+    top.append(pill, el('span', `  ${x.type} · ${niceDay(dayOf(x.at))}${x.name ? ` · ${x.name}` : ''} · ${x.copy} ${x.version}`, { className: 'soft' })); l1.append(reply); l2.append(note);
+    const send = async status => { say.textContent = 'Saving…'; const pw = admPw; try { const a = await sugCall({ a: 'set', pw, id: x.id, status, reply: reply.value, note: note.value }); if (!a.ok) throw a; Object.assign(x, { status, reply: reply.value.trim(), note: note.value.trim() }); say.textContent = 'Saved.'; const p = statePill(status); top.firstChild.replaceWith(p); paint(); for (const o of $('admShow').options) { const m = { open: n(STATES[0]) + n(STATES[1]), all: admList.length }[o.value] ?? n(o.value); o.textContent = o.textContent.replace(/\(\d+\)/, `(${m})`); } } catch (e) { say.textContent = ADM_WHY[e?.why] ?? 'It was not saved. Try again.'; } };
+    const paint = () => marks.replaceChildren(...STATES.map(s => { const b = el('button', s, { type: 'button', onclick: () => send(s) }); b.setAttribute('aria-pressed', x.status === s); return b; }));
+    paint(); keep.onclick = () => send(x.status); box.append(el('summary', x.reply || x.note ? 'Reply and note' : 'Add a reply or a note'), l1, l2, keep); if (x.reply || x.note) box.open = true; li.append(top, el('p', x.text), marks, box, say); return li;
+  }) : [el('p', admList.length ? 'Nothing here.' : 'No suggestions yet.', { className: 'soft' })]));
+}
+
 /* ---- an optional password per user. Only a salted hash is stored. It keeps people who share this Claude account out of each other's
    profiles; it cannot stop someone who can read the account's own data, so the page says so. ---- */
 const HOUR = 3600e3, WAIT = 24 * HOUR, hex = b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('');
@@ -1351,7 +1443,7 @@ function howParts() {   // group, title, steps, and the part of the app that its
     ['Surah guide', ['Choose a surah. It is divided into sections, each with a topic and a short summary.', 'Mark a section as Reviewed, Learning or Not done, and write your own comments under it.', 'Learn more has links to tafsir, hadith and video on other websites.', 'The summaries are a study aid, not tafsir.'], 'Surah guide'],
     ['Listen and repeat', [...(app ? ['Choose the surah, the ayat and a reciter.'] : ['Choose the surah, the ayat and a reciter.', 'The first time, download the recordings with the links on the page, then press Choose the files to add them to Mishkat.']), 'Choose how often to repeat, and how long to pause so that you can recite.', `Press Play.${app ? ' It goes on with the screen off.' : ''}`], 'Listen and repeat'],
     ['History questions', ['Choose a topic and answer the questions. I don’t know is always a fair answer.', 'Questions you miss come back for review.'], 'History questions'],
-    ['World of Learning', ['Press Start for a narrated map of Islamic history, from 610 to today.', 'It goes on by itself. You can pause, skip, change the speed, and turn the voice or the music down.', ...(app ? [] : ['It needs the internet.'])], 'wol']]],
+    ['World of Learning', ['Press Start for a narrated map of Islamic history, from 610 to today.', 'People and events appear on the map as the story moves. Tap one to watch a short side story. A gold bar and frame show that you are in a side story.', 'The main story waits, and goes on from the same place when the side story ends. To go back sooner, press Back to the main story in the gold bar.', 'People lists everyone you have met so far, so you can open their side stories later.', 'It goes on by itself. You can pause, skip, change the speed, and turn the voice or the music down.', ...(app ? [] : ['It needs the internet.'])], 'wol']]],
    ['Find things and make it yours', [
     ['Search', ['Type a name, a topic, a word in English or Arabic, or a place such as 2:255 or page 50.', ...(talk ? ['Tap the microphone to search by voice. Choose Recite an ayah, and recite for about five seconds or more.'] : []), 'Recent, under the search bar, keeps the last things you opened.'], null],
     ['Customize the main page', ['Press Customize at the top of the main page.', 'Untick what you do not want to see, and use the arrows to change the order. Hiding something does not delete any progress.'], 'Customize the main screen'],
@@ -3098,7 +3190,7 @@ const PARTS = [ ...(window.mishkatRemote ? [['Control with a clicker', 'clicker 
   ['Daily word quiz', 'daily quiz test words roots questions practice', (b, to) => withRoots(b, () => { openQuiz(); $('quizBack').onclick = to; })],
   ['Most frequent words', 'frequent words vocabulary common', (b, to) => { $('search').value = ''; $('filter').value = 'all'; openFreq(); $('freqBack').onclick = to; }], ['Al-Fatihah, word by word', 'fatihah fatiha levels words', (b, to) => { openLevels(); $('levelsBack').onclick = to; }],
   ['The last surahs', 'last surahs short juz amma', (b, to) => { openSurahs(); $('surahBack').onclick = openSurahs; $('surahsBack').onclick = to; }], ['History questions', 'history questions quiz sahaba', (b, to) => { openHistory(); $('historyBack').onclick = to; }],
-  ['Reference lists', 'lists reference companions scholars scientists events questions', (b, to) => withRefs(b, () => { openLists(); $('listsBack').onclick = to; })], ['How to use Mishkat', 'help how tutorial guide instructions tour start use manual', (b, to) => openHow(to, true)], ['What does Mishkat mean?', 'mishkat meaning name lamp', (b, to) => { screen('about'); $('aboutBack').onclick = to; }]];
+  ['Reference lists', 'lists reference companions scholars scientists events questions', (b, to) => withRefs(b, () => { openLists(); $('listsBack').onclick = to; })], ['How to use Mishkat', 'help how tutorial guide instructions tour start use manual', (b, to) => openHow(to, true)], ...(!phoneFile && !window.mishkatWeb ? [] : [['Suggestions and comments', 'suggestion suggestions comment comments feedback problem bug idea contact', (b, to) => { if (sugUrl) openSuggest(to); else $('allSay').textContent = 'Suggestions are not open yet.'; }]]), ['What does Mishkat mean?', 'mishkat meaning name lamp', (b, to) => { screen('about'); $('aboutBack').onclick = to; }]];
 // a page opened from the search leads back to it; from the main page on, every page leads back to the main page again
 function homeBacks() { for (const i of ['pagesBack', 'reviseBack', 'hifzBack', 'rootsBack', 'freqBack', 'quizBack', 'guideBack', 'listenBack', 'remoteBack', 'customBack', 'levelsBack', 'surahsBack', 'historyBack', 'listsBack']) $(i).onclick = openHome; $('topicBack').onclick = openHistory; $('surahBack').onclick = openSurahs; }
 let found8 = null, findRun = 0, finding = {};     // found8: what can be searched, by kind; it grows as the files arrive
@@ -3380,7 +3472,7 @@ try {
     const ws = cards.slice(from, from + n), a = verseOf(ws[0].id), b = verseOf(ws.at(-1).id).split(':')[1];
     const l = { words: ws, from, goal: ws.length * 2, verses: a.split(':')[1] === b ? a : `${a} to ${b}` }; from += n; return l;
   });
-  loadExamples(); loadRefs(); await load(); kids.forEach(track); openWho(); if (dr.on) { driveCheck(); drivePlan(); }
+  loadExamples(); loadRefs(); await load(); kids.forEach(track); openWho(); sugFind(); if (dr.on) { driveCheck(); drivePlan(); }
   window.claude?.hot?.ready?.(d => { if (d?.name) { openForm(null); $('kidname').value = d.name; } });
 } catch { $('kids').replaceChildren(el('p', 'The app could not load. Reload the page to try again.')); }
 </script>
