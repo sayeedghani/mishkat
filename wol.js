@@ -418,6 +418,7 @@ function frame(n) {
 let shown = false, leave = () => {};
 function exit() { panel(false); was = false; again = 0; main.pause(); if (doc) { closeDoc(true); main.pause(); } $('say').hidden = true; hush(); setBig(false); shown = false; host.hidden = true; document.documentElement.style.overflow = ''; leave(); }
 for (const b of root.querySelectorAll('.exit')) b.onclick = exit;
+if (window.mishkatTimeline) for (const at of ['exit1', 'again']) { const b = el('button', 'Timeline of people', { type: 'button', className: 'toline', onclick: () => { exit(); window.mishkatTimeline(); } }); $(at).after(b); }
 window.wolBack = () => { if (!shown) return false; if (!$('vol').hidden) panel(false); else if (big) setBig(false); else if (doc) closeDoc(); else exit(); return true; };   // the phone's Back button
 export function openWol(done, at) { leave = done ?? leave; shown = true; host.hidden = false; dirty = true; document.documentElement.style.overflow = 'hidden'; last = performance.now(); requestAnimationFrame(frame); (started ? $('play') : $('go')).focus({ preventScroll: true }); if (at) jump(at); else if (started && $('end').hidden) main.play(); }
 window.WOL = { main, jump, get rate() { return rate; }, setRate, hijri, hijriOf, FIG, level, T, chaps: CHAPS, get again() { return again; }, songs, get big() { return big; }, get doc() { return doc; }, openDoc: i => openDoc(FIG.find(f => f.id === i)), get free() { return free; }, set dirty(v) { dirty = v; } };
