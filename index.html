@@ -54,7 +54,7 @@ html{scroll-padding-top:76px}
 .place{pointer-events:none}.place>*{pointer-events:auto}.plate{position:relative;background:#fff;border-radius:12px;padding:5px 9px 8px;margin-top:-3px;max-width:100%;min-width:118px;display:grid;box-shadow:0 2px 0 #0003}.plate b{font-size:16px;line-height:1.2;max-width:170px;overflow-wrap:anywhere;text-wrap:balance}.mhead h3{overflow-wrap:anywhere}.mst{font-size:14px;line-height:1.35;color:#4c5c77}.mbar{height:5px;border-radius:3px;background:#d5deec;margin-top:4px;overflow:hidden}.mbar i{display:block;height:100%;background:#0b7f86}
 .mlast{position:absolute;top:0;right:6px;background:var(--red);color:#fff;font-size:13px;font-weight:600;line-height:1;padding:5px 8px;border-radius:99px 99px 99px 0}
 .place:active .mpic{transform:scale(.96)}@media(hover:hover){.place:hover .mpic{transform:scale(1.07)}.place:hover .plate b{text-decoration:underline;text-underline-offset:3px}}.place:focus-visible{outline:4px solid #fff;outline-offset:2px;box-shadow:0 0 0 8px #0b1d3a}
-.backbar .in{display:flex;gap:8px}.fullBtn{display:inline-flex;align-items:center;justify-content:center;gap:8px;flex:none}.fullBtn svg{width:20px;height:20px;flex:none}.backbar .fullBtn{margin-inline-start:auto}#play .fullBtn span{display:none}#play .fullBtn,#who .fullBtn{padding-inline:13px}
+.backbar .in{display:flex;gap:8px}#mixCard{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;border:2px solid var(--line);border-radius:16px;padding:16px 20px;margin-top:20px}#mixCard>div{flex:1 1 220px}#mixCard h2{margin:0;font-size:22px}#mixCard p{margin:4px 0 0;color:var(--soft)}#sections .meter{margin-top:10px}#sections>h2{margin-top:32px}#sections .level .row{flex-wrap:nowrap}#sections .level .row>div{flex:1 1 0}#sections .level .row button{flex:none}.arIn{font-family:Amiri Quran,serif;font-size:1.35em;line-height:1.7}.fullBtn{display:inline-flex;align-items:center;justify-content:center;gap:8px;flex:none}.fullBtn svg{width:20px;height:20px;flex:none}.backbar .fullBtn{margin-inline-start:auto}#play .fullBtn span{display:none}#play .fullBtn,#who .fullBtn{padding-inline:13px}
 @media(max-width:380px){.fullBtn span{display:none}}@media(max-width:560px){#home .fullBtn span{display:none}#home>.backbar button{padding-inline:12px}#home>.backbar .in{gap:7px}}@media(max-width:380px){#home>.backbar button{padding-inline:9px}#home>.backbar #homeBack span{display:none}#home>.backbar .in{gap:5px}}
 #homeOut{display:flex;flex-wrap:wrap;gap:8px;flex:none}@media(max-width:380px){#home#home>.top .in{flex-wrap:wrap}}@media(max-width:599px){#who>.top .in{flex-wrap:nowrap}#who .fullBtn span{display:none}}
 #note2{border:0;border-radius:18px;padding:22px;width:min(440px,calc(100% - 32px));background:var(--bg);color:var(--ink);box-shadow:0 12px 40px #0006}#note2::backdrop{background:#0b1d3acc}#note2 h2{margin:0 0 8px}#note2 p{margin:0 0 16px}#note2 .row{gap:10px}#note2 a{display:inline-flex;align-items:center;min-height:50px;font-weight:600;color:inherit}
@@ -115,7 +115,7 @@ form input{width:100%}
     <p style="margin-top:20px"><button type="button" id="whoSync">Sync with another device</button></p>
     <p style="margin-top:12px"><button id="whoHow">How to use Mishkat</button> <button id="openAbout">What does Mishkat mean?</button></p>
     <div class="priv"></div>
-    <p class="soft ver">Mishkat v1.45</p>
+    <p class="soft ver">Mishkat v1.46</p>
   </div>
 </section>
 
@@ -168,7 +168,7 @@ form input{width:100%}
     <div class="row" id="fatihah"><span class="cpic" data-art="gate"></span><div><h3>Al-Fatihah</h3><p class="soft" id="levelsText"></p></div><button id="openLevels" aria-label="Open Al-Fatihah">Open</button></div>
     <div class="row" id="top300"><span class="cpic" data-art="well"></span><div><h3>Frequent words</h3><p class="soft" id="topText"></p></div><button id="openFreq" aria-label="Open the most frequent words">Open</button></div>
     <div class="row" id="last"><span class="cpic" data-art="tower"></span><div><h3>The last surahs</h3><p class="soft" id="lastText"></p></div><button id="openLast" aria-label="Open the last surahs">Open</button></div>
-    <div class="row" id="hist"><span class="cpic" data-art="camp"></span><div><h3>History questions</h3><p class="soft" id="histText"></p></div><button id="openHist" aria-label="Open the history questions">Open</button></div>
+    <div class="row" id="hist"><span class="cpic" data-art="camp"></span><div><h3>Questions</h3><p class="soft" id="histText"></p></div><button id="openHist" aria-label="Open the questions">Open</button></div>
     <div class="row" id="syncCard"><span class="cpic" data-art="sync"></span><div><h3>Sync with another device</h3><p class="soft">Bring your progress together from the Android app and the online version.</p></div><button id="openSync" aria-label="Sync with another device">Open</button></div>
     <div class="row" id="remoteCard" hidden><span class="cpic" data-art="clicker"></span><div><h3>Control with a clicker</h3><p class="soft" id="remoteText">Use a small Bluetooth remote or game controller</p></div><button id="openRemote" aria-label="Open the clicker page">Open</button></div>
   </div></div>
@@ -178,7 +178,7 @@ form input{width:100%}
     <p id="homeEmpty" hidden>Everything on this page is hidden. Use Customize at the top to bring parts back.</p>
     <p class="soft">Word meanings, grammar and roots from the <a href="http://corpus.quran.com" style="color:inherit">Quranic Arabic Corpus</a>. Roots include corrections by the <a href="https://github.com/mustafa0x/quran-morphology" style="color:inherit">quran-morphology</a> project. Arabic text from the Noble Qur'an Encyclopedia. English ayah meanings by Marmaduke Pickthall, 1930.</p>
     <div class="priv"></div>
-    <p class="soft ver">Mishkat v1.45</p>
+    <p class="soft ver">Mishkat v1.46</p>
   </div>
 </section>
 
@@ -644,8 +644,8 @@ button.name{display:inline;min-height:0;padding:0;border:0;border-radius:4px;bac
 </style>
 <section id="history" hidden>
   <div class="backbar"><div class="in"><button id="historyBack"><span aria-hidden="true">← </span>Back</button></div></div>
-  <div class="top"><div class="in"><h1 tabindex="-1">Islamic history</h1></div></div>
-  <div class="in" id="sections"></div>
+  <div class="top"><div class="in"><h1 tabindex="-1">Questions</h1></div></div>
+  <div class="in"><div id="mixCard"><div><h2>Mixed questions</h2><p id="mixText"></p></div><button class="main" type="button" id="mixGo">Ten mixed questions</button></div><div id="sections"></div></div>
 </section>
 <section id="tline" hidden>
   <div class="backbar"><div class="in"><button id="tlBack"><span aria-hidden="true">← </span>Back</button></div></div>
@@ -706,12 +706,14 @@ button.name{display:inline;min-height:0;padding:0;border:0;border-radius:4px;bac
     <h2 id="topicDone"></h2>
     <div class="meter"><i id="topicMeter"></i></div>
     <div class="row" style="margin-top:20px"><button class="main" id="topicQuiz"></button><button id="topicFind">Find all ten</button><button id="topicMarked"></button></div>
+    <div id="topicTen">
     <h2 style="margin-top:36px">Meet the ten</h2>
     <p class="soft">May Allah be pleased with them all.</p>
     <div id="people"></div>
     <h2 style="margin-top:36px">Sources</h2>
     <ul id="topicSources"></ul>
     <p class="soft" id="topicNote"></p>
+    </div>
   </div>
 </section>
 <style>
@@ -1132,7 +1134,7 @@ function mergeUsers(a, b) {              // a: the user on this device, b: the s
   join('recent', x => `${x.k}|${x.id}`, RECENT); join('finds', x => String(x).toLowerCase(), FINDS); join('asked', x => x, 999);
   out.ids = [...new Set([...a.ids ?? [], ...b.ids ?? [], b.id])].filter(x => x !== a.id).slice(-20); return JSON.parse(JSON.stringify(out));
 }
-const AREAS = [['pages', ['pages'], 'page read', 'pages read'], ['mem', ['hifz', 'memd', 'part'], 'memorized surah or part', 'memorized surahs and parts'], ['rev', ['log.rev'], 'revision', 'revisions'], ['roots', ['rootSet', 'marks.knownRoots'], 'root', 'roots'], ['quiz', ['quizlog'], 'day of quiz results', 'days of quiz results'], ['words', ['words', 'known'], 'word', 'words'], ['lists', ['refSet'], 'person or event', 'people and events'], ['history', ['history'], 'history question', 'history questions'], ['guide', ['gs'], 'surah guide section', 'surah guide sections'], ['notes', ['gn'], 'comment', 'comments'], ['marks', ['marks.words', 'marks.history', 'marks.lists', 'marks.roots'], 'item marked for review', 'items marked for review']];
+const AREAS = [['pages', ['pages'], 'page read', 'pages read'], ['mem', ['hifz', 'memd', 'part'], 'memorized surah or part', 'memorized surahs and parts'], ['rev', ['log.rev'], 'revision', 'revisions'], ['roots', ['rootSet', 'marks.knownRoots'], 'root', 'roots'], ['quiz', ['quizlog'], 'day of quiz results', 'days of quiz results'], ['words', ['words', 'known'], 'word', 'words'], ['lists', ['refSet'], 'person or event', 'people and events'], ['history', ['history'], 'quiz question', 'quiz questions'], ['guide', ['gs'], 'surah guide section', 'surah guide sections'], ['notes', ['gn'], 'comment', 'comments'], ['marks', ['marks.words', 'marks.history', 'marks.lists', 'marks.roots'], 'item marked for review', 'items marked for review']];
 function changes(a, b) {                 // from a to b, in words
   const p = flatText(a), q = flatText(b), out = [];
   for (const [id, xs, one, many] of AREAS) {
@@ -1512,7 +1514,7 @@ function howParts() {   // group, title, steps, and the part of the app that its
    ['Understand and memorize', [
     ['Surah guide', ['Choose a surah. It is divided into sections, each with a topic and a short summary.', 'Mark a section as Reviewed, Learning or Not done, and write your own comments under it.', 'Learn more has links to tafsir, hadith and video on other websites.', 'The summaries are a study aid, not tafsir.'], 'Surah guide'],
     ['Listen and repeat', [...(app ? ['Choose the surah, the ayat and a reciter.'] : ['Choose the surah, the ayat and a reciter.', 'The first time, download the recordings with the links on the page, then press Choose the files to add them to Mishkat.']), 'Choose how often to repeat, and how long to pause so that you can recite.', `Press Play.${app ? ' It goes on with the screen off.' : ''}`], 'Listen and repeat'],
-    ['History questions', ['Choose a topic and answer the questions. I don’t know is always a fair answer.', 'Questions you miss come back for review.'], 'History questions'],
+    ['Questions', ['There are 300, on history, people and the Quran. Choose a topic, or press Ten mixed questions.', 'I don’t know is always a fair answer. You then see the answer, a short reason, and a button to the page it comes from.', 'Questions you miss come back for review.'], 'Questions'],
     ['Timeline', ['Tap a name to see who was alive at the same time, and to open that person’s page.', 'Move the slider to a year to see everyone living then.', 'Tap a field, such as Hadith or Medicine, to hide or show it.', 'A faded end means that the year is uncertain.'], 'Timeline'],
     ['World of Learning', ['Press Start for a narrated map of Islamic history, from 610 to today.', 'People and events appear on the map as the story moves. Tap one to watch a short side story. A gold bar and frame show that you are in a side story.', 'The main story waits, and goes on from the same place when the side story ends. To go back sooner, press Back to the main story in the gold bar.', 'People lists everyone you have met so far, so you can open their side stories later.', 'It goes on by itself. You can pause, skip, change the speed, and turn the voice or the music down.', ...(app ? [] : ['It needs the internet.'])], 'wol']]],
    ['Find things and make it yours', [
@@ -1562,7 +1564,7 @@ function openHome() {
   const hq = history.sections.flatMap(x => x.topics).flatMap(t => t.questions.map(q => histState(t, q))), hDue = hq.filter(x => x?.due <= Date.now()).length;
   $('histText').textContent = (hDue ? `${plural(hDue, 'question')} to review` : `${hq.filter(x => x?.stars).length} of ${hq.length} answered correctly`);
   const mw = markedWords().length, mq = markedQuestions(), ml = Object.keys(kid.marks?.lists ?? {}).length, mr = Object.keys(kid.marks?.roots ?? {}).length;
-  $('marked').hidden = !mw && !mq.length && !ml && !mr; $('markedText').textContent = new Intl.ListFormat('en').format([mw && plural(mw, 'word'), mq.length && plural(mq.length, 'history question'), mr && plural(mr, 'root'), ml && plural(ml, 'list item')].filter(Boolean));
+  $('marked').hidden = !mw && !mq.length && !ml && !mr; $('markedText').textContent = new Intl.ListFormat('en').format([mw && plural(mw, 'word'), mq.length && plural(mq.length, 'question'), mr && plural(mr, 'root'), ml && plural(ml, 'list item')].filter(Boolean));
   $('markedWords').hidden = !mw; $('markedQuestions').hidden = !mq.length; $('markedLists').hidden = !ml; $('markedRoots').hidden = !mr;
   $('markedWords').onclick = () => start('marked'); $('markedQuestions').onclick = () => startQuestions(shuffle(mq), openHome, 'Main page');
   const top = levels.findLastIndex((_, i) => isOpen(i)), got = levels.reduce((n, l) => n + stars(kid, l), 0), max = levels.reduce((n, l) => n + l.words.length * PER_WORD, 0);
@@ -1722,37 +1724,50 @@ function openFurther(t, item, about, back) {
   $('furtherList').replaceChildren(...parts.flatMap(([title, box]) => [el('h2', title), box]));
 }
 const histRight = t => t.questions.filter(q => histState(t, q)?.stars).length;
+const allQuestions = () => history.sections.flatMap(x => x.topics).flatMap(t => t.questions.map(hq => ({ hq, t })));
+const histRank = ({ hq, t }) => { const x = histState(t, hq); return !x ? 1 : x.due <= Date.now() ? 0 : 2 + x.stars; };   // due questions first, then new ones, then the ones with the fewest right answers
+function startMixed(back = openHistory, backText = 'All topics') { startQuestions(shuffle(allQuestions()).sort((a, b) => histRank(a) - histRank(b)).slice(0, 10), back, backText, () => startMixed(back, backText)); }
+// Arabic letters inside an answer are drawn in the Quran type, and kept apart from the Latin letters beside them
+const withArabic = x => x.split(/([\u0621-\u064a]+(?: [\u0621-\u064a]+)*)/).map((p, i) => i % 2 ? el('bdi', p.includes(' ') ? p : spaced(p), { className: 'arIn', lang: 'ar' }) : p);
 function openHistory() {
   screen('history');
+  const list = allQuestions(), done = list.filter(({ hq, t }) => histState(t, hq)?.stars).length, due = list.filter(({ hq, t }) => histState(t, hq)?.due <= Date.now()).length;
+  $('mixText').textContent = `${done} of ${list.length} answered correctly.` + (due ? ` ${plural(due, 'question')} to review, and ${due === 1 ? 'it comes' : 'they come'} first.` : ''); $('mixGo').onclick = () => startMixed();
   $('sections').replaceChildren(...history.sections.flatMap(x => [el('h2', x.title), ...x.topics.map(t => {
     const d = el('div', '', { className: 'level' }), row = el('div', '', { className: 'row' }), a = el('div'), b = el('button', 'Open', { className: 'main', onclick: () => openTopic(t) });
     b.setAttribute('aria-label', `Open ${t.title}`);
-    a.append(el('h3', t.title), el('p', `${t.also} · ${histRight(t)} of ${plural(t.questions.length, 'question')} answered correctly`, { className: 'soft' })); row.append(a, b); d.append(row); return d;
+    a.append(el('h3', t.title), el('p', `${t.also ? t.also + ' · ' : ''}${histRight(t)} of ${plural(t.questions.length, 'question')} answered correctly`, { className: 'soft' })); const bar = el('div', '', { className: 'meter' }), i = el('i'); i.style.width = histRight(t) / t.questions.length * 100 + '%'; bar.append(i); row.append(a, b); d.append(row, bar); return d;
   })]));
 }
 function openTopic(t) {
-  screen('topic'); recall({ k: 'topic', id: t.id, n: t.title, c: 'History' }); $('topicName').textContent = t.title;
+  screen('topic'); recall({ k: 'topic', id: t.id, n: t.title, c: 'Questions' }); $('topicName').textContent = t.title;
   const n = histRight(t), fresh = t.questions.filter(q => !histState(t, q)).length, due = t.questions.filter(q => histState(t, q)?.due <= Date.now()).length;
-  $('topicHead').replaceChildren(el('p', t.ar, { className: 'ar', lang: 'ar', dir: 'rtl' }), el('p', t.intro));
+  $('topicHead').replaceChildren(...(t.ar ? [el('p', t.ar, { className: 'ar', lang: 'ar', dir: 'rtl' })] : []), el('p', t.intro));
   $('topicDone').textContent = `${n} of ${t.questions.length} questions answered correctly`;
   const seenQ = t.questions.map(q => seenOn('history', histKey(t, q))).filter(Boolean).sort().at(-1); if (seenQ) $('topicDone').append(el('small', `Last studied ${niceDay(seenQ)}`, { style: 'display:block;font-size:16px;font-weight:400;color:var(--soft)' }));
   $('topicMeter').style.width = n / t.questions.length * 100 + '%';
   $('topicQuiz').textContent = due ? `Review ${plural(due, 'question')}` : fresh === t.questions.length ? 'Start the questions' : fresh ? 'More questions' : 'Practise again';
-  $('topicQuiz').onclick = () => startHistory(t); $('topicFind').onclick = () => openTen(t);
-  $('people').replaceChildren(...t.people.map(p => {
+  $('topicQuiz').onclick = () => startHistory(t); $('topicTen').hidden = $('topicFind').hidden = !t.people; $('topicFind').onclick = () => openTen(t);
+  $('people').replaceChildren(...(t.people ?? []).map(p => {
     const d = el('div'), ul = el('ul'); ul.append(...p.facts.map(f => linked('li', f, history.pages[p.id])));
     const h = el('h3'); h.append(pageLink(p.name, history.pages[p.id]));
     d.append(h, el('p', p.ar, { className: 'ar', lang: 'ar', dir: 'rtl' }), el('p', p.known, { className: 'soft' }), ul, el('button', 'Explore further', { className: 'more', onclick: () => { const y = scrollY; openFurther(t, p, `More about ${p.name}.`, () => { openTopic(t); scrollTo(0, y); }); } })); return d;
   }));
   const marked = markedQuestions().filter(x => x.t === t); $('topicMarked').hidden = !marked.length;
-  $('topicMarked').textContent = `Review ${marked.length} marked`; $('topicMarked').onclick = () => startQuestions(shuffle(marked), () => openTopic(t), 'Meet the ten');
-  $('topicSources').replaceChildren(...t.sources.map(([name, href]) => { const li = el('li'), a = el('a', name, { href }); a.style.color = 'inherit'; li.append(a); return li; }));
-  $('topicNote').textContent = t.note;
+  $('topicMarked').textContent = `Review ${marked.length} marked`; $('topicMarked').onclick = () => startQuestions(shuffle(marked), () => openTopic(t), topicBackText(t));
+  $('topicSources').replaceChildren(...(t.sources ?? []).map(([name, href]) => { const li = el('li'), a = el('a', name, { href }); a.style.color = 'inherit'; li.append(a); return li; }));
+  $('topicNote').textContent = t.note ?? '';
 }
 function startHistory(t) {
-  // due questions first, then new ones, then the ones with the fewest right answers
-  const rank = q => { const x = histState(t, q); return !x ? 1 : x.due <= Date.now() ? 0 : 2 + x.stars; };
-  startQuestions(shuffle(t.questions).sort((a, b) => rank(a) - rank(b)).slice(0, 8).map(hq => ({ hq, t })), () => openTopic(t), 'Meet the ten', () => startHistory(t));
+  startQuestions(shuffle(t.questions.map(hq => ({ hq, t }))).sort((a, b) => histRank(a) - histRank(b)).slice(0, 8), () => openTopic(t), topicBackText(t), () => startHistory(t));
+}
+const topicBackText = t => t.people ? 'Meet the ten' : 'Back to the topic';
+// the page of the app that an answer comes from: a person or event, a part of a surah, or a root
+function openSource(b, hq) {
+  const back = () => { screen('play'); $('explore').focus(); }, [kind, a, v] = hq.to.split(':');
+  if (kind === 'root') return withRoots(b, () => { const x = rootData.roots.find(y => y.r === a); if (x) openRoot(x, [x], back); });
+  if (kind === 'surah') return withGuide(b, () => openGsurah(+a, back, guideData[a - 1].find(x => x[1] >= +v)?.[0]));
+  withRefs(b, () => { const x = allRefs().find(y => y.key === hq.to); if (x) openEntry(x, allRefs().filter(y => y.l === x.l), back); });
 }
 function startQuestions(list, back, backText, more = null) { // more: what the button on the last screen does
   steps = list; at = 0; round = { seen: new Set(), list: [], history: true, right: 0, missed: 0, total: list.length, back, backText, more };
@@ -1762,9 +1777,9 @@ function histStep({ hq, t }) {
   $('explore').hidden = true; drawMark('history', histKey(t, hq), 'this question');
   const name = id => t.people.find(p => p.id === id).name, answer = hq.a ?? name(hq.who);
   const wrong = hq.wrong ?? shuffle(t.people.filter(p => p.id !== hq.who && !hq.no.includes(p.id))).slice(0, 3).map(p => p.name);
-  const day = seenOn('history', histKey(steps[at].t, hq)), when = day === dayName() ? '' : seenText('history', histKey(steps[at].t, hq)); $('card').replaceChildren(el('p', hq.q, { className: 'q' }), ...(when ? [el('p', when, { className: 'soft' })] : [])); $('ask').textContent = 'Choose the answer';
+  const day = seenOn('history', histKey(steps[at].t, hq)), when = day === dayName() ? '' : seenText('history', histKey(steps[at].t, hq)); $('card').replaceChildren(el('p', '', { className: 'q' }), ...(when ? [el('p', when, { className: 'soft' })] : [])); $('card').querySelector('.q').append(...withArabic(hq.q)); $('ask').textContent = 'Choose the answer';
   $('skipWord').hidden = $('go').hidden = true; $('say').textContent = '';
-  $('opts').replaceChildren(...shuffle([answer, ...wrong]).map(x => { const b = el('button', x); b.onclick = () => histAnswer(steps[at], x === answer, answer, b); b.dataset.k = x === answer ? 'yes' : ''; return b; }));
+  $('opts').replaceChildren(...shuffle([answer, ...wrong]).map(x => { const b = el('button'); b.append(...withArabic(x)); b.onclick = () => histAnswer(steps[at], x === answer, answer, b); b.dataset.k = x === answer ? 'yes' : ''; return b; }));
   $('dontKnow').hidden = false; $('dontKnow').onclick = () => histAnswer(steps[at], false, answer, null);
   $('ask').focus({ preventScroll: true });
 }
@@ -1779,9 +1794,10 @@ function histAnswer(st, right, answer, chosen) {
   }
   if (!right) steps.push({ ...st, again: true });
   if (right || chosen) chime(...(right ? [659, 880] : [294]));
-  $('say').textContent = right ? 'Right!' : `The answer is ${answer}.`; $('say').style.color = right ? 'var(--good)' : chosen ? 'var(--bad)' : 'var(--ink)';
-  $('more').replaceChildren(linked('span', `${hq.why} (${hq.src})`)); $('more').hidden = false;
-  $('explore').hidden = false; $('explore').onclick = () => openFurther(t, hq, hq.q, () => { screen('play'); $('explore').focus(); });
+  $('say').replaceChildren(...(right ? ['Right!'] : ['The answer is: ', ...withArabic(answer), /[.?!]$/.test(answer) ? '' : '.'])); $('say').style.color = right ? 'var(--good)' : chosen ? 'var(--bad)' : 'var(--ink)';
+  $('more').replaceChildren(linked('span', hq.src ? `${hq.why} (${hq.src})` : hq.why)); $('more').hidden = false;
+  $('explore').hidden = false; $('explore').textContent = hq.to ? hq.to.startsWith('root:') ? 'Open this root' : hq.to.startsWith('surah:') ? `Surah guide: ${hq.n}` : `Open the page: ${hq.n}` : 'Explore further';
+  if (hq.to) $('explore').onclick = () => openSource($('explore'), hq); else $('explore').onclick = () => openFurther(t, hq, hq.q, () => { screen('play'); $('explore').focus(); });
   $('go').textContent = 'Continue'; $('go').hidden = false; $('go').focus();
 }
 function openTen(t) {
@@ -2799,7 +2815,7 @@ const PLACES = [
 // the other items that can stand on the map: drawing, name, and what is said under the name
 const MORE = {
   guideCard: ['scroll', 'Surah guide', () => { const c = guideCount(); return [c.r, GUIDE_N, 'reviewed']; }], listenCard: ['sound', 'Listen and repeat', () => recName(kid.listen?.rec)], fatihah: ['gate', 'Al-Fatihah', () => 'Word by word'],
-  top300: ['well', 'Frequent words', () => [freqStats().known, freq.length, 'known']], last: ['tower', 'The last surahs', () => [surahs.filter(x => x.words.every(done)).length, surahs.length, 'complete']], hist: ['camp', 'History questions', () => 'Test yourself'],
+  top300: ['well', 'Frequent words', () => [freqStats().known, freq.length, 'known']], last: ['tower', 'The last surahs', () => [surahs.filter(x => x.words.every(done)).length, surahs.length, 'complete']], hist: ['camp', 'Questions', () => 'Test yourself'],
   wol: ['globe', 'World of Learning', () => 'From 610 to today'], syncCard: ['sync', 'Sync', () => 'With another device'], remoteCard: ['clicker', 'Clicker', () => 'Your buttons'] };
 const stopInfo = id => { const p = PLACES.find(x => x[2] === id); return p ? [p[0], p[1], p[3]] : MORE[id]; };
 const smooth = p => p.slice(1).reduce((d, [x, y], i) => { const [ax, ay] = p[i], b = p[i - 1] ?? p[i], c = p[i + 2] ?? [x, y]; return d + `C${ax + (x - b[0]) / 6} ${ay + (y - b[1]) / 6} ${x - (c[0] - ax) / 6} ${y - (c[1] - ay) / 6} ${x} ${y}`; }, `M${p[0]}`);
@@ -2865,7 +2881,7 @@ for (const b of document.querySelectorAll('.backbar .toMap')) b.style.marginInli
 
 /* ---- each user's own main screen: kid.layout = { parts: [...], cards: [...], hide: [...] }, only what differs from the usual ---- */
 const PARTS_HOME = [['find', 'Search bar'], ['recent', 'Recent links'], ['wol', 'World of Learning'], ['big', 'A question to think about'], ['map', 'The map, or list, of daily steps'], ['cards', 'Reference and practice']];
-const CARDS = [['due', 'Words to review, when there are any'], ['marked', 'Marked for review, when there is anything'], ['guideCard', 'Surah guide'], ['listenCard', 'Listen and repeat'], ['fatihah', 'Al-Fatihah'], ['top300', 'Frequent words'], ['last', 'The last surahs'], ['hist', 'History questions'], ['syncCard', 'Sync with another device'], ...(window.mishkatRemote ? [['remoteCard', 'Control with a clicker']] : [])], STOP_CARD = { openPages: 'pagesCard', openRevise: 'revCard', openRoots: 'rootsCard', openQuiz: 'quizCard', openLists: 'refs' };
+const CARDS = [['due', 'Words to review, when there are any'], ['marked', 'Marked for review, when there is anything'], ['guideCard', 'Surah guide'], ['listenCard', 'Listen and repeat'], ['fatihah', 'Al-Fatihah'], ['top300', 'Frequent words'], ['last', 'The last surahs'], ['hist', 'Questions'], ['syncCard', 'Sync with another device'], ...(window.mishkatRemote ? [['remoteCard', 'Control with a clicker']] : [])], STOP_CARD = { openPages: 'pagesCard', openRevise: 'revCard', openRoots: 'rootsCard', openQuiz: 'quizCard', openLists: 'refs' };
 const STOPS = Object.keys(STOP_CARD), FIXED = ['find', 'recent', 'map', 'cards'], CAN_MOVE = ['wol', 'big', ...CARDS.map(x => x[0])], ON_MAP = x => STOPS.includes(x) || x in MORE;   // what always stays in the main section, what can be there or in Reference, and what can be a stop on the map
 const AREA_NAMES = ['The Quran', 'Islamic history'];
 function layoutOf() {                    // every item is in one place: parts (the main section), cards (Reference) or stops (the map)
@@ -3325,13 +3341,13 @@ const PARTS = [ ...(window.mishkatRemote ? [['Control with a clicker', 'clicker 
   ['Surah guide', 'surah guide summary summaries topics themes tafsir sections explained comments', (b, to) => withGuide(b, () => { openGuide(); $('guideBack').onclick = to; })],
   ['Daily word quiz', 'daily quiz test words roots questions practice', (b, to) => withRoots(b, () => { openQuiz(); $('quizBack').onclick = to; })],
   ['Most frequent words', 'frequent words vocabulary common', (b, to) => { $('search').value = ''; $('filter').value = 'all'; openFreq(); $('freqBack').onclick = to; }], ['Al-Fatihah, word by word', 'fatihah fatiha levels words', (b, to) => { openLevels(); $('levelsBack').onclick = to; }],
-  ['The last surahs', 'last surahs short juz amma', (b, to) => { openSurahs(); $('surahBack').onclick = openSurahs; $('surahsBack').onclick = to; }], ['History questions', 'history questions quiz sahaba', (b, to) => { openHistory(); $('historyBack').onclick = to; }],
+  ['The last surahs', 'last surahs short juz amma', (b, to) => { openSurahs(); $('surahBack').onclick = openSurahs; $('surahsBack').onclick = to; }], ['Questions', 'history questions quiz test mixed quran sahaba scholars scientists events surahs words roots', (b, to) => { openHistory(); $('historyBack').onclick = to; }],
   ['Reference lists', 'lists reference companions scholars scientists events questions', (b, to) => withRefs(b, () => { openLists(); $('listsBack').onclick = to; })], ['Timeline', 'timeline lifespans eras chart years when lived same time caliphate history century', (b, to) => withRefs(b, () => openTimeline(b, to))], ['How to use Mishkat', 'help how tutorial guide instructions tour start use manual', (b, to) => openHow(to, true)], ...(!phoneFile && !window.mishkatWeb ? [] : [['Suggestions and comments', 'suggestion suggestions comment comments feedback problem bug idea contact', (b, to) => { if (sugUrl) openSuggest(to); else $('allSay').textContent = 'Suggestions are not open yet.'; }]]), ['What does Mishkat mean?', 'mishkat meaning name lamp', (b, to) => { screen('about'); $('aboutBack').onclick = to; }]];
 // a page opened from the search leads back to it; from the main page on, every page leads back to the main page again
 function homeBacks() { for (const i of ['pagesBack', 'reviseBack', 'hifzBack', 'rootsBack', 'freqBack', 'quizBack', 'guideBack', 'listenBack', 'remoteBack', 'customBack', 'levelsBack', 'surahsBack', 'historyBack', 'listsBack']) $(i).onclick = openHome; $('topicBack').onclick = openHistory; $('surahBack').onclick = openSurahs; }
 let found8 = null, findRun = 0, finding = {};     // found8: what can be searched, by kind; it grows as the files arrive
 const rec = (name, ar, sub, bits, open, extra = {}) => ({ name, ar, sub, bits, open, nameF: ' ' + flatten(name), bitsF: null, arF: null, ...extra });
-const KINDS_ALL = [['parts', 'In the app'], ['go', 'Go to'], ['stories', 'World of Learning: stories'], ['lists', 'People, events and questions'], ['surahs', 'Surahs'], ['guide', 'Surah guide: topics and my comments'], ['words', 'Words of the Quran'], ['roots', 'Roots'], ['ayat', 'Ayat'], ['journey', 'World of Learning: moments in the journey'], ['history', 'History questions']];
+const KINDS_ALL = [['parts', 'In the app'], ['go', 'Go to'], ['stories', 'World of Learning: stories'], ['lists', 'People, events and questions'], ['surahs', 'Surahs'], ['guide', 'Surah guide: topics and my comments'], ['words', 'Words of the Quran'], ['roots', 'Roots'], ['ayat', 'Ayat'], ['journey', 'World of Learning: moments in the journey'], ['history', 'Questions to test yourself']];
 const inWol = at => async b => { b.disabled = true; try { (lsToggle(false), await import('./wol.js')).openWol(() => b.focus(), at); } catch { $('allSay').textContent = 'World of Learning could not be opened. Check your connection, then try again.'; } b.disabled = false; };
 function returnHere() { const y = scrollY; return () => { screen('findAll'); scrollTo(0, y); }; }
 const readAyah = (n, a) => reader ? () => openInReader(n, a, `https://quran.com/${n}/${a}`, `${SURAHS[n - 1][0]} ${a}`, $('allSay')) : null;
@@ -3341,7 +3357,7 @@ function gather() {
   found8.parts = PARTS.map(([n, w, go]) => rec(n, '', '', [w], b => go(b, returnHere()), { quiet: true }));
   found8.surahs = SURAHS.map((x, i) => rec(`${i + 1}. ${x[0]}`, x[1], `${x[2]} · ${x[3]} ayat`, [x[2], 'surah'], () => { const to = returnHere(); openHifz(true); $('hifzFilter').value = 'all'; $('hifzFind').value = i + 1; $('hifzFind').oninput(); $('hifzBack').onclick = to; recall({ k: 'surah', id: i + 1, n: x[0], c: `Surah ${i + 1}` }); }, { quiet: true }));
   found8.words = [...base.values()].map(w => rec(w.en, w.ar, `${w.tr}${w.count ? ` · ${w.count.toLocaleString('en')} times` : ''}`, [w.tr, w.also ?? ''], () => openWord(w, returnHere()), { quiet: true }));
-  found8.history = history.sections.flatMap(x => x.topics).flatMap(t => [...t.questions.map(q => rec(q.q, '', `In ${t.title}`, [q.why ?? ''], () => { const to = returnHere(); startQuestions([{ hq: q, t }], to, 'Back to my search'); }, { quiet: true })), ...t.people.map(p => rec(p.name, p.ar, `In ${t.title} · ${p.known}`, p.facts, () => { const to = returnHere(); openTopic(t); $('topicBack').onclick = to; }))]);
+  found8.history = history.sections.flatMap(x => x.topics).flatMap(t => [...t.questions.map(q => rec(q.q, '', `In ${t.title}`, [q.why ?? ''], () => { const to = returnHere(); startQuestions([{ hq: q, t }], to, 'Back to my search'); }, { quiet: true })), ...(t.people ?? []).map(p => rec(p.name, p.ar, `In ${t.title} · ${p.known}`, p.facts, () => { const to = returnHere(); openTopic(t); $('topicBack').onclick = to; }))]);
   const get = (key, what, load) => { finding[key] = what; load().then(() => { delete finding[key]; }, () => { finding[key] = null; }).then(() => { if (shownScreen === 'findAll') lookUp(); }); };
   get('wol', 'World of Learning', async () => { const f = await fetch('wol-find.json'); if (!f.ok) throw 0; const w = await f.json(); found8.stories = w.stories.map(x => rec(x.name, x.ar, `${x.when} · ${x.role}`, x.bits, inWol({ story: x.id }))); found8.journey = w.journey.map(x => rec(String(x.y), '', '', [x.x], inWol({ t: x.t }), { moment: true })); });
   get('lists', 'the lists', async () => { await refsReady; if (!refs) { const f = await fetch('lists.json'); if (!f.ok) throw 0; refs = await f.json(); } const rows = allRefs(); found8.lists = rows.map(x => rec(x.e.name, x.e.ar, `${x.l.title} · ${x.e.when}`, [x.e.about, ...x.e.qs.map(([q, a]) => `${q} ${a}`)], (b, i) => { openEntry(x, rows.filter(y => y.l === x.l), returnHere()); if (i > 0) $('entryQs').children[i - 1].open = true; })); });
