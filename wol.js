@@ -371,7 +371,7 @@ let big = false, moved = 0, sayT = 0; const app = $('app'), phone = window.Mishk
 const say = (t, ms = 5000) => { const e = $('say'); e.textContent = t; e.hidden = false; e.style.top = 'auto'; e.style.bottom = `${(doc ? 210 : $('foot').offsetHeight) + 12}px`; clearTimeout(sayT); sayT = setTimeout(() => { e.hidden = true; }, ms); };
 let hinted; try { hinted = localStorage.wolHint; } catch {}
 function hint() { if (hinted) return; hinted = 1; try { localStorage.wolHint = 1; } catch {} say('Tap a picture to hear their side story. The main story will wait.', 8000); }   // once, when the first person appears
-const real = () => document.fullscreenElement ?? document.webkitFullscreenElement;
+const real = () => (document.fullscreenElement ?? document.webkitFullscreenElement) === host;   // not when the whole app is in full page
 function setBig(v) {
   if (v === big) return; big = v; moved = performance.now(); app.classList.remove('quiet'); paint();
   if (phone?.fullScreen) return phone.fullScreen(v);
