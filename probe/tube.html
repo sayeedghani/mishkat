@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="robots" content="noindex"><title>Player</title>
+<style>html,body{margin:0;height:100%;background:#000;overflow:hidden}#p,#p iframe,iframe#p{position:absolute;inset:0;width:100%;height:100%;border:0}</style></head><body><div id="p"></div>
+<script>
+// The YouTube player of Mishkat, on a page of its own: YouTube's script never runs in the page that holds a user's progress.
+// It is told what to do with { do: 'list' | 'play' | 'go' | 'pause' | 'seek' }, and says what happens. In the Android app the messages go through TubePhone.
+(() => {
+  const phone = window.TubePhone, out = m => { m = JSON.stringify({ tube: 1, ...m }); if (phone) phone.say(m); else if (parent !== window) parent.postMessage(m, location.origin); else window.tubeLog?.(m); };
+  let player = null, ready = false, todo = null, asked = null, want = null, tick;
+  const get = f => { try { return player[f]() ?? null; } catch { return null; } };
+  const tell = () => { if (!ready) return; const d = get('getVideoData') ?? {}; out({ ev: 'at', id: d.video_id || '', name: d.title || '', by: d.author || '', s: get('getPlayerState'), p: Math.floor(get('getCurrentTime') ?? 0), d: Math.floor(get('getDuration') ?? 0) }); };
+  function ids(n = 0) {                  // the videos of a playlist come a little after it is cued
+    if (!asked) return; const l = get('getPlaylist'); if (Array.isArray(l) && l.length) { const q = asked; asked = null; return out({ ev: 'ids', list: q, ids: l }); }
+    if (n > 24) { const q = asked; asked = null; return out({ ev: 'noids', list: q }); } setTimeout(ids, 500, n + 1);
+  }
+  const DO = {
+    list: m => { asked = m.list; player.cuePlaylist({ listType: 'playlist', list: m.list }); setTimeout(ids, 700); },
+    play: m => { asked = null; want = m.id; player.loadVideoById({ videoId: m.id, startSeconds: m.at || 0 }); },
+    go: () => player.playVideo(), pause: () => player.pauseVideo(), seek: m => { player.seekTo(Math.max(0, m.to), true); setTimeout(tell, 400); }
+  };
+  window.tubeDo = m => { if (typeof m === 'string') try { m = JSON.parse(m); } catch { return; } if (!m || !DO[m.do]) return; if (ready) DO[m.do](m); else if (m.do === 'pause') todo = null; else if (m.do !== 'go' && m.do !== 'seek') todo = m; };
+  addEventListener('message', e => { if (e.origin === location.origin && e.source === parent && parent !== window) window.tubeDo(e.data); });
+  window.onYouTubeIframeAPIReady = () => {
+    player = new YT.Player('p', { width: '100%', height: '100%', playerVars: { playsinline: 1, rel: 0, origin: location.origin, widget_referrer: location.origin + '/' }, events: {
+      onReady: () => { ready = true; out({ ev: 'ready' }); const m = todo; todo = null; if (m) DO[m.do](m); tick = setInterval(tell, 1000); },
+      onStateChange: e => { if (e.data === 0) { const d = get('getVideoData') ?? {}; out({ ev: 'end', id: d.video_id || want || '' }); } tell(); },
+      onError: e => { if (asked) { const q = asked; asked = null; return out({ ev: 'noids', list: q, code: e.data }); } out({ ev: 'error', code: e.data, id: want || '' }); }, onAutoplayBlocked: () => out({ ev: 'press' })
+    } });
+  };
+  const s = document.createElement('script'); s.src = 'https://www.youtube.com/iframe_api'; s.onerror = () => out({ ev: 'offline' }); document.head.append(s); setTimeout(() => { if (!ready) out({ ev: 'offline' }); }, 20000);
+})();
+</script></body></html>
