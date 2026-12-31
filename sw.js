@@ -1,5 +1,5 @@
 // Keeps Mishkat on the device, so that it opens without internet. The narration is not kept: it needs internet.
-const CORE = 'mishkat-core-c6a2610627db', VOICE = 'mishkat-voice-9486ddc8be46';
+const CORE = 'mishkat-core-12ebb1f559a0', VOICE = 'mishkat-voice-9486ddc8be46';
 const files = ["./", "amiri-quran.woff2", "ayat.json", "examples.json", "frequent.json", "guide-more.json", "guide.json", "history.json", "icon-180.png", "icon-192.png", "icon-512.png", "juz30.json", "lists.json", "manifest.webmanifest", "pages.json", "quran.json", "roots.json", "srs.js", "suggest.json", "timeline.json", "uses-en.json", "uses.json", "wol-find.json", "wol.js", "words.json"];
 const voice = ["recite-licences.txt", "recite-mic.js", "recite-ort.js", "recite-words.json", "recite.js", "recite.json", "recite.onnx", "recite.wasm"];
 self.addEventListener('install', e => e.waitUntil(caches.open(CORE).then(c => c.addAll(files.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
