@@ -54,8 +54,9 @@ html{scroll-padding-top:76px}
 .place{pointer-events:none}.place>*{pointer-events:auto}.plate{position:relative;background:#fff;border-radius:12px;padding:5px 9px 8px;margin-top:-3px;max-width:100%;min-width:118px;display:grid;box-shadow:0 2px 0 #0003}.plate b{font-size:16px;line-height:1.2;max-width:170px;overflow-wrap:anywhere;text-wrap:balance}.mhead h3{overflow-wrap:anywhere}.mst{font-size:14px;line-height:1.35;color:#4c5c77}.mbar{height:5px;border-radius:3px;background:#d5deec;margin-top:4px;overflow:hidden}.mbar i{display:block;height:100%;background:#0b7f86}
 .mlast{position:absolute;top:0;right:6px;background:var(--red);color:#fff;font-size:13px;font-weight:600;line-height:1;padding:5px 8px;border-radius:99px 99px 99px 0}
 .place:active .mpic{transform:scale(.96)}@media(hover:hover){.place:hover .mpic{transform:scale(1.07)}.place:hover .plate b{text-decoration:underline;text-underline-offset:3px}}.place:focus-visible{outline:4px solid #fff;outline-offset:2px;box-shadow:0 0 0 8px #0b1d3a}
+#cuWeek{border:2px solid var(--line);border-radius:16px;padding:8px 18px 16px;margin:18px 0 0;min-width:0}#cuWeek legend{font-weight:700;font-size:20px;padding:0 6px}.wkPick{display:flex;flex-wrap:wrap;gap:6px 24px}.wkPick label{display:flex;align-items:center;gap:10px;min-height:46px;font-weight:600}.wkPick input{width:22px;height:22px;margin:0}#wkMore>label,#wkGoals label{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 14px;padding:6px 0;border-top:1px solid var(--line)}#wkMore{margin-top:10px;max-width:520px}#cuPartsTitle{margin:26px 0 8px;font-size:21px}#cuWeek select{min-height:44px}.diary .wkSum{border-top:2px solid var(--line);margin-top:6px}#weekSay{margin-bottom:10px}#listView .meter{margin-top:8px;height:10px;max-width:340px;background:var(--bg);box-shadow:inset 0 0 0 1px var(--line)}#cuWeek select{width:auto}#cuPartsTitle+p{margin-bottom:10px}
 .backbar .in{display:flex;gap:8px}#mixCard{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;border:2px solid var(--line);border-radius:16px;padding:16px 20px;margin-top:20px}#mixCard>div{flex:1 1 220px}#mixCard h2{margin:0;font-size:22px}#mixCard p{margin:4px 0 0;color:var(--soft)}#sections .meter{margin-top:10px}#sections>h2{margin-top:32px}#sections .level .row{flex-wrap:nowrap}#sections .level .row>div{flex:1 1 0}#sections .level .row button{flex:none}.arIn{font-family:Amiri Quran,serif;font-size:1.35em;line-height:1.7}.fullBtn{display:inline-flex;align-items:center;justify-content:center;gap:8px;flex:none}.fullBtn svg{width:20px;height:20px;flex:none}.backbar .fullBtn{margin-inline-start:auto}#play .fullBtn span{display:none}#play .fullBtn,#who .fullBtn{padding-inline:13px}
-@media(max-width:380px){.fullBtn span{display:none}}@media(max-width:560px){#home .fullBtn span{display:none}#home>.backbar button{padding-inline:12px}#home>.backbar .in{gap:7px}}@media(max-width:380px){#home>.backbar button{padding-inline:9px}#home>.backbar #homeBack span{display:none}#home>.backbar .in{gap:5px}}
+@media(max-width:430px){.fullBtn span{display:none}}@media(max-width:560px){#home .fullBtn span{display:none}#home>.backbar button{padding-inline:12px}#home>.backbar .in{gap:7px}}@media(max-width:380px){#home>.backbar button{padding-inline:9px}#home>.backbar #homeBack span{display:none}#home>.backbar .in{gap:5px}}
 #homeOut{display:flex;flex-wrap:wrap;gap:8px;flex:none}@media(max-width:380px){#home#home>.top .in{flex-wrap:wrap}}@media(max-width:599px){#who>.top .in{flex-wrap:nowrap}#who .fullBtn span{display:none}}
 #note2{border:0;border-radius:18px;padding:22px;width:min(440px,calc(100% - 32px));background:var(--bg);color:var(--ink);box-shadow:0 12px 40px #0006}#note2::backdrop{background:#0b1d3acc}#note2 h2{margin:0 0 8px}#note2 p{margin:0 0 16px}#note2 .row{gap:10px}#note2 a{display:inline-flex;align-items:center;min-height:50px;font-weight:600;color:inherit}
 @media(max-width:599px){#home>.top .in{flex-wrap:nowrap;padding-block:14px}#home>.top h1{font-size:22px;padding:6px 12px;overflow-wrap:anywhere}#home>.top button{flex:none;padding-inline:14px}#home>.in{padding-top:16px}#home #big{padding:14px 16px}#home #big .row{gap:8px}#home #big .row button{padding:6px 9px;font-size:16px;min-height:46px}
@@ -115,7 +116,7 @@ form input{width:100%}
     <p style="margin-top:20px"><button type="button" id="whoSync">Sync with another device</button></p>
     <p style="margin-top:12px"><button id="whoHow">How to use Mishkat</button> <button id="openAbout">What does Mishkat mean?</button></p>
     <div class="priv"></div>
-    <p class="soft ver">Mishkat v1.46</p>
+    <p class="soft ver">Mishkat v1.47</p>
   </div>
 </section>
 
@@ -152,10 +153,10 @@ form input{width:100%}
   <div class="part" data-part="map"><div class="in"><div id="viewBar"><h2>Where to?</h2><div id="viewPick" role="group" aria-label="Show as"><button type="button" data-view="map">Map</button><button type="button" data-view="list">List</button></div></div></div>
   <div id="mapView"><div id="map"><svg id="mapArt" aria-hidden="true"></svg><div id="mapWords" class="mhead"><h3>The Quran</h3></div><div id="mapHist" class="mhead"><h3>Islamic history</h3></div><div id="mapPlaces"></div></div></div>
   <div class="in" id="listView" hidden>
-    <div class="row" id="pagesCard"><div><h3>Read today's pages</h3><p class="soft" id="pagesText"></p></div><button id="openPages">See my pages</button></div>
+    <div class="row" id="pagesCard"><div><h3 id="pagesName">Read today's pages</h3><p class="soft" id="pagesText"></p></div><button id="openPages">See my pages</button></div>
     <div class="row" id="revCard"><div><h3>Revise what I have memorized</h3><p class="soft" id="revText"></p></div><button id="openRevise">Open my revision</button></div>
     <div class="row" id="rootsCard"><div><h3>Roots to learn</h3><p class="soft" id="rootsText">Every root in the Quran, from the most used to the least.</p></div><button id="openRoots">See the roots</button></div>
-    <div class="row" id="quizCard"><div><h3>Daily word quiz</h3><p class="soft" id="quizText"></p></div><button id="openQuiz">Open the quiz</button></div>
+    <div class="row" id="quizCard"><div><h3 id="quizCardName">Daily word quiz</h3><p class="soft" id="quizText"></p></div><button id="openQuiz">Open the quiz</button></div>
     <div class="row" id="hifzCard"><div><h3>All surahs: what I have memorized</h3><p class="soft" id="hifzText"></p></div><button id="openHifz">See all surahs</button></div>
     <div class="row" id="refs"><div><h3>Reference lists</h3><p class="soft" id="refsText">50 companions, 64 scholars, 52 scientists, 50 major events and 90 big questions.</p></div><button id="openLists">See the lists</button></div>
   </div></div>
@@ -178,7 +179,7 @@ form input{width:100%}
     <p id="homeEmpty" hidden>Everything on this page is hidden. Use Customize at the top to bring parts back.</p>
     <p class="soft">Word meanings, grammar and roots from the <a href="http://corpus.quran.com" style="color:inherit">Quranic Arabic Corpus</a>. Roots include corrections by the <a href="https://github.com/mustafa0x/quran-morphology" style="color:inherit">quran-morphology</a> project. Arabic text from the Noble Qur'an Encyclopedia. English ayah meanings by Marmaduke Pickthall, 1930.</p>
     <div class="priv"></div>
-    <p class="soft ver">Mishkat v1.46</p>
+    <p class="soft ver">Mishkat v1.47</p>
   </div>
 </section>
 
@@ -304,13 +305,14 @@ select{font:inherit;color:inherit;min-height:48px;border-radius:12px;border:2px 
   <div class="top"><div class="in"><h1 tabindex="-1">Reading the Quran</h1></div></div>
   <div class="in">
     <h2 id="todayTitle" role="status"></h2>
+    <p class="soft" id="weekSay" hidden></p>
     <ol id="todayRows" class="pageRows"></ol>
     <p id="pagesNote" role="status"></p>
     <div class="row"><button id="morePages" class="main">Read more today</button><button id="newRound" class="main">Start again from page 1</button></div>
     <div id="pagesBar"><i></i></div>
     <p class="soft" id="todaySay"></p>
     <details id="planBox"><summary>Change my plan</summary>
-      <label>Pages a day, at least <select id="pageGoal"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>10</option><option value="20">20, about a juz</option></select></label>
+      <div class="row"><label><span id="goalWord">Pages a day, at least</span> <select id="pageGoal"></select></label><button type="button" id="planWeek"></button></div>
       <div class="row"><label>Go on from page <input id="startAt" type="number" min="1" max="604" inputmode="numeric"></label><button type="button" id="startSet">Set</button></div>
       <label id="readerBox">Open pages in <select id="readerPick"><option value="android">Quran for Android</option><option value="greentech">Al Quran (Tafsir &amp; by Word)</option><option value="tarteel">Tarteel</option><option value="web">Quran.com website</option></select></label>
     </details>
@@ -346,7 +348,7 @@ select{font:inherit;color:inherit;min-height:48px;border-radius:12px;border:2px 
 </style>
 <section id="quiz" hidden>
   <div class="backbar"><div class="in"><button id="quizBack"><span aria-hidden="true">← </span>Back</button></div></div>
-  <div class="top"><div class="in"><h1 tabindex="-1">Daily word quiz</h1></div></div>
+  <div class="top"><div class="in"><h1 tabindex="-1" id="quizName">Daily word quiz</h1></div></div>
   <div class="in">
     <div id="quizStart"><h2 id="qTitle"></h2><p id="qText"></p><p class="soft" id="qNote"></p><p id="qMoved" class="noteBox" role="status" hidden></p><div class="row"><button class="main" id="qBegin" type="button"></button><button id="qOther" type="button"></button></div><ul id="qList"></ul>
       <details class="diary" style="margin-top:24px"><summary>My quiz record</summary><ul id="qDiary"></ul></details></div>
@@ -429,9 +431,14 @@ select{font:inherit;color:inherit;min-height:48px;border-radius:12px;border:2px 
   <div class="backbar"><div class="in"><button id="customBack"><span aria-hidden="true">← </span>Back</button></div></div>
   <div class="top"><div class="in"><h1 tabindex="-1">Your main screen</h1></div></div>
   <div class="in">
-    <p>Tick what you want to see, and use the arrows to change the order. Each item can be in the main section, in Reference or on the map. Changes are kept as you make them, for this user only. Hiding something does not delete any progress.</p>
     <p id="cuSay" role="status" style="font-weight:600;min-height:1.6em;margin-top:10px"></p>
     <label id="cuReaderBox" class="micPick" hidden>Open ayat and pages of the Quran in <select id="cuReader"><option value="android">Quran for Android</option><option value="greentech">Al Quran (Tafsir &amp; by Word)</option><option value="tarteel">Tarteel</option><option value="web">Quran.com website</option></select></label>
+    <fieldset id="cuWeek"><legend>Daily or weekly</legend>
+      <div class="wkPick"><label><input type="radio" name="wk" value=""> <span>By day</span></label><label><input type="radio" name="wk" value="1"> <span>By week</span></label></div>
+      <p class="soft" id="wkSay"></p>
+      <div id="wkMore"><label>The week starts on <select id="wkStart"></select></label><div id="wkGoals"></div></div></fieldset>
+    <h2 id="cuPartsTitle">What is on the page</h2>
+    <p>Tick what you want to see, and use the arrows to change the order. Each item can be in the main section, in Reference or on the map. Changes are kept as you make them, for this user only. Hiding something does not delete any progress.</p>
     <ul id="cuList"></ul>
     <div class="row" style="margin-top:18px"><button type="button" class="main" id="cuDone">See my main screen</button><button type="button" id="cuReset">Back to the usual layout</button></div>
   </div>
@@ -662,7 +669,7 @@ button.name{display:inline;min-height:0;padding:0;border:0;border-radius:4px;bac
 <section id="lists" hidden>
   <div class="backbar"><div class="in"><button id="listsBack"><span aria-hidden="true">← </span>Back</button></div></div>
   <div class="top"><div class="in"><h1 tabindex="-1">Reference lists</h1></div></div>
-  <div class="in"><h2 id="fdTitle" role="status"></h2><p class="soft">One a day, from each list in turn.</p><ol id="fdBox"></ol><div class="row"><button id="fdMore" class="main" type="button">Study another today</button></div>
+  <div class="in"><h2 id="fdTitle" role="status"></h2><p class="soft" id="fdSay"></p><ol id="fdBox"></ol><div class="row"><button id="fdMore" class="main" type="button">Study another today</button></div>
     <details class="diary"><summary>My study record</summary><ul id="fdDiary"></ul></details>
     <h2 style="margin-top:32px">Timeline</h2><p>See everyone in the lists side by side, and who was alive at the same time.</p><p style="margin-top:10px"><button id="listsTline">Open the timeline</button></p><h2 style="margin-top:32px">The five lists</h2><div id="listCards"></div><p class="soft" id="listsNote" style="margin-top:24px">Each list runs roughly from most to least important. That order is a general guide for study, not a ruling on anyone's rank. Many dates are approximate, and historians sometimes differ on details.</p></div>
 </section>
@@ -1121,6 +1128,7 @@ function mergeUsers(a, b) {              // a: the user on this device, b: the s
   unflat(out, o); out.t = t;
   Object.assign(out, { id: a.id, name: a.name, color: a.color, last: Math.max(a.last ?? 0, b.last ?? 0), met: Math.max(a.met ?? 0, b.met ?? 0, b.made ?? 0) }); delete out.made; delete out.lock; if (a.lock ?? b.lock) out.lock = structuredClone(a.lock ?? b.lock);
   const lay = (b.layout?.t ?? 0) > (a.layout?.t ?? 0) ? b.layout : a.layout; if (lay) out.layout = structuredClone(lay); else delete out.layout;
+  const wk = (b.week?.t ?? 0) > (a.week?.t ?? 0) ? b.week : a.week ?? b.week; if (wk) out.week = structuredClone(wk);
   if (a.backed || b.backed) out.backed = Math.max(a.backed ?? 0, b.backed ?? 0); if (a.since) out.since = a.since; if (a.later) out.later = a.later;
   if (a.skip || b.skip) out.skip = Math.max(a.skip ?? 0, b.skip ?? 0);
   if (out.read && a.read && b.read && ra !== rb) { const w = ra > rb ? a.read : b.read; Object.assign(out.read, { from: w.from, rounds: w.rounds }); }
@@ -1148,7 +1156,8 @@ function changes(a, b) {                 // from a to b, in words
 function tidyUser(k) {                   // a user from a file: anything that is not in the right shape is left out
   if (!isObj(k) || typeof k.id !== 'string' || !/^[\w-]{1,64}$/.test(k.id) || typeof k.name !== 'string' || !k.name.trim() || !isObj(k.words)) throw 0;
   k = structuredClone(k); k.name = k.name.trim().slice(0, 40); k.color = Number.isInteger(k.color) && COLORS[k.color] ? k.color : 0; k.last = Math.min(Number(k.last) || 0, Date.now()); for (const x of ['backed', 'since', 'later']) if (x in k && !(k[x] > 0 && k[x] < Date.now() + 4e8)) delete k[x];
-  for (const x of ['known', 'history', 'rootSet', 'refSet', 'hifz', 'read', 'quiz', 'mem', 'guide', 'marks', 'seen', 't', 'rootDay', 'rev', 'refDay', 'layout']) if (x in k && !isObj(k[x])) delete k[x];
+  for (const x of ['known', 'history', 'rootSet', 'refSet', 'hifz', 'read', 'quiz', 'mem', 'guide', 'marks', 'seen', 't', 'rootDay', 'rev', 'refDay', 'layout', 'week']) if (x in k && !isObj(k[x])) delete k[x];
+  if (k.week) { const w = k.week, num = (x, a, b, or) => Number.isInteger(x) && x >= a && x <= b ? x : or; k.week = { on: w.on === true, start: num(w.start, 0, 6, 0), t: Math.min(num(w.t, 0, 1e11, 0), nowS()) }; for (const x of ['read', 'root', 'rev', 'ref', 'quiz']) k.week[x] = num(w[x], 1, 604, 7); }
   const inner = (o, ok) => { for (const x in o ?? {}) if (!ok(o[x])) delete o[x]; };
   inner(k.words, isObj); inner(k.history, isObj); inner(k.marks, isObj); inner(k.seen, isObj); inner(k.t, isObj); inner(k.mem, isObj); inner(k.guide, isObj); inner(k.rootSet, x => typeof x === 'string'); inner(k.refSet, x => typeof x === 'string'); inner(k.hifz, x => typeof x === 'string');
   for (const x in k.t) inner(k.t[x], Number.isFinite); for (const x in k.seen) inner(k.seen[x], y => typeof y === 'string');
@@ -1520,6 +1529,7 @@ function howParts() {   // group, title, steps, and the part of the app that its
    ['Find things and make it yours', [
     ['Search', ['Type a name, a topic, a word in English or Arabic, or a place such as 2:255 or page 50.', ...(talk ? ['Tap the microphone to search by voice. Choose Recite an ayah, and recite for about five seconds or more.'] : []), 'Recent, under the search bar, keeps the last things you opened.'], null],
     ['Full page, and closing Mishkat', [app ? 'Press Full page at the top of any page to hide the phone’s bars. Press Exit full page to bring them back.' : 'Press Full page, or the button with four corners, at the top of any page to hide the browser’s bars. Press it again, or Esc on a keyboard, to go back.', ...(app ? ['Close, on the main page, saves your progress and closes the app.'] : ['Close, on the main page, saves your progress. If the browser does not let Mishkat close itself, you return to the list of users and can close the tab.'])], null],
+    ['Daily or weekly goals', ['Press Customize on the main page, and choose By week.', 'Choose the day your week starts, and how much you want to do in a week. Do it on any days you like. What you have already done this week counts.', 'When a new week starts, the count begins again. Nothing is added on top for what you did not finish.', 'You can go back to By day at any time, and nothing you have done is lost.'], 'Daily or weekly goals'],
     ['Customize the main page', ['Press Customize at the top of the main page.', 'Untick what you do not want to see, and use the arrows to change the order. Hiding something does not delete any progress.'], 'Customize the main screen'],
     ...(window.mishkatRemote ? [['Use a clicker', ['Pair your Bluetooth clicker in the phone’s settings.', 'Open Control with a clicker and press Set up my clicker, then press each button when it asks.'], 'Control with a clicker']] : [])]],
    ['Keep your progress safe', [
@@ -1555,10 +1565,10 @@ function openHome() {
   screen('home'); homeBacks(); recShown = recOpen = false; applyLayout(); drawRecent(); $('homeQ').value = ''; $('hello').textContent = `Salam, ${kid.name}`; drawBig();
   const due = dueWords().length;
   $('due').hidden = !due; $('review').onclick = () => start(null); $('dueTitle').textContent = `${plural(due, 'word')} to review`; $('dueText').textContent = 'Review them now, before they slip away.';
-  const [tg, ta] = readToday(); $('pagesText').textContent = `${tg} of ${plural(ta, 'page')} read today. ${readCount()} of 604 in all.`;
-  const rv = revision(), ro = rv.list.find(x => !rv.done.includes(x.key)); $('revText').textContent = !rv.items.length ? 'Mark what you know by heart, and one surah or part comes up each day.' : ro ? `Today: ${ro.name}, ${ro.what}.` : 'Done for today.';
+  const [tg, ta] = readToday(); $('pagesText').textContent = `${tg} of ${plural(ta, 'page')} read ${thisTime()}${weekly() && tg < ta ? `, ${daysLeft()}` : ''}. ${readCount()} of 604 in all.`; $('pagesName').textContent = weekly() ? 'Read this week’s pages' : 'Read today\'s pages'; $('quizCardName').textContent = weekly() ? 'Word quiz' : 'Daily word quiz';
+  const wk = weekly(), rv = revision(wk), ro = rv.list.find(x => !rv.done.includes(x.key)); $('revText').textContent = !rv.items.length ? 'Mark what you know by heart, and one surah or part comes up each day.' : wk ? `${rv.got} of ${rv.goal} revised this week.${ro ? ` Next: ${ro.name}, ${ro.what}.` : ''}` : ro ? `Today: ${ro.name}, ${ro.what}.` : 'Done for today.';
   const f = freqStats(); $('topText').textContent = `${f.known} of ${freq.length} known`;
-  const kr = knownRootCount(); $('rootsText').textContent = (rootDaily().done.length ? 'Today’s new root is done. ' : 'One new root today. ') + (kr ? `${kr.toLocaleString('en')} of 1,651 roots marked as known.` : 'Every root in the Quran, from the most used to the least.');
+  const kr = knownRootCount(); $('rootsText').textContent = (wk ? `${rootDaily().done.length} of ${plural(goalOf('root'), 'new root')} this week. ` : rootDaily().done.length ? 'Today’s new root is done. ' : 'One new root today. ') + (kr ? `${kr.toLocaleString('en')} of 1,651 roots marked as known.` : 'Every root in the Quran, from the most used to the least.');
   const hz = hifzStats(); $('hifzText').textContent = hz.yes + hz.part + hz.no ? `${hz.yes} memorized, ${hz.part} partial, ${hz.no} not, ${hz['']} not marked.` : 'A list of all 114 surahs to keep track of what you know by heart.';
   $('lastText').textContent = `${surahs.filter(x => x.words.every(done)).length} of ${surahs.length} surahs complete`;
   const hq = history.sections.flatMap(x => x.topics).flatMap(t => t.questions.map(q => histState(t, q))), hDue = hq.filter(x => x?.due <= Date.now()).length;
@@ -1571,6 +1581,10 @@ function openHome() {
   $('levelsText').textContent = got ? `${got} of ${max} stars` : `Word by word, in ${levels.length} levels`;
   const gc = guideCount(); $('guideText').textContent = gc.r || gc.l ? `${gc.r} of ${GUIDE_N} sections reviewed${gc.l ? `, ${gc.l} learning` : ''}` : `114 surahs in ${GUIDE_N} short sections`;
   const qd = quizDay(); $('quizText').textContent = quizStatus(qd);
+  for (const [id, a, b] of [['pagesText', tg, ta], ['revText', rv.got, rv.goal], ['rootsText', rootDaily().done.length, goalOf('root')], ['quizText', qd.count, qd.goal], ['refsText', refDaily().done.length, goalOf('ref')]]) {
+    const p = $(id); p.parentNode.querySelector('.meter')?.remove(); if (!wk || !b || id === 'quizText' && !qd.all) continue; const m = el('div', '', { className: 'meter' }), i = el('i'); i.style.width = Math.min(100, a / b * 100) + '%'; m.append(i); p.after(m); 
+  }
+  $('refsText').dataset.all ??= $('refsText').textContent; $('refsText').textContent = (wk ? `${refDaily().done.length} of ${goalOf('ref')} studied this week. ` : '') + $('refsText').dataset.all;
   backSaid = ''; showView(); drawSaved(); joinAccount(); driveApply();
 }
 function openLevels() {
@@ -1905,22 +1919,25 @@ function putLabel(x, v) {
   if (v === 'new' && !rootsAuto.has(x.r)) delete kid.rootSet[x.r]; else kid.rootSet[x.r] = v; touch('roots', x.r, v !== 'new');
 }
 function rootDaily() {                   // works without the roots file, so the main page can show today's progress
-  const r = kid.rootDay ??= {}; if (r.today?.d !== dayName()) r.today = { d: dayName(), list: [], skip: [] };
-  return { r, done: r.log?.[dayName()] ?? [] };
+  const r = kid.rootDay ??= {}; if (!fitsNow(r.today)) r.today = newPlan({ skip: [] });
+  return { r, done: doneIn(r.log) };
 }
-function rootToday() {
+// on: whether to go on to the next one by itself, when a page is opened and the week's number is not reached yet
+const planNext = (t, done, goal, on) => !t.list.length ? !(done.length && done.length >= goal) : on && weekly() && done.length < goal && t.list.every(x => done.includes(x));
+const inView = (list, done, key) => weekly() ? list.filter(x => !done.includes(x[key]) || x === list.at(-1)) : list;
+function rootToday(on) {
   const { r, done } = rootDaily(), t = r.today, byKey = k => rootData.roots.find(x => x.r === k); findAuto();
   const next = () => rootData.roots.find(x => ['new', 'unknown'].includes(rootLabel(x)) && !t.list.includes(x.r) && !t.skip.includes(x.r));
-  if (!t.list.length) { const n = next(); if (n) t.list.push(n.r); }
+  if (planNext(t, done, goalOf('root'), on)) { const n = next(); if (n) t.list.push(n.r); } else if (!t.list.length) t.list.push(done.at(-1));
   return { r, t, done, next, list: t.list.map(byKey).filter(Boolean) };
 }
 function dayRoot(x, v) {                 // a label given to today's root also marks the day as done, or undoes that
-  const { r } = rootDaily(); if (r.today.list.includes(x.r)) logDay(r, dayName(), x.r, v === 'known' || v === 'learning');
+  const { r } = rootDaily(); if (r.today.list.includes(x.r)) logSpan(r, x.r, v === 'known' || v === 'learning');
 }
-function drawRootDay(changed) {
-  const { r, t, done, next, list } = rootToday(), left = list.filter(x => !done.includes(x.r)).length, more = next();
-  $('rdTitle').textContent = !list.length ? 'You have no new roots left' : left ? 'Learn this root today' : 'Done for today'; $('rdBox').hidden = !list.length;
-  $('rdBox').replaceChildren(...list.map(x => {
+function drawRootDay(changed, on) {
+  const { r, t, done, next, list } = rootToday(on), wk = weekly(), goal = goalOf('root'), full = done.length >= goal, left = list.filter(x => !done.includes(x.r)).length, more = next();
+  $('rdTitle').textContent = !list.length ? 'You have no new roots left' : wk ? full && !left ? 'Done for this week' : `${done.length} of ${plural(goal, 'new root')} this week` : left ? 'Learn this root today' : 'Done for today'; $('rdBox').hidden = !list.length;
+  $('rdBox').replaceChildren(...inView(list, done, 'r').map(x => {
     const li = el('li'), on = done.includes(x.r), acts = el('div', '', { className: 'row' }), hits = memHits(x), say = el('p', '', { className: 'soft' });
     say.textContent = `Number ${rootData.roots.indexOf(x) + 1} · used ${x.n === 1 ? 'once' : `${x.n.toLocaleString('en')} times`}`; hits.then(h => { if (h) say.append(` · in ${plural(h.length, 'ayah', 'ayat')} you have memorized`); });
     const open = el('button', 'Study this root', { type: 'button', className: on ? '' : 'main', onclick: () => { const y = scrollY; openRoot(x, list, () => { openRoots(false, true); scrollTo(0, y); }); } });
@@ -1928,9 +1945,10 @@ function drawRootDay(changed) {
     if (!on && more) acts.append(el('button', 'Another root', { type: 'button', onclick: () => { t.skip.push(x.r); t.list = t.list.filter(k => k !== x.r); save(kid); changed(); } }));
     li.append(el('p', spaced(x.r), { className: 'ar', lang: 'ar', dir: 'rtl' }), el('h3', x.m), say, acts); return li;
   }));
+  $('rdQuiz').textContent = wk ? 'Take the word quiz' : 'Take today’s word quiz'; $('rdMore').textContent = !wk ? 'Learn another today' : full ? 'Learn another this week' : 'Next root';
   $('rdQuiz').hidden = !!left || !list.length || quizDay().over; $('rdQuiz').onclick = () => { const back = $('rootsBack').onclick; openQuiz(); $('quizBack').onclick = () => { openRoots(); $('rootsBack').onclick = back; }; };
   $('rdMore').hidden = !!left || !more || !list.length; $('rdMore').onclick = () => { t.list.push(more.r); save(kid); changed(); };
-  drawDiary($('rdDiary'), r.log, ks => ks.map(k => { const x = rootData.roots.find(y => y.r === k); return `${spaced(k)}${x ? ` (${x.m.split(';')[0]})` : ''}`; }).join(', '));
+  drawDiary($('rdDiary'), r.log, ks => ks.map(k => { const x = rootData.roots.find(y => y.r === k); return `${spaced(k)}${x ? ` (${x.m.split(';')[0]})` : ''}`; }).join(', '), l => plural(new Set(l.flat()).size, 'root'));
 }
 /* ---- a quiz each day on words from the roots the user is learning or knows: up to ten questions, two for each root at most ---- */
 const QUIZ = 10, quizCount = () => { findAuto(); const s = new Set([...Object.keys(kid.rootSet ?? {}), ...Object.keys(kid.marks?.knownRoots ?? {}), ...rootsAuto]); return [...s].filter(k => ['known', 'learning'].includes(rootLabel({ r: k }))); };
@@ -1940,12 +1958,16 @@ function missedToLearning(q, keys) {
   q.moved = list.length ? { on: dayName(), list } : null; save(kid);
 }
 const missedIn = t => t.qs.filter((st, i) => i < t.ans.length && !t.ans[i]).map(st => st.r);
+// the record of a day: right answers, questions and, when there was more than one quiz, how many quizzes
+function addScore(q, day, t, n) { const v = q.log?.[day], a = t.ans.filter(Boolean).length; q.log = { ...q.log, [day]: v ? [v[0] + a, v[1] + t.qs.length, (v[2] ?? 1) + n] : [a, t.qs.length, n] }; }
+const dayScore = (q, t) => { const b = t.base, a = t.ans.filter(Boolean).length; q.log = { ...q.log, [t.d]: b ? [b[0] + a, b[1] + t.qs.length, (b[2] ?? 1) + 1] : [a, t.qs.length] }; };
 function quizDay() {                     // works without the roots file, for the main page
-  const q = kid.quiz ??= {}; if (q.today && q.today.d !== dayName() && !q.today.settled) { q.today.settled = true; findAuto(); missedToLearning(q, missedIn(q.today)); }   // left unfinished on an earlier day
-  const roots = quizCount(), t = q.today?.d === dayName() ? q.today : null, all = t ? t.qs.length : Math.min(QUIZ, roots.length * 2), n = t ? t.ans.length : 0;
-  return { q, roots, t, all, n, over: !!t && n >= all, right: t ? t.ans.filter(Boolean).length : 0 };
+  const q = kid.quiz ??= {}; if (q.today && !fitsNow(q.today) && !q.today.settled) { const y = q.today; y.settled = true; if (y.wk && y.ans.length) addScore(q, y.on ?? y.d, y, 0); findAuto(); missedToLearning(q, missedIn(y)); }   // left unfinished on an earlier day, or in an earlier week
+  const wk = weekly(), last = fitsNow(q.today) ? q.today : null, goal = goalOf('quiz'), count = wk ? span().days.reduce((n, d) => n + (q.log?.[d] ? q.log[d][2] ?? 1 : 0), 0) : 0;
+  const roots = quizCount(), t = wk && last?.settled ? null : last, all = t ? t.qs.length : Math.min(QUIZ, roots.length * 2), n = t ? t.ans.length : 0;
+  return { q, roots, t, last, wk, goal, count, all, n, over: wk ? !t && count >= goal && !!all : !!t && n >= all, right: t ? t.ans.filter(Boolean).length : 0 };
 }
-const quizStatus = d => !d.all ? 'Mark a root as learning or known, and the quiz begins.' : d.over ? `Done for today: ${d.right} of ${d.all} right.` : d.n ? `${d.n} of ${d.all} answered today.` : `${plural(d.all, 'question')} today, from ${plural(d.roots.length, 'root')} you are learning or know.`;
+const quizStatus = d => !d.all ? 'Mark a root as learning or known, and the quiz begins.' : d.wk ? `${d.count} of ${plural(d.goal, 'quiz', 'quizzes')} this week.${d.n ? ` ${d.n} of ${d.all} answered in the next one.` : d.over ? '' : ` ${plural(d.all, 'question')} in the next one.`}` : d.over ? `Done for today: ${d.right} of ${d.all} right.` : d.n ? `${d.n} of ${d.all} answered today.` : `${plural(d.all, 'question')} today, from ${plural(d.roots.length, 'root')} you are learning or know.`;
 const gloss = g => (g ?? '').split(';')[0].trim(), WAQF = /[\u06d6-\u06dc\u06de\u06e9]/g, weak = k => k.replace(/[اويىأإئؤء]/g, 'و');
 const forms = x => x.w.map((w, j) => ({ ar: w[0], k: w[1], n: w[2], g: gloss(w[3]), j })).filter(w => w.g && w.g.length < 36 && bare(w.ar)).filter((w, i, a) => a.findIndex(v => bare(v.ar) === bare(w.ar)) === i);
 const placesOf = x => x.e.map(([v, i, gl, tr, cut, inEn], j) => ({ v, i, gl, tr, cut, inEn, j, words: cut ?? rootData.ayat[v]?.[0] })).filter(e => e.words?.length > 2 && e.words[e.i]);
@@ -1993,18 +2015,19 @@ function quizAsk(st) {                   // what is shown for a question: the ca
 let quizRun;                             // the round being played: { list, i, day, right, back } ; day is false for extra practice
 function openQuiz() {
   screen('quiz'); quizRun = null; $('quizPlay').hidden = true; $('quizStart').hidden = false; const d = quizDay(), left = d.all - d.n;
-  $('qTitle').textContent = !d.all ? 'The quiz needs a root' : d.over ? `Done for today: ${d.right} of ${d.all}` : d.n ? `${plural(left, 'question')} left today` : `${plural(d.all, 'question')} today`;
-  $('qText').textContent = !d.all ? 'It asks only about words from roots that you have marked as learning or known. Mark your first root, then come back.' : d.over ? 'A new quiz comes tomorrow. Roots you missed come back first, and are marked as Learning.' : `Words from the ${d.roots.length === 1 ? 'root' : plural(d.roots.length, 'root')} that you are learning or know: meanings, roots, and words in their ayah.`;
+  $('quizName').textContent = d.wk ? 'Word quiz' : 'Daily word quiz'; const lastRight = d.last?.ans.filter(Boolean).length;
+  $('qTitle').textContent = !d.all ? 'The quiz needs a root' : d.wk ? d.over ? 'Done for this week' : d.n ? `${plural(left, 'question')} left in this quiz` : `${d.count} of ${plural(d.goal, 'quiz', 'quizzes')} this week` : d.over ? `Done for today: ${d.right} of ${d.all}` : d.n ? `${plural(left, 'question')} left today` : `${plural(d.all, 'question')} today`;
+  $('qText').textContent = !d.all ? 'It asks only about words from roots that you have marked as learning or known. Mark your first root, then come back.' : d.wk && !d.n && d.last?.settled ? `Your last quiz: ${lastRight} of ${d.last.qs.length} right. Roots you missed come back first, and are marked as Learning.` : d.wk && d.over ? 'New quizzes come when the week starts again.' : d.over ? 'A new quiz comes tomorrow. Roots you missed come back first, and are marked as Learning.' : `Words from the ${d.roots.length === 1 ? 'root' : plural(d.roots.length, 'root')} that you are learning or know: meanings, roots, and words in their ayah.`;
   $('qNote').textContent = d.all && d.all < QUIZ && !d.over ? `There are two questions for each root. With ${QUIZ / 2} roots or more, you get all ten.` : ''; $('qNote').hidden = !$('qNote').textContent;
   const mv = d.q.moved?.on === dayName() ? d.q.moved : null; $('qMoved').hidden = !mv;
   if (mv) $('qMoved').replaceChildren(`Moved ${mv.list.some(([, was]) => was === 'known') ? 'back ' : ''}to Learning: `, ...mv.list.flatMap(([k], i) => { const x = rootData.roots.find(y => y.r === k); return [i ? ', ' : '', el('bdi', spaced(k), { lang: 'ar', style: 'font-size:21px' }), x ? ` (${gloss(x.m)})` : '']; }), '. ', el('button', 'Undo', { type: 'button', onclick: () => { for (const [k, was] of mv.list) putLabel({ r: k }, was); d.q.moved = null; save(kid); $('qMoved').replaceChildren('The roots are marked as they were.'); $('qTitle').tabIndex = -1; $('qTitle').focus({ preventScroll: true }); } }));
-  $('qBegin').textContent = !d.all ? 'Go to the roots' : d.over ? 'Practise with new questions' : d.n ? 'Go on' : 'Start'; $('qBegin').onclick = () => !d.all ? (openRoots()) : d.over ? playQuiz(makeQuiz(), 0, false) : startDay();
+  $('qBegin').textContent = !d.all ? 'Go to the roots' : d.over ? 'Practise with new questions' : d.n ? 'Go on' : d.wk && d.count ? 'Start the next quiz' : 'Start'; $('qBegin').onclick = () => !d.all ? (openRoots()) : d.over ? playQuiz(makeQuiz(), 0, false) : startDay();
   $('qOther').textContent = 'Roots to learn'; $('qOther').hidden = !d.all; $('qOther').onclick = () => openRoots();
-  $('qList').replaceChildren(...(d.t?.ans ?? []).map((ok, i) => quizRow(d.t.qs[i], ok)));
-  drawDiary($('qDiary'), Object.fromEntries(Object.entries(d.q.log ?? {}).map(([k, v]) => [k, [v]])), ([[a, b]]) => `${a} of ${b} right`);
+  $('qList').replaceChildren(...((d.t ?? d.last)?.ans ?? []).map((ok, i) => quizRow((d.t ?? d.last).qs[i], ok)));
+  drawDiary($('qDiary'), Object.fromEntries(Object.entries(d.q.log ?? {}).map(([k, v]) => [k, [v]])), ([[a, b, n]]) => `${a} of ${b} right${n > 1 ? `, in ${n} quizzes` : ''}`, l => { const v = l.flat(), sum = i => v.reduce((n, x) => n + x[i], 0); return `${plural(v.reduce((n, x) => n + (x[2] ?? 1), 0), 'quiz', 'quizzes')}, ${sum(0)} of ${sum(1)} right`; });
 }
 function quizRow(st, ok) { const x = rootData.roots.find(y => y.r === st.r), li = el('li'), m = el('span', '', { className: 'm' }); m.append(el('button', gloss(x.m), { type: 'button', className: 'name', onclick: () => { const y = scrollY, back = $('quizBack').onclick; openRoot(x, [x], () => { openQuiz(); $('quizBack').onclick = back; scrollTo(0, y); }); } })); li.append(arText(spaced(st.r)), m, el('span', ok ? '✓ Right' : '✕ Missed', { className: ok ? 'ok' : 'miss' })); return li; }
-function startDay() { const { q, t } = quizDay(); if (!t) { q.today = { d: dayName(), qs: makeQuiz(), ans: [] }; save(kid); } playQuiz(q.today.qs, q.today.ans.length, true); }
+function startDay() { const { q, t } = quizDay(); if (!t) { q.today = newPlan({ list: undefined, qs: makeQuiz(), ans: [] }); delete q.today.list; save(kid); } playQuiz(q.today.qs, q.today.ans.length, true); }
 function playQuiz(list, i, day) { quizRun = { list: list.slice(), i, day, first: list.length, right: 0, missed: [] }; $('quizStart').hidden = true; $('quizPlay').hidden = false; quizStep(); }
 function quizStep() {
   const R = quizRun; if (R.i >= R.list.length) return R.day ? openQuiz() : practiceEnd();
@@ -2019,7 +2042,7 @@ function quizMark(b) {                   // b is null for "I don't know", which 
   for (const o of $('qOpts').children) { o.disabled = true; if (o.dataset.ok) o.classList.add('yes'); else if (o === b) o.classList.add('no'); }
   if (first) {
     const { q } = quizDay(), was = q.srs?.[x.r]; q.srs = { ...q.srs, [x.r]: (({ ease, interval, due }) => ({ ease, interval, due }))(!ok ? schedule(was, 'again') : !was || was.interval === 0 || was.due <= Date.now() ? schedule(was, 'good') : was) }; touch('roots', x.r);
-    if (R.day && q.today) { q.today.ans = [...q.today.ans, ok ? 1 : 0]; q.log = { ...q.log, [q.today.d]: [q.today.ans.filter(Boolean).length, q.today.qs.length] }; if (q.today.ans.length >= q.today.qs.length && !q.today.settled) { q.today.settled = true; missedToLearning(q, missedIn(q.today)); } }
+    if (R.day && q.today) { q.today.ans = [...q.today.ans, ok ? 1 : 0]; const y = q.today; if (y.wk) y.on = dayName(); else dayScore(q, y); if (y.ans.length >= y.qs.length && !y.settled) { y.settled = true; if (y.wk) addScore(q, y.on, y, 1); missedToLearning(q, missedIn(q.today)); } }
     if (ok) R.right++; else { R.list.push(st); R.missed.push(x.r); } save(kid);
   }
   if (b) chime(...(ok ? [659, 880] : [294])); $('qSkip').hidden = true;
@@ -2097,11 +2120,11 @@ function labelRoot(box, x, after = () => {}) {
   paint();
 }
 function openRoots(only = false, keep = false) {   // only: just the marked ones
-  screen('roots'); $('rootsBack').onclick = openHome; if (!keep) { $('rootFind').value = ''; $('rootFilter').value = 'all'; rootShown = 100; }
+  let on = shownScreen !== 'roots'; screen('roots'); $('rootsBack').onclick = openHome; if (!keep) { $('rootFind').value = ''; $('rootFilter').value = 'all'; rootShown = 100; }
   const all = rootData.roots, rows = only ? all.filter(x => isMarked('roots', x.r)) : all, sum = a => a.reduce((n, x) => n + x.n, 0);
   findAuto(); if (!keep) { ticking = false; ticked.clear(); $('manySay').textContent = ''; $('manyBox').open = false; } $('rdTop').hidden = $('manyBox').hidden = only;
   const redo = () => { head(); draw(); };
-  const head = () => { if (!only) drawRootDay(redo); const n = knownRootCount(); $('rootsSum').textContent = (only ? 'These are the roots you marked for review.' : `There are ${all.length.toLocaleString('en')} roots here. The first 100 make up about ${Math.round(sum(all.slice(0, 100)) / sum(all) * 100)}% of all the words that have a root.`) + (n && !only ? ` You know ${n.toLocaleString('en')} of them.` : ''); }; head();
+  const head = () => { if (!only) drawRootDay(redo, on); on = false; const n = knownRootCount(); $('rootsSum').textContent = (only ? 'These are the roots you marked for review.' : `There are ${all.length.toLocaleString('en')} roots here. The first 100 make up about ${Math.round(sum(all.slice(0, 100)) / sum(all) * 100)}% of all the words that have a root.`) + (n && !only ? ` You know ${n.toLocaleString('en')} of them.` : ''); }; head();
   const flat = t => t.toLowerCase().normalize('NFD').replace(/[^a-z]/g, ''), ar = t => t.replace(/[^\u0621-\u064a]/g, '').replace(/[أإآؤئء]/g, 'ا');
   const draw = () => {
     const q = $('rootFind').value.trim(), qa = ar(q), ql = q.toLowerCase(), qf = flat(q);
@@ -2176,10 +2199,10 @@ const REF_LABELS = [['done', 'Reviewed'], ['doing', 'Reviewing'], ['todo', 'To d
 const refState = key => kid.refSet?.[key] ?? 'todo';
 function putRef(key, v) { kid.refSet = { ...kid.refSet }; if (v === 'todo') delete kid.refSet[key]; else kid.refSet[key] = v; touch('lists', key, v !== 'todo'); }
 function refDaily() {                    // works before the lists have loaded, for the main page
-  const r = kid.refDay ??= {}; if (r.today?.d !== dayName()) r.today = { d: dayName(), list: [], skip: [] };
-  return { r, t: r.today, done: r.log?.[dayName()] ?? [] };
+  const r = kid.refDay ??= {}; if (!fitsNow(r.today)) r.today = newPlan({ skip: [] });
+  return { r, t: r.today, done: doneIn(r.log) };
 }
-function refToday() {
+function refToday(on) {
   const { r, t, done } = refDaily(), all = allRefs(), week = (() => { const d = new Date(); d.setDate(d.getDate() - 7); return [d.getFullYear(), d.getMonth() + 1, d.getDate()].map(x => String(x).padStart(2, '0')).join('-'); })();
   const oldest = xs => [...xs].sort((a, b) => (seenOn('lists', a.key) ?? '').localeCompare(seenOn('lists', b.key) ?? ''))[0];
   const next = () => {
@@ -2189,29 +2212,30 @@ function refToday() {
     for (const how of [l => oldest(l.filter(x => refState(x.key) === 'doing' && (seenOn('lists', x.key) ?? '') <= week)) ?? l.find(x => refState(x.key) === 'todo') ?? oldest(l.filter(x => refState(x.key) === 'doing')), l => oldest(l)])
       for (let i = 0; i < refs.lists.length; i++) { const l = refs.lists[(at + i) % refs.lists.length], x = how(free.filter(y => y.l === l)); if (x) return x; }
   };
-  t.list = t.list.filter(k => all.some(x => x.key === k)); if (!t.list.length) { const n = next(); if (n) t.list.push(n.key); }
+  t.list = t.list.filter(k => all.some(x => x.key === k)); if (planNext(t, done, goalOf('ref'), on)) { const n = next(); if (n) t.list.push(n.key); } else if (!t.list.length && all.some(x => x.key === done.at(-1))) t.list.push(done.at(-1));
   return { r, t, done, next, list: t.list.map(k => all.find(x => x.key === k)) };
 }
 function labelRef(box, x, after = () => {}) {
   box.setAttribute('role', 'group'); box.setAttribute('aria-label', x.e.name);
   const paint = () => { for (const b of box.children) b.setAttribute('aria-pressed', refState(x.key) === b.dataset.v); };
-  box.replaceChildren(...REF_LABELS.map(([v, t]) => { const b = el('button', t, { type: 'button', onclick: () => { putRef(x.key, v); const { r, t: day } = refDaily(); if (day.list.includes(x.key)) logDay(r, dayName(), x.key, v !== 'todo'); save(kid); paint(); after(); } }); b.dataset.v = v; return b; })); paint();
+  box.replaceChildren(...REF_LABELS.map(([v, t]) => { const b = el('button', t, { type: 'button', onclick: () => { putRef(x.key, v); const { r, t: day } = refDaily(); if (day.list.includes(x.key)) logSpan(r, x.key, v !== 'todo'); save(kid); paint(); after(); } }); b.dataset.v = v; return b; })); paint();
 }
-function drawRefDay() {
-  const { r, t, done, next, list } = refToday(), left = list.filter(x => !done.includes(x.key)).length, more = next();
-  $('fdTitle').textContent = left ? 'Study this today' : 'Done for today';
-  $('fdBox').replaceChildren(...list.map(x => {
+function drawRefDay(on) {
+  const { r, t, done, next, list } = refToday(on), wk = weekly(), goal = goalOf('ref'), full = done.length >= goal, left = list.filter(x => !done.includes(x.key)).length, more = next();
+  $('fdSay').textContent = wk ? `${plural(goal, 'person or event', 'people, events and questions')} a week, from each list in turn.` : 'One a day, from each list in turn.'; $('fdMore').textContent = !wk ? 'Study another today' : full ? 'Study another this week' : 'Next one';
+  $('fdTitle').textContent = wk ? full && !left ? 'Done for this week' : `${done.length} of ${goal} this week` : left ? 'Study this today' : 'Done for today';
+  $('fdBox').replaceChildren(...inView(list, done, 'key').map(x => {
     const li = el('li'), on = done.includes(x.key), acts = el('div', '', { className: 'row' }), marks = el('div', '', { className: 'marks three' }), when = seenText('lists', x.key);
     acts.append(el('button', on ? 'Open it again' : 'Open it', { type: 'button', className: on ? '' : 'main', onclick: () => { const y = scrollY; openEntry(x, allRefs().filter(z => z.l === x.l), () => { openLists(); scrollTo(0, y); }); } }));
     if (!on && more) acts.append(el('button', 'Another one', { type: 'button', onclick: () => { t.skip.push(x.key); t.list = t.list.filter(k => k !== x.key); if (!t.list.length) { const same = allRefs().find(z => z.l === x.l && refState(z.key) === 'todo' && !t.skip.includes(z.key)); if (same) t.list.push(same.key); } save(kid); openLists(); } }));
     labelRef(marks, x, openLists); li.append(el('p', x.l.title, { className: 'soft' }), el('h3', x.e.name), el('p', [x.e.when, x.e.about].filter(Boolean).join(' · '), { className: 'soft' }), ...(when ? [el('p', when, { className: 'soft' })] : []), acts, marks); return li;
   }));
   $('fdMore').hidden = !!left || !more; $('fdMore').onclick = () => { t.list.push(more.key); save(kid); openLists(); };
-  const names = new Map(allRefs().map(x => [x.key, x.e.name])); drawDiary($('fdDiary'), r.log, ks => ks.map(k => names.get(k) ?? '').filter(Boolean).join(', '));
+  const names = new Map(allRefs().map(x => [x.key, x.e.name])); drawDiary($('fdDiary'), r.log, ks => ks.map(k => names.get(k) ?? '').filter(Boolean).join(', '), l => `${new Set(l.flat()).size} studied`);
 }
 const refCounts = l => { const c = { done: 0, doing: 0, todo: 0 }; for (const e of l.entries) c[refState(`${l.id}-${e.id}`)]++; return c; };
 function openLists() {
-  screen('lists'); drawRefDay();
+  const on = shownScreen !== 'lists'; screen('lists'); drawRefDay(on);
   $('listCards').replaceChildren(...refs.lists.map(l => {
     const d = el('div', '', { className: 'level' }), row = el('div', '', { className: 'row' }), a = el('div'), b = el('button', 'Open', { className: 'main', onclick: () => openList(l) });
     b.setAttribute('aria-label', `Open ${l.title}`);
@@ -2592,6 +2616,25 @@ addEventListener('keydown', e => { if (shownScreen === 'play' && !e.repeat && '1
 
 let quranText;
 const getQuran = async () => quranText ??= await fetch('quran.json').then(r => { if (!r.ok) throw Error('The Quran text could not be loaded.'); return r.json(); });
+/* ---- by day or by week: kid.week = { on, start (0 is Sunday), and how much a week of each part }.
+   What was done is always read from the record of each day, so changing over loses nothing. A plan made for a week carries wk ---- */
+const WDAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+const weekly = () => !!kid?.week?.on, goalOf = x => weekly() ? kid.week[x] ?? 7 : 1, thisTime = () => weekly() ? 'this week' : 'today';
+const weekOf = day => { const d = new Date(day + 'T12:00'), a = new Date(d); a.setDate(d.getDate() - (d.getDay() - (kid.week?.start ?? 0) + 7) % 7); return Array.from({ length: 7 }, (_, i) => { const x = new Date(a); x.setDate(a.getDate() + i); return dayOf(x.getTime()); }); };
+function span() { const t = dayName(); if (!weekly()) return { id: t, days: [t], left: 1 }; const days = weekOf(t); return { id: days[0], days, left: 7 - days.indexOf(t) }; }
+const daysLeft = () => { const n = span().left; return n === 1 ? 'the last day' : `${n} days left`; };
+const doneIn = log => [...new Set(span().days.flatMap(d => log?.[d] ?? []))];
+function logSpan(o, key, on) { if (on) { if (!doneIn(o.log).includes(key)) logDay(o, dayName(), key, true); } else for (const d of span().days) logDay(o, d, key, false); }
+const fitsNow = t => !!t && t.d === span().id && !!t.wk === weekly(), newPlan = more => ({ d: span().id, list: [], ...(weekly() && { wk: 1 }), ...more });
+function setWeek(change) {               // changes the plan in the middle of a day or week, and carries over what is under way
+  const q = quizDay().q, t = fitsNow(q.today) ? q.today : null, was = weekly(), id = span().id, over = t && t.ans.length >= t.qs.length;
+  kid.week = { on: false, start: 0, read: Math.min(604, Math.max(1, (kid.read?.goal ?? 1) * 7)), root: 7, rev: 7, ref: 7, quiz: 7, ...kid.week, ...change, t: nowS() };
+  const now = weekly(), today = dayName();
+  if (t && now) { t.d = span().id; if (!was) { t.wk = 1; t.on = today; if (!over && t.ans.length) { q.log = { ...q.log }; if (t.base) q.log[today] = t.base; else delete q.log[today]; } delete t.base; } }
+  if (t && !now && was) { if (over && t.on !== today) delete q.today; else { t.d = today; delete t.wk; if (!over) { if (q.log?.[today]) t.base = q.log[today]; if (t.ans.length) dayScore(q, t); } } }
+  if (was !== now || span().id !== id) { for (const l of LOGS) if (kid[l]) delete kid[l].today; if (!now && kid.read) { const got = doneIn(kid.read.log).filter(isRead); kid.read.today = newPlan({ list: [...got, ...nextPages(Math.max(0, kid.read.goal - got.length))] }); } }
+  save(kid);
+}
 /* ---- reading: the 604 pages of the Madinah copy (pages.json: the surah, ayah and juz each page starts with), a few each day ---- */
 const PAGES = 604, dayName = () => { const d = new Date(); return [d.getFullYear(), d.getMonth() + 1, d.getDate()].map(x => String(x).padStart(2, '0')).join('-'); };
 const isRead = n => !!kid.read?.p?.[n], readCount = () => Object.keys(kid.read?.p ?? {}).length;
@@ -2600,11 +2643,12 @@ function reading() {                     // today's pages are chosen once a day,
   const r = kid.read ??= { goal: 1, from: 1, p: {} }; r.p ??= {};
   if (!r.log) for (const n in r.p) logDay(r, r.p[n], +n, true);
   if (!r.set && r.goal === 4) { r.goal = 1; if (r.today) { const got = r.today.list.filter(isRead); r.today.list = got.length ? got : r.today.list.slice(0, 1); } }   // the first version began with 4 a day
-  if (r.today?.d !== dayName()) r.today = { d: dayName(), list: nextPages(r.goal) };
+  if (weekly()) { const got = doneIn(r.log), more = fitsNow(r.today) ? r.today.more ?? 0 : 0; r.today = newPlan({ more, list: [...got, ...nextPages(Math.max(0, goalOf('read') + more - got.length))] }); }
+  else if (!fitsNow(r.today)) r.today = newPlan({ list: nextPages(r.goal) });
   return r;
 }
 function setRead(n, on) { const r = reading(); if (on) { r.p[n] = dayName(); logDay(r, r.p[n], n, true); } else if (r.p[n]) { logDay(r, r.p[n], n, false); delete r.p[n]; } }
-const readToday = () => { const t = reading().today.list; return [t.filter(isRead).length, t.length]; };
+const readToday = () => { const t = reading().today.list; return weekly() ? [doneIn(kid.read.log).length, t.length] : [t.filter(isRead).length, t.length]; };
 function pageText(n) {
   const [s, a] = pages[n - 1], [t, b] = pages[n] ?? [115, 1], [e, z] = b > 1 ? [t, b - 1] : [t - 1, SURAHS[t - 2][3]];
   return s === e ? `${SURAHS[s - 1][0]} ${a === z ? a : `${a} to ${z}`}` : `${SURAHS[s - 1][0]} ${a} to ${SURAHS[e - 1][0]} ${z}`;
@@ -2649,16 +2693,19 @@ function openPages() {
   if (reader) $('readerPick').value = readerNow();
   const head = () => {
     const r = reading(), [got, all] = readToday(), n = readCount(), left = PAGES - n;
-    $('todayTitle').textContent = !all ? 'You have read every page' : got === all ? 'Done for today' : `${plural(all - got, 'page')} left today`;
-    $('todaySay').textContent = !left ? 'May Allah accept your reading.' : `${n} of 604 pages read. At ${plural(r.goal, 'page')} a day, the rest takes about ${plural(Math.ceil(left / r.goal), 'day')}.` + (r.rounds ? ` You have finished the Quran ${plural(r.rounds, 'time')} before.` : '');
-    $('pagesBar').firstChild.style.width = n / 6.04 + '%'; $('pageGoal').value = String(r.goal); drawDiary($('pageDiary'), r.log, ns => `${plural(ns.length, 'page')}: ${spans(ns)}`);
+    const wk = weekly(), goal = wk ? goalOf('read') : r.goal; $('todayTitle').textContent = !all || wk && !left ? 'You have read every page' : got >= all ? `Done for ${wk ? 'this week' : 'today'}` : wk ? `${got} of ${plural(all, 'page')} this week` : `${plural(all - got, 'page')} left today`;
+    const rest = all - got - (batch?.filter(n => !isRead(n)).length ?? 0); $('weekSay').hidden = !wk || !left; $('weekSay').textContent = `${daysLeft().replace(/^t/, 'T')}${rest > 0 && got < all ? `. After these, ${plural(rest, 'more page')} this week` : ''}.`;
+    $('todaySay').textContent = !left ? 'May Allah accept your reading.' : `${n} of 604 pages read. At ${plural(goal, 'page')} a ${wk ? 'week' : 'day'}, the rest takes about ${plural(Math.ceil(left / goal), wk ? 'week' : 'day')}.` + (r.rounds ? ` You have finished the Quran ${plural(r.rounds, 'time')} before.` : '');
+    $('pagesBar').firstChild.style.width = n / 6.04 + '%'; goalPick($('pageGoal'), 'read', goal); $('goalWord').textContent = wk ? 'Pages a week' : 'Pages a day, at least'; $('planWeek').textContent = wk ? 'Weekly goals, or go back to daily' : 'Count by the week instead'; drawDiary($('pageDiary'), r.log, ns => `${plural(ns.length, 'page')}: ${spans(ns)}`, l => plural(new Set(l.flat()).size, 'page'));
+    $('morePages').textContent = `Read more ${thisTime()}`;
     $('morePages').hidden = !all || got < all || !left; $('newRound').hidden = !!left;
   };
   const sums = () => { for (const d of $('juzList').children) { const ps = d.pages, c = ps.filter(isRead).length; d.count.textContent = `${ps[0]} to ${ps.at(-1)} · ${c === ps.length ? '✓ all read' : `${c} of ${ps.length} read`}`; if (d.all) d.all.hidden = c === ps.length; } };
-  const paintAll = () => { for (const li of document.querySelectorAll('#pages li[data-n]')) li.paint(); head(); sums(); };
+  let batch = null;                      // by week: the next seven pages at most are shown at a time
+  const paintAll = () => { for (const li of document.querySelectorAll('#pages li[data-n]')) li.paint(); if (batch?.every(isRead) && reading().today.list.some(n => !isRead(n))) today(); head(); sums(); };
   // the surah guide at what is on this page: one button for each surah on it
   const guideButtons = n => pageParts(n).map((p, _, all) => { const name = SURAHS[p.n - 1][0], b = el('button', all.length > 1 ? `Guide: ${name}` : 'Surah guide', { type: 'button', onclick: () => { const y = scrollY; withGuide(b, () => openGsurah(p.n, () => { openPages(); scrollTo(0, y); }, guideData[p.n - 1].find(x => x[1] >= p.a)?.[0], { ...p, page: n })).then(() => { if (!guideData) $('pagesNote').textContent = 'The surah guide could not be loaded. Check your connection and try again.'; }); } }); b.setAttribute('aria-label', `Surah guide to ${name}, ${ayatText(p.a, p.b)}, on page ${n}`); return b; });
-  const today = () => $('todayRows').replaceChildren(...reading().today.list.map(n => { const li = pageRow(n, paintAll); li.querySelector('.row').children[0].after(...guideButtons(n)); if (phoneAudio) { const [s, a] = pages[n - 1], end = n < PAGES ? ayahNo(...pages[n]) - 1 : 6236; li.querySelector('.row').children[0].after(hearButton([s, a, ...ayahAt(end)], openPages, `to page ${n}`, () => { setRead(n, true); save(kid); return `Page ${n} read`; })); } return li; }));
+  const todays = () => { const l = reading().today.list; batch = weekly() ? l.filter(n => !isRead(n)).slice(0, 7) : null; return batch ?? l; }, today = () => $('todayRows').replaceChildren(...todays().map(n => { const li = pageRow(n, paintAll); li.querySelector('.row').children[0].after(...guideButtons(n)); if (phoneAudio) { const [s, a] = pages[n - 1], end = n < PAGES ? ayahNo(...pages[n]) - 1 : 6236; li.querySelector('.row').children[0].after(hearButton([s, a, ...ayahAt(end)], openPages, `to page ${n}`, () => { setRead(n, true); save(kid); return `Page ${n} read`; })); } return li; }));
   const juz = Array.from({ length: 30 }, (_, j) => pages.map((x, i) => x[2] === j + 1 ? i + 1 : 0).filter(Boolean)), now = pages[(reading().today.list.find(n => !isRead(n)) ?? 1) - 1][2];
   $('juzList').replaceChildren(...juz.map((ps, j) => {
     const d = el('details'), sum = el('summary', `Juz ${j + 1} `); d.pages = ps; d.count = el('span', '', { className: 'soft' }); sum.append(d.count); d.append(sum);
@@ -2679,10 +2726,11 @@ function openPages() {
       if (m ? (s < +m[1] || s === +m[1] && a <= +m[2]) && (t > +m[1] || t === +m[1] && b > +m[2]) && +m[2] <= (SURAHS[m[1] - 1]?.[3] ?? 0) && +m[2] > 0 : SURAHS.slice(s - 1, last).some(x => flat(q) && flat(x[0] + ' ' + x[2]).includes(flat(q)) || plainAr(q) && plainAr(x[1]).includes(plainAr(q)))) hit.push(i + 1); });
     $('foundRows').replaceChildren(...(hit.length ? hit.map(n => pageRow(n, paintAll)) : [el('li', 'No page to show. Try a page number, a surah name, or an ayah like 2:255.')]));
   };
-  const plan = () => { const r = reading(), kept = r.today.list.filter(isRead); r.today.list = [...kept, ...nextPages(Math.max(0, r.goal - kept.length), kept)]; save(kid); today(); head(); };
-  $('pageGoal').onchange = () => { const r = reading(); r.goal = +$('pageGoal').value; r.set = true; plan(); };
+  const plan = () => { if (weekly()) { delete kid.read.today; reading(); save(kid); today(); return head(); } const r = reading(), kept = r.today.list.filter(isRead); r.today.list = [...kept, ...nextPages(Math.max(0, r.goal - kept.length), kept)]; save(kid); today(); head(); };
+  $('pageGoal').onchange = () => { if (weekly()) setWeek({ read: +$('pageGoal').value }); else { const r = reading(); r.goal = +$('pageGoal').value; r.set = true; } plan(); };
+  $('planWeek').onclick = () => { openCustom(openPages); $('cuWeek').scrollIntoView({ block: 'center' }); $('cuWeek').querySelector('input:checked').focus({ preventScroll: true }); };
   $('startSet').onclick = () => { const n = Math.round(+$('startAt').value); if (!(n >= 1 && n <= PAGES)) { $('pagesNote').textContent = 'Choose a page from 1 to 604.'; return; } const r = reading(); r.from = n; r.today.list = r.today.list.filter(isRead); $('pagesNote').textContent = `Your reading now goes on from page ${nextPages(1)[0] ?? n}.`; $('startAt').value = ''; plan(); };
-  $('morePages').onclick = () => { const r = reading(); r.today.list.push(...nextPages(r.goal, r.today.list)); save(kid); today(); head(); };
+  $('morePages').onclick = () => { const r = reading(); if (weekly()) r.today.more = r.today.list.length + Math.ceil(goalOf('read') / 7) - goalOf('read'); else r.today.list.push(...nextPages(r.goal, r.today.list)); save(kid); today(); head(); };
   $('newRound').onclick = () => { const r = reading(); r.rounds = (r.rounds ?? 0) + 1; r.p = {}; r.from = 1; delete r.today; save(kid); openPages(); };
   $('foundRows').hidden = true; $('juzList').hidden = false; today(); head(); sums();
 }
@@ -2693,8 +2741,9 @@ for (const i of ['readerPick', 'cuReader']) $(i).onchange = () => { try { localS
 const niceDay = d => d ? new Date(d + 'T12:00').toLocaleDateString('en', { dateStyle: 'medium' }) : '';
 function logDay(o, day, key, on) { o.log ??= {}; const l = (o.log[day] ?? []).filter(x => x !== key); if (on) l.push(key); if (l.length) o.log[day] = l; else delete o.log[day]; }
 const lastDays = log => { const m = new Map(); for (const d of Object.keys(log ?? {}).sort()) for (const k of log[d]) m.set(String(k), d); return m; };
-function drawDiary(box, log, name) {
-  const days = Object.keys(log ?? {}).sort().reverse(); box.replaceChildren(...(days.length ? days.slice(0, 90).map(d => { const li = el('li'); li.append(el('b', niceDay(d)), ' ', name(log[d])); return li; }) : [el('li', 'Nothing yet.')]));
+function drawDiary(box, log, name, total) { // by week, each week begins with its total
+  let wk = ''; const heads = d => { if (!weekly() || !total) return []; const w = weekOf(d); if (w[0] === wk) return []; wk = w[0]; const li = el('li', '', { className: 'wkSum' }); li.append(el('b', w[0] === span().id ? 'This week' : `Week from ${niceDay(w[0])}`), ' ', total(w.filter(x => log[x]).map(x => log[x]))); return [li]; };
+  const days = Object.keys(log ?? {}).sort().reverse(); box.replaceChildren(...(days.length ? days.slice(0, 90).flatMap(d => { const top = heads(d); const li = el('li'); li.append(el('b', niceDay(d)), ' ', name(log[d])); return [...top, li]; }) : [el('li', 'Nothing yet.')]));
 }
 /* ---- memorized: a whole surah has a date; a partly memorized one has any number of parts, each with its ayat and a date ---- */
 const memOf = (k, n) => { k.mem ??= {}; const m = k.mem[n] ??= {}; m.parts ??= []; return m; };
@@ -2711,13 +2760,14 @@ function revItems() {                    // everything there is to revise, in th
   }); return out;
 }
 const needRange = () => SURAHS.map((x, i) => i + 1).filter(n => hifzOf(n) === 'part' && !kid.mem?.[n]?.parts?.length);
-function revision() {                    // one a day: never revised first, then the one left longest, in the order of the Quran
-  const r = kid.rev ??= {}, items = revItems(), last = lastDays(r.log), done = r.log?.[dayName()] ?? [];
-  if (r.today?.d !== dayName()) r.today = { d: dayName(), list: [] };
+function revision(on) {                    // one a day: never revised first, then the one left longest, in the order of the Quran
+  const r = kid.rev ??= {}, items = revItems(), last = lastDays(r.log), done = doneIn(r.log), goal = Math.min(goalOf('rev'), items.length), got = done.filter(k => items.some(x => x.key === k)).length;
+  if (!fitsNow(r.today)) r.today = newPlan();
   r.today.list = r.today.list.filter(k => items.some(x => x.key === k));
   const next = () => items.filter(x => !r.today.list.includes(x.key) && !done.includes(x.key)).sort((x, y) => (last.get(x.key) ?? '').localeCompare(last.get(y.key) ?? ''))[0];
-  if (!r.today.list.length) { const n = next(); const d = items.find(x => done.includes(x.key)); if (d) r.today.list = [d.key]; else if (n) r.today.list = [n.key]; }
-  return { r, items, last, done, next, list: r.today.list.map(k => items.find(x => x.key === k)) };
+  if (weekly() ? planNext(r.today, done.filter(k => items.some(x => x.key === k)), goal, on) : !r.today.list.length) { const n = next(); const d = items.find(x => done.includes(x.key)); if (d && !weekly()) r.today.list = [d.key]; else if (n) r.today.list.push(n.key); }
+  else if (!r.today.list.length && got) r.today.list = [done.filter(k => items.some(x => x.key === k)).at(-1)];
+  return { r, goal, got, items, last, done, next, list: r.today.list.map(k => items.find(x => x.key === k)) };
 }
 function memPanel(n, count, changed) {
   const box = el('div', '', { className: 'mem' }); let adding = false;
@@ -2748,12 +2798,12 @@ function memPanel(n, count, changed) {
 }
 let openedRev = null;
 function openRevise(keep = false) {
-  screen('revise'); const { r, items, last, done, next, list } = revision(), today = dayName(); if (keep !== true) { openedRev = null; $('revNote').textContent = ''; }
+  const on = shownScreen !== 'revise'; screen('revise'); const { r, goal, got, items, last, done, next, list } = revision(on), wk = weekly(), full = got >= goal; if (keep !== true) { openedRev = null; $('revNote').textContent = ''; }
   const again = () => { const y = scrollY; openRevise(true); scrollTo(0, y); };
   const row = x => {
     const li = el('li'), box = el('div'), acts = el('div', '', { className: 'row' }), on = done.includes(x.key), seen = last.get(x.key), url = x.what === 'whole surah' ? `https://quran.com/${x.n}` : `https://quran.com/${x.n}/${x.a}-${x.b}`;
     box.append(el('h3', x.name), el('p', `${x.what[0].toUpperCase()}${x.what.slice(1)}${x.what === 'whole surah' ? `, ${plural(x.b, 'ayah', 'ayat')}` : ''}`), el('p', `${x.d ? `Memorized ${niceDay(x.d)}` : 'No date for when it was memorized'} · ${seen ? `Last revised ${niceDay(seen)}` : 'Not revised yet'}`, { className: 'soft' }));
-    const go = reader ? el('button', 'Open', { type: 'button' }) : el('a', 'Open', { href: url, target: '_blank', rel: 'noopener', className: 'btn' }), mark = el('button', on ? '✓ Revised today' : 'Mark as revised', { type: 'button', className: !on && openedRev === x.key ? 'main' : '' }), edit = el('button', 'Change', { type: 'button' });
+    const go = reader ? el('button', 'Open', { type: 'button' }) : el('a', 'Open', { href: url, target: '_blank', rel: 'noopener', className: 'btn' }), mark = el('button', on ? `✓ Revised ${thisTime()}` : 'Mark as revised', { type: 'button', className: !on && openedRev === x.key ? 'main' : '' }), edit = el('button', 'Change', { type: 'button' });
     go.setAttribute('aria-label', `Open ${x.name}, ${x.what}`); mark.setAttribute('aria-pressed', on); edit.setAttribute('aria-label', `Change ${x.name}`);
     go.addEventListener('click', () => { openedRev = x.key; if (reader) openInReader(x.n, x.a, url, `${x.name}, ayah ${x.a}`, $('revNote')); mark.className = done.includes(x.key) ? '' : 'main'; });
     // Tarteel listens and points out mistakes; it cannot tell Mishkat how it went, so the user marks the passage on coming back
@@ -2761,19 +2811,19 @@ function openRevise(keep = false) {
       lsToggle(false); openedRev = x.key; mark.className = done.includes(x.key) ? '' : 'main'; const said = window.mishkatTarteel(x.n, x.a, part);
       $('revNote').textContent = said === 'missing' ? 'Tarteel is not on this phone, and its page in the store could not be opened.' : said === 'store' ? 'Tarteel is not on this phone yet. Its page in the store was opened.' : `Tarteel was opened for ${part}. ${said === 'page' ? 'If it is not at that place, go to it there.' : 'It did not take the link, so go to that place there.'} When you are done, tap “Mark as revised”.`;
     } }); if (tar) tar.setAttribute('aria-label', `Recite ${part} in Tarteel`);
-    mark.onclick = () => { logDay(r, today, x.key, !on); if (openedRev === x.key) openedRev = null; save(kid); again(); };
+    mark.onclick = () => { logSpan(r, x.key, !on); if (openedRev === x.key) openedRev = null; save(kid); again(); };
     edit.onclick = () => { openHifz(); $('hifzBack').onclick = () => openRevise(true); $('hifzFind').value = String(x.n); $('hifzFind').oninput(); };
-    acts.append(go, ...(phoneAudio ? [hearButton([x.n, x.a, x.n, x.b], () => openRevise(true), `${x.name}, ${x.what}`, () => { logDay(revision().r, dayName(), x.key, true); save(kid); return `${x.name} revised`; })] : []), ...(tar ? [tar] : []), mark, edit); li.append(box, acts); return li;
+    acts.append(go, ...(phoneAudio ? [hearButton([x.n, x.a, x.n, x.b], () => openRevise(true), `${x.name}, ${x.what}`, () => { logSpan(revision().r, x.key, true); save(kid); return `${x.name} revised`; })] : []), ...(tar ? [tar] : []), mark, edit); li.append(box, acts); return li;
   };
   const left = list.filter(x => !done.includes(x.key)).length, more = next(), blank = needRange();
-  $('revTitle').textContent = !items.length ? 'Nothing to revise yet' : left ? 'Revise this today' : 'Done for today';
-  $('revSay').textContent = !items.length ? 'Mark the surahs you have memorized, fully or in part, and one will come up here each day.' : 'Each day brings the next one: first those you have not revised yet, then the one you left longest ago.';
-  $('revToday').replaceChildren(...list.map(row)); $('revMore').hidden = !!left || !more || !items.length; $('revAdd').className = items.length ? '' : 'main';
+  $('revTitle').textContent = !items.length ? 'Nothing to revise yet' : wk ? full && !left ? 'Done for this week' : `${got} of ${goal} this week` : left ? 'Revise this today' : 'Done for today';
+  $('revSay').textContent = !items.length ? `Mark the surahs you have memorized, fully or in part, and ${wk ? 'they' : 'one'} will come up here ${wk ? 'one after another' : 'each day'}.` : wk ? `${daysLeft().replace(/^t/, 'T')}. Those you have not revised yet come first, then the ones you left longest ago.` : 'Each day brings the next one: first those you have not revised yet, then the one you left longest ago.';
+  $('revMore').textContent = !wk ? 'Revise another today' : full ? 'Revise another this week' : 'Next one'; $('revToday').replaceChildren(...inView(list, done, 'key').map(row)); $('revMore').hidden = !!left || !more || !items.length; $('revAdd').className = items.length ? '' : 'main';
   $('revMore').onclick = () => { r.today.list.push(more.key); save(kid); again(); };
   $('revBlank').hidden = !blank.length; $('revBlank').replaceChildren(`${plural(blank.length, 'surah')} marked as partial still ${blank.length === 1 ? 'needs' : 'need'} the ayat you know: `, new Intl.ListFormat('en').format(blank.map(n => SURAHS[n - 1][0])) + '. ', el('button', 'Add the ayat', { type: 'button', onclick: () => { openHifz(); $('hifzBack').onclick = () => openRevise(true); $('hifzFilter').value = 'part'; $('hifzFilter').onchange(); } }));
   $('revAllBox').hidden = !items.length; $('revAllTitle').textContent = `Everything I have memorized (${items.length})`; $('revAll').replaceChildren(...items.map(row));
   const label = new Map(items.map(x => [x.key, x.what === 'whole surah' ? x.name : `${x.name} ${x.a} to ${x.b}`]));
-  drawDiary($('revDiary'), r.log, ks => ks.map(k => label.get(k) ?? SURAHS[parseInt(k) - 1][0]).join(', '));
+  drawDiary($('revDiary'), r.log, ks => ks.map(k => label.get(k) ?? SURAHS[parseInt(k) - 1][0]).join(', '), l => `${new Set(l.flat()).size} revised`);
 }
 $('openRevise').onclick = () => openRevise(); $('reviseBack').onclick = openHome; $('revAdd').onclick = () => { openHifz(); $('hifzBack').onclick = () => openRevise(true); };
 // the app can stay open overnight: when it comes back on a new day, the day's pages and revision are chosen again
@@ -2807,17 +2857,17 @@ const ART = (() => {
 // each place: its drawing, name, the button of its card in the list view, and [done, all, words] for its progress
 const PLACES = [
   ['book', 'Today’s pages', 'openPages', () => [...readToday(), 'read']],
-  ['heart', 'Revision', 'openRevise', () => { const v = revision(); return v.list.length ? [v.list.filter(x => v.done.includes(x.key)).length, v.list.length, 'today'] : 'Add your surahs'; }],
-  ['tree', 'Roots to learn', 'openRoots', () => { const { r, done } = rootDaily(); return [r.today.list.filter(k => done.includes(k)).length, Math.max(1, r.today.list.length), 'today']; }],
-  ['tablet', 'Word quiz', 'openQuiz', () => { const d = quizDay(); return d.all ? [d.n, d.all, 'today'] : 'Mark a root first'; }],
-  ['house', 'People and events', 'openLists', () => { const { t, done } = refDaily(); return [t.list.filter(k => done.includes(k)).length, Math.max(1, t.list.length), 'today']; }]
+  ['heart', 'Revision', 'openRevise', () => { const v = revision(); return v.list.length ? weekly() ? [v.got, v.goal, 'this week'] : [v.list.filter(x => v.done.includes(x.key)).length, v.list.length, 'today'] : 'Add your surahs'; }],
+  ['tree', 'Roots to learn', 'openRoots', () => { const { r, done } = rootDaily(); return weekly() ? [done.length, goalOf('root'), 'this week'] : [r.today.list.filter(k => done.includes(k)).length, Math.max(1, r.today.list.length), 'today']; }],
+  ['tablet', 'Word quiz', 'openQuiz', () => { const d = quizDay(); return d.all ? d.wk ? [d.count, d.goal, 'this week'] : [d.n, d.all, 'today'] : 'Mark a root first'; }],
+  ['house', 'People and events', 'openLists', () => { const { t, done } = refDaily(); return weekly() ? [done.length, goalOf('ref'), 'this week'] : [t.list.filter(k => done.includes(k)).length, Math.max(1, t.list.length), 'today']; }]
 ];
 // the other items that can stand on the map: drawing, name, and what is said under the name
 const MORE = {
   guideCard: ['scroll', 'Surah guide', () => { const c = guideCount(); return [c.r, GUIDE_N, 'reviewed']; }], listenCard: ['sound', 'Listen and repeat', () => recName(kid.listen?.rec)], fatihah: ['gate', 'Al-Fatihah', () => 'Word by word'],
   top300: ['well', 'Frequent words', () => [freqStats().known, freq.length, 'known']], last: ['tower', 'The last surahs', () => [surahs.filter(x => x.words.every(done)).length, surahs.length, 'complete']], hist: ['camp', 'Questions', () => 'Test yourself'],
   wol: ['globe', 'World of Learning', () => 'From 610 to today'], syncCard: ['sync', 'Sync', () => 'With another device'], remoteCard: ['clicker', 'Clicker', () => 'Your buttons'] };
-const stopInfo = id => { const p = PLACES.find(x => x[2] === id); return p ? [p[0], p[1], p[3]] : MORE[id]; };
+const stopInfo = id => { const p = PLACES.find(x => x[2] === id); return p ? [p[0], id === 'openPages' && weekly() ? 'This week’s pages' : p[1], p[3]] : MORE[id]; };
 const smooth = p => p.slice(1).reduce((d, [x, y], i) => { const [ax, ay] = p[i], b = p[i - 1] ?? p[i], c = p[i + 2] ?? [x, y]; return d + `C${ax + (x - b[0]) / 6} ${ay + (y - b[1]) / 6} ${x - (c[0] - ax) / 6} ${y - (c[1] - ay) / 6} ${x} ${y}`; }, `M${p[0]}`);
 // where the stops stand, for any number of them on each side. Narrow: the first area above the river, the second below. Wide: side by side
 function mapPlan(W, a, b) {
@@ -2854,7 +2904,7 @@ function drawMap() {
   list.forEach((id, i) => {
     const p = $('mapPlaces').children[i], v = stopInfo(id)[2](), all = Array.isArray(v); p.style.left = at[i][0] + 'px'; p.style.top = at[i][1] + 'px';
     p.querySelector('.mst').textContent = all ? `${v[0].toLocaleString('en')} of ${v[1].toLocaleString('en')} ${v[2]}` : v; const bar = p.querySelector('.mbar'); bar.hidden = !all; if (all) bar.firstChild.style.width = Math.max(v[0] ? 3 : 0, v[0] / v[1] * 100) + '%';
-    p.querySelector('.mlast').hidden = kid.at !== id;
+    p.querySelector('.mlast').hidden = kid.at !== id; if (!lay.names[id]) p.querySelector('b').textContent = stopInfo(id)[1];
   });
   for (const [e, h, t, on] of [[$('mapWords'), M.headA, lay.areas[0], A.length], [$('mapHist'), M.headB, lay.areas[1], B.length]]) { e.hidden = !on; e.firstElementChild.textContent = t; e.style.cssText = `${h[3] ? 'right' : 'left'}:${h[0]}px;top:${h[1]}px;max-width:${h[2] ?? W - 32}px${h[3] ? ';text-align:right' : ''}`; }
 }
@@ -2904,8 +2954,20 @@ function applyLayout() {
   stops.forEach((b, i) => { const e = homeItem(b); put($('listView'), e, i); e.classList.toggle('off', hide.has(b)); });
   while (box.children.length > parts.length) box.lastElementChild.remove(); $('homeEmpty').hidden = [...box.children].some(p => !p.classList.contains('off')); drawMap.w = 0;
 }
-function openCustom(back) { $('cuReaderBox').hidden = false; $('cuReader').value = reader ? readerNow() : siteNow(); screen('custom'); $('customBack').onclick = $('cuDone').onclick = back; $('cuDone').textContent = back === openHome ? 'See my main screen' : 'Done'; $('cuSay').textContent = ''; drawCustom(); }
+function openCustom(back) { $('cuReaderBox').hidden = false; $('cuReader').value = reader ? readerNow() : siteNow(); screen('custom'); drawWeek(); $('customBack').onclick = $('cuDone').onclick = back; $('cuDone').textContent = back === openHome ? 'See my main screen' : 'Done'; $('cuSay').textContent = ''; drawCustom(); }
 function keepLayout(v, said, draw = true) { kid.layout = { t: nowS(), parts: v.parts, cards: v.cards, stops: v.stops, hide: [...v.hide], far: [...v.far], one: v.one, names: v.names, areas: v.areas }; save(kid); if (draw) drawCustom(); $('cuSay').textContent = said; }
+const GOALS = { read: [1, 2, 3, 4, 5, 6, 7, 10, 14, 20, 21, 28, 35, 70, 140], some: [1, 2, 3, 4, 5, 6, 7, 10, 14, 21], day: [1, 2, 3, 4, 5, 10, 20] };
+function goalPick(box, what, now) {
+  const l = what !== 'read' ? GOALS.some : weekly() ? GOALS.read : GOALS.day, juz = weekly() ? { 20: ', about a juz', 140: ', about 7 juz' } : { 20: ', about a juz' };
+  box.replaceChildren(...[...new Set([...l, now])].sort((a, b) => a - b).map(n => el('option', n + (what === 'read' ? juz[n] ?? '' : ''), { value: n }))); box.value = String(now);
+}
+function drawWeek() {
+  const on = weekly(), w = kid.week ?? {}; for (const i of $('cuWeek').querySelectorAll('input')) { i.checked = !!i.value === on; i.onchange = () => { setWeek({ on: !!i.value }); drawWeek(); $('cuSay').textContent = i.value ? 'Your progress is now counted by the week.' : 'Your progress is now counted by the day.'; }; }
+  $('wkSay').textContent = on ? `This week began on ${new Date(span().id + 'T12:00').toLocaleDateString('en', { weekday: 'long', day: 'numeric', month: 'long' })}, with ${daysLeft().replace('the last day', 'today as its last day')}. What you have already done this week counts.` : 'A small amount comes up each day. Choose By week to do it on the days that suit you.';
+  $('wkMore').hidden = !on; if (!on) return;
+  $('wkStart').replaceChildren(...WDAYS.map((t, i) => el('option', t, { value: i }))); $('wkStart').value = String(w.start ?? 0); $('wkStart').onchange = () => { setWeek({ start: +$('wkStart').value }); drawWeek(); $('cuSay').textContent = `Your week now starts on ${WDAYS[kid.week.start]}.`; };
+  $('wkGoals').replaceChildren(...[['read', 'Pages of the Quran'], ['rev', 'Surahs or parts to revise'], ['root', 'New roots'], ['quiz', 'Word quizzes'], ['ref', 'People and events']].map(([k, t]) => { const l = el('label', '', {}), x = el('select', ''); l.append(el('span', `${t} a week`), x); goalPick(x, k, goalOf(k)); x.onchange = () => { setWeek({ [k]: +x.value }); $('cuSay').textContent = `${t}: ${x.value} a week.`; }; return l; }));
+}
 function drawCustom() {
   const v = layoutOf(), name = Object.fromEntries([...Object.entries(MORE).map(([k, x]) => [k, x[1]]), ...PARTS_HOME, ...CARDS, ...PLACES.map(x => [x[2], x[1]])]), box = $('cuList'), focus = (id, what = 'input[type=checkbox]') => { const e = box.querySelector(`[data-row="${id}"] ${what}`); e?.focus({ preventScroll: true }); return e; };
   const WHERE = { parts: 'the main section', cards: 'Reference', stops: 'the map' };
@@ -3337,6 +3399,7 @@ const PARTS = [ ...(window.mishkatRemote ? [['Control with a clicker', 'clicker 
   ['All 114 surahs, and what I have memorized', 'surahs surah list memorize memorise hifz', (b, to) => { openHifz(); $('hifzBack').onclick = to; }], ['Roots of the Quran', 'roots root arabic letters', (b, to) => withRoots(b, () => { openRoots(); $('rootsBack').onclick = to; })],
   ['Listen and repeat', 'listen repeat recite recitation reciter audio player hifz memorize loop sound shatri shatree husary minshawi alafasy sudais shuraim abdul basit muaiqly ayyub hudhaify', (b, to) => openListen(to)],
   ['Customize the main screen', 'customize customise configure main home screen layout order hide show settings', (b, to) => openCustom(to)],
+  ['Daily or weekly goals', 'weekly week goal goals start day starting plan progress daily target sunday monday friday saturday', (b, to) => { openCustom(to); $('cuWeek').scrollIntoView({ block: 'center' }); }],
   ['Sync with another device', 'sync synchronize synchronise transfer move backup export import android phone online account file code', (b, to) => openSync(to)],
   ['Surah guide', 'surah guide summary summaries topics themes tafsir sections explained comments', (b, to) => withGuide(b, () => { openGuide(); $('guideBack').onclick = to; })],
   ['Daily word quiz', 'daily quiz test words roots questions practice', (b, to) => withRoots(b, () => { openQuiz(); $('quizBack').onclick = to; })],
